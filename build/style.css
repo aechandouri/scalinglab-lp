@@ -83,7 +83,7 @@ dialog.volet{border:0;padding:0;margin:0;width:100%;max-width:none;height:100dvh
 .pas .dit{font-weight:600;font-stretch:106%;font-size:clamp(23px,2.1vw,30px);line-height:1.2;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
 .pas p:not(.dit){margin-top:16px;color:var(--texte);max-width:46ch;text-wrap:pretty}
 .pas .deux{display:grid;grid-template-columns:auto auto;justify-content:start;gap:4px 28px}.pas .deux dt{font-size:15.5px;line-height:1.35;color:var(--texte);max-width:21ch;order:2}.pas .deux div{display:flex;flex-direction:column}
-.pas .deux dd{font-weight:700;font-stretch:125%;letter-spacing:-.045em;line-height:1;white-space:nowrap;font-size:clamp(46px,5.2vw,76px)}.pas .deux div+div dd{color:#7A7898}
+.pas .deux dd{font-weight:700;font-stretch:125%;letter-spacing:-.02em;line-height:1;white-space:nowrap;font-size:clamp(46px,5.2vw,76px)}.pas .deux div+div dd{color:#7A7898}
 .eclat{display:grid;place-items:center;text-align:center;background:var(--indigo);color:#fff;padding:96px var(--marge) 0}
 .eclat p{font-weight:700;font-stretch:125%;letter-spacing:-.035em;line-height:.98;font-size:clamp(52px,9.6vw,150px)}
 .eclat span{display:block;margin:24px auto 0;max-width:34ch;font-size:clamp(19px,1.9vw,26px);line-height:1.35;color:var(--sur-indigo)}
@@ -188,7 +188,7 @@ label:has(:focus-visible){outline:3px solid #fff;outline-offset:3px;border-radiu
 .ecran-itw blockquote{margin-top:22px;font-size:clamp(20px,1.75vw,25px);line-height:1.36;text-wrap:pretty}.dits{min-height:170px}.ecran-itw cite{display:block;margin-top:8px;font-style:normal;font-size:15px;color:var(--sur-encre)}
 .mur-titre{padding-top:clamp(84px,9vw,140px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:18px 60px;align-items:end}
 .mur-titre h3{font-size:clamp(30px,3.5vw,50px);font-stretch:112%;line-height:1.05;letter-spacing:-.025em;max-width:17ch}
-.mur{position:relative;overflow:hidden;padding:56px 0 120px}
+.mur{position:relative;overflow:hidden;padding:clamp(110px,9vw,170px) 0 120px}
 .mur .plan{transform:rotate(-4deg) scale(1.06)}
 .mur ul{display:flex;gap:18px;width:max-content;will-change:transform}.mur ul+ul{margin-top:18px}
 .mur li{flex:none}
@@ -247,9 +247,10 @@ label:has(:focus-visible){outline:3px solid #fff;outline-offset:3px;border-radiu
 .faq summary::-webkit-details-marker{display:none}.faq summary svg{flex:none;width:20px;height:20px;stroke:var(--indigo);stroke-width:2.4;transition:transform .3s var(--courbe)}.faq [open] summary svg{transform:rotate(45deg)}
 .faq details>div{padding:0 44px 26px 0;color:var(--texte);max-width:66ch}.faq details p+p{margin-top:12px}
 /* 10 candidature */
-.fin{position:relative;overflow:hidden}
+.fin{position:relative;overflow:clip}
 .fin .dans{padding-top:clamp(64px,6.4vw,96px);padding-bottom:clamp(72px,8vw,110px);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px clamp(32px,5vw,80px);align-items:start}
 .fin h2{font-weight:700;font-stretch:125%;font-size:clamp(46px,6.1vw,88px);line-height:.96;letter-spacing:-.035em}
+@media(min-width:821px) and (min-height:700px){.fin .gauche{position:sticky;top:104px}}
 .fin .face{width:min(62%,360px);margin:0 auto -1px;position:relative;z-index:0}.fin .agenda{position:relative;z-index:1}.fin .suite{margin-top:34px}.fin .suite li{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:16px 0;border-top:1px solid #7A70F5;font-size:19px;line-height:1.4;text-wrap:pretty}.fin .suite b{font-weight:600}
 .fin .suite i{font-style:normal;font-weight:700;font-stretch:125%}
 .agenda{min-height:640px;border-radius:14px;overflow:hidden;background:#fff;color:var(--encre);display:grid;align-content:start}
@@ -299,9 +300,9 @@ body{font-size:17px}html{scroll-padding-top:68px}
 .tel{--l:min(330px,84vw);margin:2px auto 0;height:364px;border-radius:calc(var(--l)*.165) calc(var(--l)*.165) 0 0;padding-bottom:0;box-shadow:inset 0 0 0 1.5px #5C5C69,inset 0 0 0 4px #0A0A0E}.ecran{border-radius:calc(var(--l)*.137) calc(var(--l)*.137) 0 0}.saisie,.trait{display:none}.v-sms .fil{padding-bottom:16px}.v-page .ok{margin-top:28px}.v-page strong{margin-top:22px}
 .compte{grid-template-columns:1fr;margin-top:26px;padding-top:30px}
 .abde .haut{grid-template-columns:1fr}.abde .photo{order:-1;min-height:0;aspect-ratio:1/1.06}.abde .txt{padding-top:44px}
-.rail img{height:400px}
+.rail img{height:400px}.fleches{display:none}
 .entretiens{grid-template-columns:minmax(0,1fr);gap:26px}.ecran-itw{position:static;order:-1}.noms li .ecran-itw{padding:0 0 26px}.dits{min-height:0}
-.mur-titre{grid-template-columns:1fr}.mur{padding:26px 0 10px}.mur .plan{transform:none}.mur ul{width:auto;overflow-x:auto;scroll-snap-type:x proximity;padding-inline:var(--marge);scroll-padding-inline:var(--marge);scrollbar-width:none;gap:12px;transform:none!important}.mur ul+ul{margin-top:12px}.mur ul::-webkit-scrollbar{display:none}.mur li{scroll-snap-align:start}.mur .st button{width:206px;height:388px}.mur .ms{height:388px;gap:12px}.mur .ms img{width:300px}
+.mur-titre{grid-template-columns:1fr}.mur{padding:26px 0 10px}.mur .plan{transform:none}.mur ul{width:auto;overflow-x:auto;scroll-snap-type:x proximity;padding-inline:var(--marge);scroll-padding-inline:var(--marge);scrollbar-width:none;gap:12px;transform:none!important}.mur ul+ul{margin-top:12px}.mur ul::-webkit-scrollbar{display:none}.mur li{scroll-snap-align:start}.mur .st button{width:206px;height:388px}.mur .ms{height:388px;gap:12px;justify-content:flex-start}.mur .ms img{width:300px}
 .parcours>div{grid-template-columns:1fr}.parcours ol li{grid-template-columns:96px 1fr}
 .acc .tete-acc,.recois{grid-template-columns:1fr}.recois li{grid-template-columns:1fr}
 .semaine ul{display:block}.semaine li{display:grid;grid-template-columns:96px 1fr;grid-template-rows:auto;gap:10px;padding:15px 0!important;border-right:0;border-bottom:1px solid var(--filet)}.semaine b{font-size:17px}.semaine .appel{grid-column:1/-1;margin:2px 0 4px}

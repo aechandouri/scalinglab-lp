@@ -75,15 +75,3 @@ vs-check2.png
 vs-header.png
 vs-table.png
 yt-final.png
-build
-.DS_Store
-/*.JPG
-/*.JPEG
-/*.PNG
-/*.RAW
-/*_maxres.jpg
-/Black and White*
-/fonts
-/indexnow_*.json
-/title-desktop.png
-!/apple-touch-icon.png

@@ -1,67 +1,149 @@
 ---
-title: Négocier ses contrats en agence IA | Scaling Lab'
-description: Les points à écrire dans un contrat d'agence IA : ce que tu livres, ce que le client fournit, la sortie, les retards de paiement et les données.
-url: https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/
+title: Comment négocier ses contrats agence IA | Scaling Lab'
+description: Structure contractuelle pour agence IA — clauses essentielles, durée, garantie, conditions de résiliation. Par Abdé Chan.
+url: https://lescalinglab.com/
+source: index.html
 ---
 
-[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
+[Scaling Lab'](https://lescalinglab.com/)
+›
+[Agences IA](https://lescalinglab.com/agences/)
+›
+Comment négocier et structurer ses contrats pour une agence IA
 
-# Comment négocier tes contrats en agence IA
+Méthode Scaling Lab'
 
-Un bon contrat évite surtout les disputes : il dit ce que tu livres, ce que le client fournit et comment on s’arrête. Prends ces points comme des repères, et fais relire ton modèle par un avocat.
+# Comment négocier et structurer ses contrats pour une agence IA
 
-Tu travailles sur un simple « ok pour moi » par message, ou sur un modèle trouvé en ligne.
+Un bon contrat protège l'agence ET le client. Il cadre les attentes, prévient les litiges, et garantit le MRR sur la durée.
 
-- Le client n’a pas donné ses accès, et on te reproche le retard.
-- Rien ne dit à qui appartiennent les systèmes que tu as montés.
-- Il peut partir du jour au lendemain, ou se croire bloqué pour toujours.
-- La première facture en retard te prend au dépourvu.
+6 mois
 
-## Les points à écrire noir sur blanc
+durée de contrat minimale recommandée
 
-1. ### Ce que tu livres, et ce qui n’est pas compris
+50/50
 
-   Décris le système en langage courant : ce qu’il fait, sur quels canaux, pour quelle zone. Liste aussi ce qui n’est pas inclus, comme la création d’un site ou les photos. Chaque demande en plus devient un petit devis, sans malaise pour personne.
-2. ### Ce que le client s’engage à faire
+paiement setup : acompte + solde livraison
 
-   Donner ses accès à une date précise, maintenir son budget publicitaire, répondre aux gens qui demandent un devis, venir aux points de suivi. Ta garantie dépend de ces engagements. Écris-les au même endroit qu’elle, pour que personne ne les découvre après un mauvais mois.
-3. ### La durée et la sortie
+5 clauses
 
-   Prévois une durée assez longue pour que le système ait le temps de tourner, puis un préavis clair pour les deux. Un essai payant court, suivi d’un contrat plus long, passe souvent mieux auprès d’un patron qui ne te connaît pas. Écris comment chacun récupère ses données.
-4. ### Le prix et les retards
+essentielles dans tout contrat agence IA
 
-   Des frais d’installation à la signature, un montant mensuel à date fixe, de préférence en prélèvement. Précise la suite en cas de retard : un rappel, puis une suspension du service après un délai annoncé. Le client paie directement son budget publicitaire, depuis son propre compte.
-5. ### Les droits et les données
+Le problème réel
 
-   Dis ce qui reste à toi, comme tes modèles et tes procédures, et ce qui est à lui, comme ses contacts et ses comptes publicitaires. Ajoute les clauses du RGPD (le règlement européen sur les données personnelles), puisque tu traites les contacts de ses clients pour lui.
-6. ### La garantie
+Tu travailles sans contrat ou avec un contrat générique qui ne te protège pas.
 
-   Nomme le résultat compté, la date et les conditions, puis la suite : « L’agence poursuit sans facturer son travail jusqu’à ce que l’objectif soit atteint. » N’écris aucune promesse de chiffre d’affaires. Tu ne contrôles ni les prix du client, ni sa façon de vendre.
+- ✕
+  Pas de clause sur les obligations du client — s'il ne met pas son budget Ads, tu portes la responsabilité des mauvais résultats
+- ✕
+  Durée de contrat trop courte (1 mois) — le client part avant que les résultats arrivent
+- ✕
+  Pas de clause de propriété intellectuelle sur les snapshots et workflows que tu as créés
+- ✕
+  Conditions de résiliation inexistantes — un client peut partir du jour au lendemain sans préavis
 
-## En vidéo
+La méthode
 
-[Vendre une infrastructure de croissance IA](https://www.youtube.com/watch?v=sR30bykcK4g)[Comment je vends avec la psychologie](https://www.youtube.com/watch?v=xoYe4gqNIU4)
+## Les 5 clauses essentielles d'un contrat agence IA
 
-## Questions
+1
 
-Faut-il un avocat ?
+Clause 1 : Durée et préavis
 
-Pour un modèle que tu vas réutiliser avec tous tes clients, oui, la dépense se justifie. Écris d’abord tes besoins en français simple, il les mettra en forme. Un modèle gratuit peut dépanner au premier contrat, si tu l’as lu en entier (en entier, vraiment).
+6 mois minimum avec préavis de 30 jours. Justification : les résultats prennent 60-90 jours à se matérialiser. Un contrat de 1 mois condamne l'agence à un churn structurel.
 
-Que négocier, et que garder fixe ?
+2
 
-Tu peux bouger sur la durée, l’étalement du paiement ou ce qui est inclus. Garde fixes les engagements du client et le résultat que tu promets. Si tu promets plus pour décrocher la signature, tu passeras les mois suivants à courir derrière.
+Clause 2 : Obligations du client
 
-Que faire si un client refuse de signer ?
+Budget Ads minimum maintenu, réponse aux leads sous X heures, accès fournis dans les 48h. Si le client ne respecte pas ces conditions, la garantie résultat ne s'applique pas.
 
-Demande quelle phrase le gêne, c’est souvent un détail facile à reformuler. S’il refuse tout écrit, ne commence pas. Au minimum, il te faut un devis signé avec tes conditions, et le premier paiement reçu avant de démarrer.
+3
 
-Comment gérer un impayé ?
+Clause 3 : Propriété des assets
 
-Appelle d’abord, il s’agit parfois d’un simple oubli. Ensuite, applique le contrat, avec un rappel écrit puis la suspension prévue. Si rien ne bouge, envoie une mise en demeure (un courrier qui fixe un dernier délai) et vois la suite avec un avocat.
+Les snapshots GHL, workflows, et templates restent la propriété de l'agence. Le client a un droit d'usage pendant la durée du contrat. En cas de résiliation, les assets ne sont pas transférables sauf accord et paiement supplémentaire.
 
-## Le faire avec moi
+4
 
-Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
+Clause 4 : Modalités de paiement
 
-[Postuler](https://lescalinglab.com/#apply)
+Setup facturé à la signature (50% à la commande, 50% à la livraison). Retainer prélevé le 1er de chaque mois en prélèvement automatique. Les impayés suspendent le service après 5 jours.
+
+5
+
+Clause 5 : Résultats et garantie
+
+Décrire précisément la métrique garantie (exemple : « 15 leads qualifiés/mois »), le délai de garantie (30 jours après activation), et les conditions d'application (obligations client respectées).
+
+Ce qu'Abdé Chan dit sur le sujet
+
+[▶ YouTube
+
+Abdé Chan — 30 Milles balles en vendant une infrastructure de croissance IA
+
+« niche du BTP. Et la raison pour laquelle on arrive à vendre des I à 30000 balles à des clients pendant que toi tu galères à vendre des workflow sur NN, OK, pour trier les emails du plus urgent au moins urgent, c'est simple, c'est que on vend du résultat, on leur vend exactement ce qu'ils veulent. La raison pour laquelle ces personnesl travaillent »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=sR30bykcK4g)
+
+[▶ YouTube
+
+Abdé Chan — comment je vends (sans effort) avec la dark psychology.
+
+« nt l'appel. Aujourd'hui, je vais te montrer sep levier psychologique que beaucoup de ces vendeurs agressifs un peu à l'américaine utilisent. Sauf que nous, on va les utiliser avec une approche B2B beaucoup plus proprement et sans manipuler notre prospect. Mais surtout, on va faire ça sans être relou, sans supplier le client de bien vouloir travaill »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=xoYe4gqNIU4)
+
+---
+
+Niches recommandées
+
+## Continue avec ces guides
+
+[Comment passer de SMMA à agence IA sans perdre ses revenus
+
+Lire le guide →](https://lescalinglab.com/agences/comment-passer-smma-agence-ia/)
+[Comment piloter ses KPIs et scaler son agence IA par les…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/)
+[Comment prospecter en cold outreach pour remplir son pipe…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/)
+[Comment réduire le churn et garder ses clients en agence IA
+
+Lire le guide →](https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/)
+[Comment scaler son agence IA au-delà de 10k€/mois
+
+Lire le guide →](https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/)
+
+Scaling Lab' — Coaching 1-1
+
+## Tu veux appliquer cette méthode avec Abdé Chan ?
+
+6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
+
+Profil validé sur call · Garantie résultat incluse
+
+---
+
+## Questions fréquentes
+
+Faut-il faire valider son contrat par un avocat ?
+
+Recommandé pour les contrats > 5 000 €. Pour les premiers clients, un template bien construit suffit. Des sites comme LegalPlace ou Legalstart proposent des templates CGPS personnalisables.
+
+Comment présenter le contrat sans faire peur au client ?
+
+Présente-le comme une protection mutuelle : « Ce contrat garantit vos droits si nous ne livrons pas les résultats — il cadre aussi ce dont nous avons besoin de votre côté pour y arriver. »
+
+Que faire si un client refuse de signer un contrat ?
+
+C'est un signal d'alarme. Un client qui refuse de s'engager par contrat 6 mois n'est probablement pas prêt à payer le retainer au 2e mois non plus. Mieux vaut refuser que de travailler sans cadre.
+
+Comment gérer les impayés ?
+
+Clause de suspension automatique à J+5 impayé. Lettre de mise en demeure à J+15. Accès GHL coupé si aucun règlement à J+30. La majorité des impayés se règlent à la première suspension.
+
+Peut-on travailler en dehors des contrats pour des clients référents ?
+
+Pour un premier client pilote, oui — un bon de commande simple suffit. Mais dès que tu vises la récurrence et les > 2 000 €/mois par client, un contrat structuré est indispensable.

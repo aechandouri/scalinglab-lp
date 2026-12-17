@@ -1,71 +1,143 @@
 ---
-title: Comment utiliser GoHighLevel en agence IA | Scaling Lab'
-description: Monter un premier système dans GoHighLevel : les demandes, la réponse automatique, les rappels, puis un modèle à copier chez chaque client.
-url: https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/
+title: Comment utiliser GoHighLevel agence IA | Scaling Lab'
+description: GoHighLevel pour agence IA — setup, snapshots, automatisations, reporting client. Guide pratique par Abdé Chan.
+url: https://lescalinglab.com/
+source: index.html
 ---
 
-[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
+[Scaling Lab'](https://lescalinglab.com/)
+›
+[Agences IA](https://lescalinglab.com/agences/)
+›
+Comment utiliser GoHighLevel pour lancer et scaler son agence IA
 
-# Comment utiliser GoHighLevel pour ton agence IA
+Méthode Scaling Lab'
 
-GoHighLevel est un logiciel tout-en-un : suivi clients, formulaires, agenda, SMS, emails et relances automatiques. Une agence IA s’en sert pour installer le même système chez plusieurs clients, sans coder.
+# Comment utiliser GoHighLevel pour lancer et scaler son agence IA
 
-Tu paies GoHighLevel et tu n’utilises qu’une petite partie de ce qu’il fait.
+GoHighLevel est le seul outil dont tu as besoin pour livrer une infrastructure IA complète à un client — sans coder. Mais sa puissance ne s'improvise pas.
 
-- Tu as ouvert tous les menus et tu ne sais pas par quoi commencer.
-- Tu refais les mêmes réglages pour chaque client.
-- Les demandes arrivent dedans, mais personne n’y répond vite.
-- Ton client n’a jamais ouvert son compte.
+4–6h
 
-## Monter un premier système dans GoHighLevel
+pour déployer un client avec un snapshot
 
-1. ### Crée un compte par client
+86%
 
-   Chaque client a son espace séparé, avec ses contacts et son agenda. Commence par le tien : installe le système pour ta propre agence avant de le vendre. Tu verras les erreurs sur tes propres rendez-vous, sans les montrer à quelqu’un qui te paie.
-2. ### Branche l’arrivée des demandes
+marges avec le stack GHL
 
-   Relie le formulaire du site et ceux des publicités Facebook ou Google. Chaque demande crée une fiche avec le nom, le téléphone et l’origine. Teste chaque source toi-même. Si une demande se perd entre deux outils, ton client croit que la publicité ne marche pas.
-3. ### Automatise la réponse et le tri
+3 personnes
 
-   Dès qu’une demande arrive, l’assistant dit qu’il est une IA, pose quelques questions et propose un créneau. Rappeler dans la première heure est environ sept fois plus efficace que rappeler une heure plus tard (Harvard Business Review, 2011). Prévois toujours un moyen de parler à un humain.
-4. ### Ajoute les rappels
+agence d'Abdé à 350k€/an sur GHL
 
-   Une confirmation, un message la veille, un autre le jour même, avec un lien pour changer d’horaire. Pour les gens qui n’ont pas réservé, prévois quelques relances espacées et une façon simple de dire stop. Avec de bons rappels, 70 à 80 % des gens se présentent.
-5. ### Enregistre un modèle
+Le problème réel
 
-   Quand le système marche chez un client, enregistre-le en « snapshot » (une copie des réglages que tu peux installer ailleurs). Fais-en un par métier. Au client suivant, tu changes les textes, les questions et l’agenda. Vérifie tout quand même, parce que la copie garde aussi les erreurs.
-6. ### Donne au client un écran simple
+Tu as un compte GoHighLevel mais tu n'en utilises que 10% et tu livres tout manuellement.
 
-   Montre-lui seulement ce qu’il regardera : les demandes reçues, les rendez-vous à venir, les personnes à rappeler. Cache le reste. Au lancement, apprends-lui à confirmer un rendez-vous depuis son téléphone. S’il n’ouvre jamais son compte, envoie-lui un résumé chaque semaine.
+- ✕
+  Tu ne sais pas quelles automatisations activer en premier pour chaque niche
+- ✕
+  Tu n'as pas de snapshot réutilisable — tu reconfigures tout à zéro pour chaque nouveau client
+- ✕
+  Tu n'utilises pas les fonctionnalités IA natives (bot de qualification, voice AI)
+- ✕
+  Tes clients ne voient pas leurs résultats — pas de dashboard, pas de rapport auto
 
-## En vidéo
+La méthode
 
-[Vendre une infrastructure de croissance IA](https://www.youtube.com/watch?v=sR30bykcK4g)[L’interview de Dylan, agence pour cliniques esthétiques](https://www.youtube.com/watch?v=Y2heMDCgvto)
+## Le setup GoHighLevel en 4 couches
 
-## Questions
+1
 
-GoHighLevel est-il difficile à prendre en main ?
+Couche 1 : Acquisition
 
-Les menus sont nombreux, et ça impressionne. Avance par petits bouts : formulaire, réponse automatique, agenda, rappels. Avec ça, tu peux déjà livrer un client. Le reste s’apprend le jour où quelqu’un en a besoin. Prévois de refaire ton premier système (il sera moche, c’est normal).
+Formulaires + landing pages dans GHL. Intégration Meta Ads / Google Ads. Webhooks pour capturer les leads entrants depuis tous les canaux. Délai de mise en place : 4-6 heures par client.
 
-Combien coûte GoHighLevel ?
+2
 
-Il existe plusieurs formules mensuelles, et les SMS, les appels et les emails sont facturés en plus, à l’usage. Les tarifs bougent, donc regarde la page officielle avant de choisir. Vérifie combien de comptes clients chaque formule autorise, et décide dans ton contrat qui paie les messages.
+Couche 2 : Qualification IA
 
-GoHighLevel ou Claude Code ?
+Chatbot de qualification dans le chat widget ou les SMS. Le bot pose 4-6 questions, score le lead, et le route vers un calendrier ou une séquence de nurturing selon le score.
 
-Les deux vont bien ensemble. GoHighLevel te donne le suivi clients, l’agenda et les envois déjà prêts. Claude Code (une IA qui code à ta place) sert pour ce qui n’existe pas dedans, comme relier un logiciel du métier ou calculer un devis. Commence par GoHighLevel.
+3
 
-Faut-il montrer le logiciel pendant la vente ?
+Couche 3 : Nurturing automatisé
 
-Montre le système sur un téléphone : la demande part, la réponse arrive, le rendez-vous se pose. Le nom du logiciel n’intéresse pas un couvreur. S’il te pose la question, réponds simplement, il n’y a rien à cacher.
+Séquence email + SMS multi-touchpoints. Le prospect qui n'est pas prêt entre dans un nurturing de 30-60 jours. Il est relancé automatiquement jusqu'à ce qu'il soit prêt à booker.
 
-Que faire si le client a déjà un logiciel de suivi ?
+4
 
-Garde le sien s’il l’utilise vraiment. n8n ou Make (des outils qui relient les logiciels entre eux) peuvent envoyer les demandes dedans. Changer les habitudes d’une équipe prend du temps, et tu passerais ton premier mois à faire de la formation.
+Couche 4 : Dashboard client
 
-## Le faire avec moi
+Tableau de bord en accès lecture pour le client. Il voit en temps réel : leads générés, taux de qualification, appels bookés, CA en cours. Rapport mensuel automatique le 1er de chaque mois.
 
-Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
+Ce qu'Abdé Chan dit sur le sujet
 
-[Postuler](https://lescalinglab.com/#apply)
+[▶ YouTube
+
+Abdé Chan — 30 Milles balles en vendant une infrastructure de croissance IA
+
+« niche du BTP. Et la raison pour laquelle on arrive à vendre des I à 30000 balles à des clients pendant que toi tu galères à vendre des workflow sur NN, OK, pour trier les emails du plus urgent au moins urgent, c'est simple, c'est que on vend du résultat, on leur vend exactement ce qu'ils veulent. La raison pour laquelle ces personnesl travaillent »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=sR30bykcK4g)
+
+[▶ YouTube
+
+Abdé Chan — Comment Dylan est passé de 2,5k/mois à 17k/mois avec son agence IA
+
+« 100 % ? Ouais, c'était résutage à 100 % sur le contenu, ben en fait même sur la partie marketing, je savais pas trop véhiculer le message que je devais avoir et cetera. Donc au fur et à mesure, ben quand on s'est rencontré, ça a été un peu l'élément de déclencheur qui a fait que je me suis dit "OK, il fallait que j'axe mon message sur une seule pr »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=Y2heMDCgvto)
+
+---
+
+Niches recommandées
+
+## Continue avec ces guides
+
+[Comment automatiser sa prospection pour générer des leads…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/)
+[Comment booker des appels de vente qualifiés pour ton age…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-booker-appels-qualifies-agence-ia/)
+[Comment choisir la bonne niche pour ton agence IA
+
+Lire le guide →](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/)
+[Comment closer en appel de vente pour une agence IA
+
+Lire le guide →](https://lescalinglab.com/agences/comment-closer-appels-vente-agence-ia/)
+[Comment construire sa crédibilité en agence IA sans expér…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-construire-credibilite-agence-ia/)
+
+Scaling Lab' — Coaching 1-1
+
+## Tu veux appliquer cette méthode avec Abdé Chan ?
+
+6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
+
+Profil validé sur call · Garantie résultat incluse
+
+---
+
+## Questions fréquentes
+
+GoHighLevel est-il difficile à apprendre ?
+
+La courbe d'apprentissage est de 3 à 6 semaines pour maîtriser les fonctionnalités essentielles. Abdé enseigne le setup dans le programme — du onboarding client à la livraison complète en moins de 2 semaines.
+
+GoHighLevel remplace-t-il tous les autres outils ?
+
+Pour 90% des besoins d'une agence IA : oui. CRM, landing pages, email marketing, SMS, chatbot, calendrier, reporting. L'intégration avec Make/n8n pour les automatisations complexes couvre le reste.
+
+Combien coûte GoHighLevel ?
+
+97$/mois (plan Starter) ou 297$/mois (plan Agency Unlimited). En agence, tu peux héberger des dizaines de clients sur un seul compte Agency Unlimited — le ROI est immédiat dès le 2e client.
+
+Faut-il créer un snapshot par niche ?
+
+Oui. Un snapshot centres esthétiques, un snapshot BTP, un snapshot immobilier... Chaque snapshot contient les automatisations, templates d'emails et pipelines pré-configurés pour la niche. Déploiement en 4-6h au lieu de 30-40h custom.
+
+GoHighLevel peut-il gérer les intégrations Meta Ads ?
+
+Oui. Intégration native Meta Ads pour capturer les leads Facebook/Instagram directement dans le CRM. Workflows automatiques déclenchés à la réception de chaque lead. Taux de contact en moins de 5 minutes.

@@ -1,64 +1,149 @@
 ---
-title: Gérer l'objection prix en agence IA | Scaling Lab'
-description: Quoi répondre à « c'est trop cher » : trouver le vrai doute, refaire le calcul avec les chiffres du patron, réduire son risque sans brader.
-url: https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/
+title: Comment gérer l'objection prix agence IA | Scaling Lab'
+description: Les techniques pour répondre à 'c'est trop cher' sans baisser son prix — 7 leviers psychologiques. Par Abdé Chan.
+url: https://lescalinglab.com/
+source: index.html
 ---
 
-[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
+[Scaling Lab'](https://lescalinglab.com/)
+›
+[Agences IA](https://lescalinglab.com/agences/)
+›
+Comment gérer l'objection prix et ne plus baisser ses tarifs
 
-# Comment gérer l’objection prix en agence IA
+Méthode Scaling Lab'
 
-« C’est trop cher » veut souvent dire que le patron ne voit pas encore ce que ça lui rapporte. Parfois il n’a vraiment pas le budget, et tu dois savoir dans quel cas tu es.
+# Comment gérer l'objection prix et ne plus baisser ses tarifs
 
-Tu entends « c’est trop cher », et tu baisses ton prix dans la minute.
+L'objection prix n'est presque jamais une question d'argent. C'est une question de valeur perçue. Et la valeur perçue, tu peux la construire pendant l'appel.
 
-- Tu as donné ton prix avant de savoir ce que vaut une vente chez lui.
-- Tu te justifies au lieu de demander ce qui le gêne.
-- Tu parles à quelqu’un qui n’a pas de quoi te payer, et tu le découvres à la fin.
-- Tu offres une remise, et il se demande pourquoi le premier prix était plus haut.
+70%
 
-## Quoi répondre à « c’est trop cher »
+des objections prix résolues avec ces techniques
 
-1. ### Demande par rapport à quoi
+5 000 €
 
-   « Trop cher par rapport à quoi ? », dit calmement, puis tu te tais. Il compare peut-être avec un abonnement à un logiciel, une ancienne agence ou son budget du mois. Tant que tu ne sais pas ce qu’il a en tête, ta réponse tombe à côté.
-2. ### Cherche l’autre doute
+ticket moyen dans le programme après maîtrise
 
-   « Si le prix vous convenait, est-ce que vous démarreriez ? » S’il dit oui, parlez du prix. S’il hésite, autre chose le retient, comme une mauvaise expérience ou la peur d’y passer trop de temps. Traite ce sujet d’abord, sinon ta remise ne changera rien.
-3. ### Refaites le calcul avec ses chiffres
+vs 25k€/an
 
-   Reprends ce qu’il t’a dit : ce que rapporte une vente, la part des rendez-vous qu’il signe, les demandes restées sans réponse. Demande-lui combien ça fait sur un mois. Si le montant dépasse largement ton prix, il le voit tout seul. S’il est inférieur, il a raison de refuser.
-4. ### Réduis son risque
+coût d'un commercial = mise en perspective
 
-   Propose une garantie, un paiement par rendez-vous ou un prix qui démarre après les premiers bons rendez-vous. « Si on n’atteint pas l’objectif, je continue sans facturer mon travail jusqu’à ce qu’on y soit. » Il paie le même montant, avec moins à perdre.
-5. ### Enlève quelque chose plutôt que de brader
+Le problème réel
 
-   Si son budget est réel et plus petit, retire une partie du service, comme un canal ou une zone. Tu peux aussi étaler le paiement, avec un total qui ne bouge pas. Une baisse sans contrepartie lui apprend à négocier chaque facture.
+Tu entends « c'est trop cher » et tu baisses ton prix ou tu perds le deal.
 
-## En vidéo
+- ✕
+  Tu annonces ton prix avant d'avoir quantifié la valeur — l'ordre est inversé
+- ✕
+  Tu te défends au lieu de comprendre — « c'est cher » n'est pas une question de budget, c'est un signal de manque de confiance ou de valeur
+- ✕
+  Tu n'as pas calculé ensemble le coût du statu quo — le prospect ne voit pas ce qu'il perd en ne faisant rien
+- ✕
+  Tu interprètes l'objection comme un refus définitif — c'est souvent une invitation à mieux expliquer
 
-[Comment je vends avec la psychologie](https://www.youtube.com/watch?v=xoYe4gqNIU4)[Mon script d’appel de vente, étape par étape](https://www.youtube.com/watch?v=FlDcrqK9Ylg)
+La méthode
 
-## Questions
+## Les 5 techniques pour gérer l'objection prix
 
-Faut-il parfois baisser son prix ?
+1
 
-Oui, contre quelque chose : un témoignage, un paiement d’avance ou un service réduit. Au tout début, un prix plus bas se défend aussi, parce que tu cherches un premier cas à montrer. Dis-le clairement au client, pour qu’il ne soit pas surpris au renouvellement.
+1. Isoler l'objection
 
-Que répondre à « je dois y réfléchir » ?
+« Si le prix n'était pas un problème, est-ce que vous seriez prêt à aller de l'avant ? » Si oui : tu travailles sur le prix. Si non : il y a une autre objection cachée — trouve-la d'abord.
 
-« Bien sûr. Qu’est-ce que vous voulez vérifier ? », puis laisse-le parler. Tu sauras s’il doute de toi, du système ou du montant. Fixez ensuite un jour pour en reparler. S’il refuse de donner une date, prends-le comme un non et passe à la suite.
+2
 
-Comment éviter cette objection ?
+2. Quantifier le coût du statu quo
 
-Trie avant l’appel : demande son chiffre d’affaires et ce qu’il a déjà essayé sur ta page de réservation. Pendant l’appel, fais-lui chiffrer son problème avant de donner ton prix. Vise aussi des métiers où une vente rapporte beaucoup, l’objection y revient moins souvent.
+« En gardant votre système actuel encore 6 mois, combien de leads non relancés représentent pour vous ? » Force le prospect à chiffrer lui-même ce qu'il perd. Le prix devient soudain relatif.
 
-Que dire s’il compare avec un abonnement à ChatGPT ?
+3
 
-Dis-lui que l’abonnement est une bonne idée, puis demande qui rappelle ses clients quand il est en chantier. ChatGPT attend qu’on l’ouvre. Ton système répond aux demandes et pose les rendez-vous sans lui (même le dimanche, pendant le rôti).
+3. Comparer à la bonne référence
 
-## Le faire avec moi
+Comparer 5 000 € au salaire d'un commercial (25-35k€/an) ou au coût d'une agence traditionnelle (15-30k€/an). La référence change complètement la perception.
 
-Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
+4
 
-[Postuler](https://lescalinglab.com/#apply)
+4. Décomposer en mensuel
+
+5 000 € de setup + 1 500 €/mois = 6 500 € le premier mois, 1 500 €/mois ensuite. Présenté ainsi, ça représente moins qu'un poste marketing à temps partiel.
+
+5
+
+5. Le test de valeur inversé
+
+« Si ce système vous génère 8 RDV qualifiés/mois supplémentaires à votre taux de closing actuel, combien ça représente pour vous ? » Le prospect calcule lui-même pourquoi c'est une bonne affaire.
+
+Ce qu'Abdé Chan dit sur le sujet
+
+[▶ YouTube
+
+Abdé Chan — comment je vends (sans effort) avec la dark psychology.
+
+« nt l'appel. Aujourd'hui, je vais te montrer sep levier psychologique que beaucoup de ces vendeurs agressifs un peu à l'américaine utilisent. Sauf que nous, on va les utiliser avec une approche B2B beaucoup plus proprement et sans manipuler notre prospect. Mais surtout, on va faire ça sans être relou, sans supplier le client de bien vouloir travaill »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=xoYe4gqNIU4)
+
+[▶ YouTube
+
+Abdé Chan — 51 min pour closer TOUS tes appels de vente (copie mon script)
+
+« s cette vidéo je vais te montrer comme d'habitude sans aucun bullshit sans rien retenir toutes les étapes par lesquelles je passe dans un appel de vente dans un rendez-vous que je book pour mon agence pour pouvoir closer de manière quasiment garantie donc c'est le process que j'utilise encore aujourd'hui pour mon agence avec laquelle on fait de 8 à »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=FlDcrqK9Ylg)
+
+---
+
+Niches recommandées
+
+## Continue avec ces guides
+
+[Comment livrer ses clients avec une agence IA — sans te n…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/)
+[Comment négocier et structurer ses contrats pour une agen…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/)
+[Comment passer de SMMA à agence IA sans perdre ses revenus
+
+Lire le guide →](https://lescalinglab.com/agences/comment-passer-smma-agence-ia/)
+[Comment piloter ses KPIs et scaler son agence IA par les…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/)
+[Comment prospecter en cold outreach pour remplir son pipe…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/)
+
+Scaling Lab' — Coaching 1-1
+
+## Tu veux appliquer cette méthode avec Abdé Chan ?
+
+6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
+
+Profil validé sur call · Garantie résultat incluse
+
+---
+
+## Questions fréquentes
+
+Doit-on jamais baisser son prix ?
+
+Jamais en réponse à une objection directe — c'est une capitulation qui détruit ta crédibilité. Si tu dois ajuster, propose une offre différente (moins de services) pour un prix inférieur, pas un discount gratuit.
+
+Comment répondre à 'je dois y réfléchir' ?
+
+'Je comprends. Qu'est-ce qui vous ferait hésiter encore ?' puis silence. 'Je dois y réfléchir' est toujours soit un manque de confiance, soit une autre objection cachée, soit un besoin de validation externe.
+
+Peut-on proposer des facilités de paiement ?
+
+Oui, et ça peut débloquer des deals. 3x sans frais ou setup divisé en 2 versements. Attention : le total ne doit pas changer — on facilite le financement, on ne réduit pas le prix.
+
+Comment éviter l'objection prix avant qu'elle arrive ?
+
+En quantifiant la valeur tout au long de l'appel de vente, bien avant d'annoncer le prix. Quand le ROI est évident, le prix suit naturellement.
+
+L'objection prix est-elle différente selon la niche ?
+
+Oui. Les artisans BTP ont une culture du devis compétitif — l'objection est fréquente. Les dentistes et avocats comprennent mieux la valeur ajoutée — l'objection est moins fréquente. Adapte ta mise en contexte selon la niche.

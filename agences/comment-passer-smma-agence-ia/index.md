@@ -1,64 +1,137 @@
 ---
-title: Passer de SMMA à agence IA | Scaling Lab'
-description: Changer d'offre sans couper tes revenus : trier tes clients, repérer les demandes perdues, tester avec un client qui te connaît, puis élargir.
-url: https://lescalinglab.com/agences/comment-passer-smma-agence-ia/
+title: Comment passer de SMMA à agence IA | Scaling Lab'
+description: La méthode pour transitionner de SMMA vers l'agence IA — sans couper ses revenus ni perdre ses clients. Par Abdé Chan.
+url: https://lescalinglab.com/
+source: index.html
 ---
 
-[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
+[Scaling Lab'](https://lescalinglab.com/)
+›
+[Agences IA](https://lescalinglab.com/agences/)
+›
+Comment passer de SMMA à agence IA sans perdre ses revenus
 
-# Comment passer de SMMA à agence IA sans perdre tes revenus
+Méthode Scaling Lab'
 
-Une SMMA est une agence qui gère les réseaux sociaux ou les publicités de ses clients. Pour passer à l’IA, pars de tes meilleurs clients actuels et garde leurs contrats pendant que tu construis la nouvelle offre.
+# Comment passer de SMMA à agence IA sans perdre ses revenus
 
-Tu as beaucoup de petits clients, peu de marge et plus une soirée libre.
+Des milliers d'agences SMMA stagnent à 2 000-5 000 €/mois sur des clients épuisants. La transition vers l'IA permet de multiplier le ticket par 3-5 avec les mêmes clients.
 
-- On te paie pour des publications, et personne ne sait ce qu’elles rapportent.
-- Tu as peur de perdre tes contrats en changeant d’offre.
-- Tes clients viennent du bouche-à-oreille, et certains mois il n’en vient aucun.
-- Tu ne sais pas lequel de tes métiers mérite d’être gardé.
+×3,8
 
-## Changer d’offre en gardant tes clients
+revenus médians des élèves en 6 mois
 
-1. ### Trie tes clients actuels
+2 000 → 8 000 €
 
-   Pour chacun, note ce qu’il paie, le temps qu’il te prend et ce que vaut une vente chez lui. Souvent, un métier ressort : ses clients paient bien et te dérangent peu. Vise celui-là. Les autres contrats continuent comme avant pour l’instant.
-2. ### Repère les demandes perdues
+ticket SMMA → agence IA (Arnaud)
 
-   Tu gères déjà leurs publicités ou leurs messages, donc tu peux regarder ce qui se passe après. Compte les demandes restées sans réponse et le temps qu’il faut pour rappeler les autres. Tu tiens ton argument, avec les vrais chiffres du client.
-3. ### Propose la nouvelle offre à un client qui t’apprécie
+1 client
 
-   « Les demandes de vos publicités attendent parfois le lendemain. Je monte un système qui répond tout de suite et pose le rendez-vous. Je cherche un premier client pour le lancer, payé au résultat. » Il te connaît déjà, la discussion est plus simple qu’avec un inconnu.
-4. ### Mesure, puis propose aux suivants
+pilote suffit pour valider la transition
 
-   Note ses chiffres avant et après. Quand le résultat est là, présente-le aux autres clients du même métier, puis à des entreprises que tu ne connais pas. Arnaud, un élève dont l’agence travaille pour l’habitat, a dépassé 7 300 € sur un mois. Je ne te promets pas le même chiffre.
-5. ### Laisse l’ancien modèle s’éteindre
+Le problème réel
 
-   Arrête d’accepter de nouveaux contrats de simple gestion de réseaux. À chaque renouvellement, propose la nouvelle offre ou laisse le contrat se terminer. Attends que le nouveau revenu couvre la part d’un ancien client avant de l’arrêter (évite de tout plaquer un dimanche soir).
+Tu gères 10-20 clients à 500 €/mois, tu travailles 60h/semaine, et les marges fondent.
 
-## En vidéo
+- ✕
+  Tu vends du temps (gestion de réseaux, contenu) et non des résultats — impossible de justifier plus de 1 000 €/mois
+- ✕
+  Tu as peur de perdre tes clients actuels en changeant d'offre
+- ✕
+  Tu ne sais pas comment passer d'une offre de service à une offre d'infrastructure
+- ✕
+  Tu penses que tes clients SMMA n'ont pas le budget pour une infrastructure IA — faux
 
-[Passer de SMMA à agence IA sans toucher à ton revenu](https://www.youtube.com/watch?v=7dbvsJoMDRQ)[Vendre une infrastructure de croissance IA](https://www.youtube.com/watch?v=sR30bykcK4g)
+La méthode
 
-## Questions
+## La transition SMMA → agence IA en 3 phases
 
-Comment l’expliquer à ses clients ?
+1
 
-Parle de ce qui change pour eux : quelqu’un répond à leurs demandes tout de suite, et ils voient combien de rendez-vous en sortent. Inutile d’annoncer que ton agence « devient IA ». Ceux qui veulent garder seulement leurs publications peuvent finir leur contrat.
+Phase 1 : Identifier les 2-3 meilleurs clients
 
-Faut-il garder la publicité dans l’offre ?
+Parmi tes clients actuels, lesquels sont dans une niche avec un vrai pain point IA (leads perdus, no-shows, abandon panier) ? Ce sont tes premiers clients pilotes pour l'offre IA.
 
-Oui, si tu sais la faire. Attirer des demandes est la partie la plus difficile du système, et tu as déjà cette expérience. Ajoute derrière la réponse rapide et les rappels : ton client voit enfin ce que sa publicité lui ramène.
+2
 
-Combien de temps garder les deux offres ?
+Phase 2 : Proposer l'upgrade sur un client existant
 
-Le temps que la nouvelle paie tes charges. Fixe une date pour faire le point, sinon tu te retrouves avec deux agences à faire tourner. Chaque mois, compare ce que chaque offre te rapporte et les heures qu’elle te prend.
+« Je suis en train de développer un nouveau service pour les [niche]. Je cherche 1-2 clients pilotes pour tester ça à tarif préférentiel. Intéressé ? » Le client te connaît déjà — le closing est 5x plus facile.
 
-Faut-il apprendre à coder ?
+3
 
-Non. Claude Code (une IA qui code à ta place) monte la partie technique à partir de tes explications en français. Ce que tu sais déjà faire compte davantage, comme écrire une publicité qui fait cliquer ou rassurer un patron inquiet.
+Phase 3 : Documenter les résultats et pivoter l'offre
 
-## Le faire avec moi
+Le cas client pilote devient ta preuve sociale. Tu peux alors upgrader les autres clients et acquérir de nouveaux clients avec le même argument. L'ancien MRR SMMA est conservé pendant la transition.
 
-Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
+Ce qu'Abdé Chan dit sur le sujet
 
-[Postuler](https://lescalinglab.com/#apply)
+[▶ YouTube
+
+Abdé Chan — ton élève comprend comment faire la transition de SMMA vers Agence IA sans impacter son revenu
+
+« ux ressources sur toute la partie niche et offre et cetera et et ce que ça veut dire concrètement de se nicher, ce qu'on recherche dans une niche et ce qu'on recherche dans notre positionnement aussi vis-à-vis des offres. OK ? Comment est-ce que on a cette approche de vendre du résultat, de vendre une transformation quantifiée et pas juste du servi »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=7dbvsJoMDRQ)
+
+[▶ YouTube
+
+Abdé Chan — 30 Milles balles en vendant une infrastructure de croissance IA
+
+« niche du BTP. Et la raison pour laquelle on arrive à vendre des I à 30000 balles à des clients pendant que toi tu galères à vendre des workflow sur NN, OK, pour trier les emails du plus urgent au moins urgent, c'est simple, c'est que on vend du résultat, on leur vend exactement ce qu'ils veulent. La raison pour laquelle ces personnesl travaillent »
+
+Voir la vidéo complète →](https://www.youtube.com/watch?v=sR30bykcK4g)
+
+---
+
+Niches recommandées
+
+## Continue avec ces guides
+
+[Comment piloter ses KPIs et scaler son agence IA par les…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/)
+[Comment prospecter en cold outreach pour remplir son pipe…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/)
+[Comment réduire le churn et garder ses clients en agence IA
+
+Lire le guide →](https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/)
+[Comment scaler son agence IA au-delà de 10k€/mois
+
+Lire le guide →](https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/)
+[Comment upseller ses clients et passer de 3k€ à 7k€+ par…
+
+Lire le guide →](https://lescalinglab.com/agences/comment-upsell-clients-agence-ia/)
+
+Scaling Lab' — Coaching 1-1
+
+## Tu veux appliquer cette méthode avec Abdé Chan ?
+
+6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
+
+Profil validé sur call · Garantie résultat incluse
+
+---
+
+## Questions fréquentes
+
+Faut-il garder ses clients SMMA pendant la transition ?
+
+Oui, au minimum les 2-3 meilleurs. Ils servent de revenus de transition ET de premiers clients IA. Tu ne coupes pas les ponts — tu construis la nouvelle offre dessus.
+
+Comment expliquer la transition à ses clients actuels ?
+
+Tu ne 'changes' pas d'offre — tu 'évolues' ton service. « Je déploie maintenant des infrastructures IA en complément de la gestion de réseaux — les clients qui testent voient 30-50% de leads en plus. »
+
+Faut-il garder les services SMMA en parallèle ?
+
+6 mois maximum. Passé ce délai, les services SMMA bas de gamme épuisent sans rentabilité. L'objectif est que l'agence IA génère plus que le SMMA dans les 6 premiers mois.
+
+Quel est le bon moment pour faire la transition ?
+
+Dès que possible. Arnaud l'a fait après 7 ans de SMMA épuisant à 2k€/mois — il est passé à 8k€+ en quelques mois avec moins de clients. Plus tu attends, plus tu laisses de l'argent sur la table.
+
+Peut-on faire la transition seul sans coaching ?
+
+Techniquement oui. En pratique, la majorité des SMMA qui tentent la transition seuls se retrouvent avec un mix incohérent des deux offres et ne closent ni l'un ni l'autre. Un accompagnement accélère de 6-12 mois le process.

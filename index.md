@@ -1,6 +1,6 @@
 ---
 title: Scaling Lab' : lance ton agence IA avec Abdé Chan
-description: L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
+description: L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA, même en partant de zéro : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
 url: https://lescalinglab.com/
 ---
 
@@ -8,18 +8,18 @@ Accompagnement 1-1 · 6 mois · 4 places par mois
 
 # Lance et scale ton agence IAavec un mec qui a la sienneà 300k€/an et +80% de marges
 
-Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
+Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
 
 [Postuler au Scaling Lab’](#apply)[Regarder la présentation](#vsl)
 
-Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
+**Débutant complet ou agence qui plafonne, je prends les deux.** Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
 
-- **+723k$**encaissés par ma propre agence
+- **+850k$**encaissés par ma propre agence
 - **86%**de marge : sur 100€ encaissés, il m’en reste 86
-- **115+**agences accompagnées en 1-1
+- **115+**agences accompagnées en 1-1
 - **75+**niches (métiers) testées
 
-[Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ 7,3k€ sur un mois**Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ 7,3k€ sur un mois**](#proof)
+[Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**](#proof)
 
 Présentation
 
@@ -28,6 +28,32 @@ Présentation
 14 minutes. Je t’explique ce qu’on va construire ensemble, dans quel ordre, et pour qui ce n’est pas fait.
 
 [Poser ma candidature](#apply)
+
+Ta situation
+
+## Ça fait des mois que tu joues avec Claude
+
+T’as sauvegardé 278 reels sur « les meilleurs outils IA ». Tu connais 45 skills. T’as testé n8n, Make et les 3 derniers MCP qui allaient « tout changer ». Et t’as toujours aucune foutue idée de comment en faire de l’argent.
+
+### Ce que t’as construit
+
+- Agent qui trie mes mails*Abandonné*
+- Mon ChatGPT à moi, version 4*Abandonné*
+- Dashboard Notion + Claude*Jamais ouvert*
+- Chatbot pour le coiffeur de ma rue*Il a pas répondu*
+
+Encaissé en 6 mois***0€***
+
+### Ce qui coûte cher aux patrons, en ce moment
+
+- Le plombier rate des appels quand il est sous un évier.*Argent*
+- Le cuisiniste rappelle ses demandes de devis le lendemain.*Argent*
+- Le paysagiste fait ses devis le dimanche soir.*Temps*
+- Le comptable relance chaque client à la main.*Temps*
+
+Un patron paie pour faire disparaître ces problèmes. On t’a juste jamais montré comment.
+
+[Montre-moi comment](#apply)
 
 Pourquoi maintenant
 
@@ -45,7 +71,30 @@ Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont co
 
 [Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées.
 
-Trois ont payé pour un truc construit pour eux. Les 97 autres n’ont encore rien payé de tel. Toi, tu vises ceux qui ont de quoi payer.
+97% des boîtes n’ont encore aucun système IA construit pour elles. Il reste tout à faire.
+
+Elles ont des dizaines de problèmes qui leur coûtent du temps et de l’argent, et elles savent absolument pas quoi installer, ni comment. Des geeks de l’IA, y’en a plein. Des gens qui comprennent aussi le business, y’en a très peu.
+
+### Le geek de l’IA
+
+Il connaît tous les outils. Mais demande-lui combien un appel manqué coûte à un plombier, il a aucune idée.
+
++
+
+### Le mec du business
+
+Il voit tout de suite où l’entreprise perd de l’argent. Mais il sait pas quel système installer pour régler ça.
+
+### L’intégrateur IALes deux à la fois
+
+1. *1*Il repère **le problème qui coûte le plus cher** au patron.
+2. *2*Il calcule **combien ça lui coûte de rien faire** (le coût d’opportunité).
+3. *3*Il montre **combien ça va lui rapporter** pour chaque euro payé (le ROI).
+4. *4*Il installe **le système IA qui règle le problème**.
+
+C’est cette double compétence qui fait de l’intégrateur IA le profil le plus voulu de 2027.
+
+C’est ce métier-là que je t’apprends, en 1-1.
 
 Concrètement, tu vends quoi ?
 
@@ -79,12 +128,14 @@ Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il
 
 Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
 
-### Et ça se facture combien ? Des vrais contrats, pas des exemples.
+### Et ça se facture combien ?
+
+Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenaires du Scaling Lab’.
 
 - **15 000$**Moi. Un seul système, facture payée d’un coup.Voir la preuvePreuve : 15 000$
-- **7 000€ + 5 000€**Rayane et Julien, élèves. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
+- **7 000€ + 5 000€**Rayane et Julien. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
 - **30 000€ / an**Rayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
-- **6 000€ + 350€/mois**Yannis, élève, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
+- **6 000€ + 350€/mois**Yannis, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
 - **2 000€ + 150€/rdv**Yannis. Des frais d’installation, puis un prix par rendez-vous livré.Voir la preuvePreuve : 2 000€ + 150€/rdv
 
 [Je veux vendre ça](#apply)
@@ -93,7 +144,7 @@ Le fondateur
 
 ## Je m’appelle Abdé Chan.
 
-J’ai ma propre agence IA sur le marché américain : 723k$ encaissés, 86% de marge, une équipe de trois.
+J’ai ma propre agence IA sur le marché américain : plus de 850k$ encaissés, 86% de marge, une équipe de trois.
 
 J’ai commencé en 2021, étudiant fauché. 1 700€ gagnés en 6 mois. J’ai même claqué 2 000€, sur les 2 500€ de mes stages, dans un service qui devait me trouver des clients. Zéro résultat : mon offre était éclatée.
 
@@ -101,21 +152,64 @@ Et je ne sais pas coder. J’ai séché mes cours de code. Aujourd’hui, Claude
 
 Contrairement à mes concurrents, je fais la grande majorité de mon argent avec le business que je t’apprends.
 
-[200+ vidéos gratuites](https://www.youtube.com/@abdechan)
+[Bosser avec moi](#apply)
 
-its.abdechan
+Vérifie par toi-même
 
-30 000+ abonnés
+## Va voir avant de me croire
 
-[Voir mon Instagram](https://www.instagram.com/its.abdechan/)
+Tout est public. Sur Instagram, les résultats sont en story à la une. Sur mes deux chaînes YouTube, je montre ce que je vends et ce que mon agence encaisse, chiffres à l’écran.
 
-« J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers. »
+[**its.abdechan**
+**13**publications**31,8 k**followers**282**suivi(e)s
+**Abde Chan**Owner *@ai.scalinglab*🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽*taap.it/500k-en-agence-ia*
+SuivreMessage
+*START HERE**Life 3**Résultats 12**Valeur 6**Valeur 5**Résultats 11**Valeur 4**Life 2**Résultats 10**Valeur 3*
+Ouvrir mon Instagram](https://www.instagram.com/its.abdechan/)
 
-[START HERE](https://www.instagram.com/stories/highlights/18087171866095949/)[Résultats 12](https://www.instagram.com/stories/highlights/17886876819687614/)[Résultats 11](https://www.instagram.com/stories/highlights/18036787787749693/)[Résultats 10](https://www.instagram.com/stories/highlights/18097917187732849/)[Valeur 6](https://www.instagram.com/stories/highlights/18103419902642586/)[Valeur 5](https://www.instagram.com/stories/highlights/18049179398479393/)[Valeur 4](https://www.instagram.com/stories/highlights/18191542855319952/)[Life 3](https://www.instagram.com/stories/highlights/18128041135858720/)
+[**Ma chaîne principale***@abdechan*173 vidéos gratuitesVoir la chaîneVoir](https://www.youtube.com/@abdechan)[21:24**Comment je vends de simples infrastructures IA à des boomers**Un peu moins de 10 000$ générés en 4 jours. Je te montre les systèmes que j’ai vendus, et comment je m’y suis pris.](https://www.youtube.com/watch?v=cAXwZpL90YI)
 
-**34 000$ en un mois**Avril 2026. Je montre les chiffres de l’agence à l’écran dans cette vidéo.
+[**Ma nouvelle chaîne***@itsabdechan*Mes dernières vidéosVoir la chaîneVoir](https://www.youtube.com/@itsabdechan)[28:44**De 5k à 30k€ par mois avec mon agence IA**Un peu plus de 34 000$ générés en avril 2026. Je montre les chiffres de l’agence, puis la méthode palier par palier.](https://www.youtube.com/watch?v=zFNb7SLYqc4)
 
-**3,2M de vues en 30 jours**Sur Instagram, dont 3,2% seulement grâce à la pub.
+Tu pars de zéro ?
+
+## Zéro client mais t’as *la dalle* ? T’es au bon endroit
+
+J’accompagne aussi des débutants complets qui veulent leur part du gâteau dans l’IA. Zéro client, zéro audience, zéro ligne de code. Je te suis en 1-1, tu suis le plan d’action bêtement, et tu manges. Comme Yannis. Comme Simon.
+
+### Yannis
+
+N’avait jamais vendu de services à des entreprises
+
+1. 1er mois
+
+   Un devis signé à **6 000€ + 350€ par mois**
+2. 2 mois et demi
+
+   **17 540€ signés**, dont 9 000€ déjà encaissés
+
+**Yannis.** Un devis signé à 6 000€ + les mensualités, pendant son premier mois d’accompagnement.
+
+### Simon
+
+Sortait de son stage étudiant
+
+1. 5 semaines
+
+   Son premier client, à **3 000€**
+2. Ensuite
+
+   Un nouveau client signé à **1 400€**
+
+**Simon.** Le point d’avancement envoyé à son premier client à 3 000€, qui veut continuer avec lui.
+
+- **Max**De 0 à 7 000€ par mois en 4 mois
+- **Adam**Ses premiers 10 000€ en partant débutant
+- **Kaim**Aucun business avant, 63 appels récupérés en 2 jours pour un garage
+
+Ce sont leurs résultats, avec leur travail. Les tiens dépendront du tien.
+
+[Je pars de zéro, je postule](#apply)
 
 Le diagnostic
 
@@ -240,7 +334,7 @@ Voilà ce que t’as, ligne par ligne. C’est aussi ce qui est écrit dans ton 
 
 ### Moi, en direct
 
-Pas un coach que j’ai sous-payé. Moi.
+Tu me parles à moi, tout le long.
 
 - **Jusqu’à 9 appels par mois** en visio, de 45 minutes à 1 h 30.
 - **Un Slack privé** : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
@@ -407,9 +501,9 @@ Tu sais ce que te coûte un client, et ce qu’il te rapporte.
 
 Et les 2 derniers mois, on corrige ce qui coince et on pousse ce qui marche.
 
-Résultats des élèves
+Les partenaires du Scaling Lab’
 
-## Ils partaient du même endroit que toi
+## Ils partaient du même endroit que toi
 
 Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Ne confonds pas les deux.
 
@@ -444,7 +538,7 @@ YouTube pour entreprises et infopreneurs~~1k€~~ à 9,8k€sur un mois, en 3 m
 
 ### Arnaud
 
-Habitat, après 4-5 ans bloqué~~3k€~~ à 7,3k€sur un mois, au moment de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
+Habitat, après 4-5 ans bloqué~~3k€~~ à 10k€+par mois. Il était à 7,3k€ le jour de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
 ## Il pleut au Scaling Lab’
 
@@ -478,22 +572,22 @@ Avant de postuler
 
 ## C’est pour toi ? Sois honnête.
 
-### Le boulot que ça demande, en vrai
+### On va pas se mentir, va falloir taffer
 
-Objectif 5 000€ par mois. Un client te paie 1 500€ par mois, il t’en faut 4. Sur 2 mois, avec des taux de débutant :
+Compte 2 à 3 heures de deep work par jour, minimum. (Deep work hein. Être sur ta chaise à scroller entre deux prompts Claude, ça compte pas.)
 
-- **975**messages envoyés, soit 23 par jour du lundi au vendredi
-- **39**rendez-vous pris
-- **27**rendez-vous où le patron vient
-- **4**clients signés
+- **Prospecter**Des messages, des emails, des appels à des patrons. Tous les jours.
+- **Relancer**Ceux qui ont pas répondu, ou qui « veulent réfléchir ».
+- **Publier**Du contenu qui montre que tu connais leur métier.
+- **Vendre**Tes appels de vente, tes propositions, tes signatures.
 
-Des taux de départ, pas des promesses. La pub et les vidéos prennent le relais ensuite.
+Ça se fait à côté des cours ou d’un boulot. Et je te lâche pas dans la nature : tu sais quoi faire chaque jour, et on corrige ensemble à chaque appel.
 
 ### Postule si
 
 - Tu pars de zéro et t’as la dalle.
 - T’as une agence (sites, pubs, réseaux sociaux) et tu plafonnes.
-- Tu peux bloquer 2 heures par jour, du lundi au samedi.
+- Tu peux bloquer 2 à 3 heures de deep work par jour, du lundi au samedi.
 - T’es prêt à écrire à des patrons qui ne te connaissent pas. Tous les jours.
 - Tu préfères qu’on te dise cash ce qui va pas.
 
@@ -539,7 +633,7 @@ Ton contrat fixe un montant à ajouter à tes revenus. Si t’as appliqué le pl
 
 Ça prend combien de temps par semaine ?
 
-2 heures par jour, du lundi au samedi, c’est le minimum. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
+2 à 3 heures de deep work par jour, du lundi au samedi, c’est le minimum. Dedans il y a la prospection, les relances, le contenu et les appels de vente. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
 
 Quand est-ce que je signe mon premier client ?
 

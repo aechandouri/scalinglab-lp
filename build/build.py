@@ -14,7 +14,7 @@ KO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"
 
 def typo(t):
     for _ in range(2): t = re.sub(r'(\d) (\d{3})(?!\d)', lambda m: m[1]+NB+m[2], t)
-    t = re.sub(r"(?<=[A-Za-zÀ-ÿ])'(?=[A-Za-zÀ-ÿ\s«]|$)", '’', t)
+    t = re.sub(r"(?<=[A-Za-zÀ-ÿ])'(?=[A-Za-zÀ-ÿ\s«.,:)]|$)", '’', t)
     t = re.sub(r'^ ([:?!;])', NB+r'\1', t)
     t = re.sub(r'(\S) ([%€$:?!;])', lambda m: m[1]+NB+m[2], t)
     t = t.replace('« ', '«'+NB).replace(' »', NB+'»')
@@ -38,7 +38,17 @@ cent = ''.join('<li><div class="pts" aria-hidden="true">' + ''.join('<i class="a
 etapes = ''.join(f'<button class="etape" type="button" aria-current="{"true" if i == 0 else "false"}"><span class="h">{h}</span><h3>{t}</h3><p>{x}</p><span class="jauge"></span></button>' for i, (h, t, x) in enumerate(ETAPES))
 deals = ''.join(f'<li><b>{m}</b><span>{q}</span><button class="voir" type="button" data-img="{i}" data-qui="{html.escape(n)}" data-txt="{html.escape(typo(t))}"><span class="tx-l">Voir la preuve</span><span class="tx-c">Preuve</span><span class="sr"> : {html.escape(m)}</span></button></li>' for m, q, i, n, t in DEALS)
 pola = ''.join(f'<div style="--x:{x}px;--y:{y}px;--r:{r}deg;--xm:{xm}px;--ym:{ym}px;--i:{i};z-index:{z}"><img src="/assets/v3/polaroid{n}-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="Photo d\'Abdé Chan"></div>' for i, (n, x, y, r, z, xm, ym) in enumerate(POLA))
-une = ''.join(f'<a href="https://www.instagram.com/stories/highlights/{h}/" target="_blank" rel="noopener"><i><img src="{im}" width="160" height="160" loading="lazy" decoding="async" alt=""></i>{n}</a>' for n, h, im in UNE)
+une = ''.join(f'<span><img src="/assets/v3/ig-une-{i+1}.webp" width="150" height="150" loading="lazy" decoding="async" alt=""><em>{n}</em></span>' for i, n in enumerate(UNE))
+posts = ''.join(f'<img src="/assets/v3/ig-post-{i}.webp" width="360" height="480" loading="lazy" decoding="async" alt="">' for i in range(1, 10))
+VERIF = '<svg viewBox="0 0 24 24" aria-label="Compte vérifié" role="img"><path fill="#0095F6" d="M12 1l2.700 2.100 3.400-.3 1 3.300 2.900 1.800-1.200 3.200 1.200 3.200-2.900 1.800-1 3.300-3.400-.3L12 23l-2.700-2.100-3.400.3-1-3.300L2 14.300 3.200 11 2 7.900l2.900-1.800 1-3.300 3.400.3z"/><path fill="none" stroke="#fff" stroke-width="2.200" d="M7.800 12l2.900 2.900 5.600-5.800"/></svg>'
+projets = ''.join(f'<li><span>{n}</span><em>{e}</em></li>' for n, e in PROJETS)
+patrons = ''.join(f'<li><span>{n}</span><em class="{e.lower()}">{e}</em></li>' for n, e in PATRONS)
+debut = ''.join(f'<article class="carte rv"><div class="qui-d"><img src="/assets/v3/{p}.webp" width="480" height="480" loading="lazy" decoding="async" alt="{n} en appel"><div><h3>{n}</h3><p>{a}</p></div></div><ol>{"".join(f"<li><span>{q}</span><p>{x}</p></li>" for q, x in et)}</ol><button type="button" data-img="/assets/img/{m}.webp" data-qui="{n}" data-txt="{html.escape(typo(t))}" aria-label="Lire le message de {n} en grand"><img src="/assets/img/{m}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="Message de {n} sur Slack"></button></article>' for n, p, a, et, m, w, h, t in DEBUTANTS)
+aussi = ''.join(f'<li><b>{n}</b><span>{t}</span></li>' for n, t in AUSSI)
+integ = ''.join(f'<li><i>{i}</i><span>{t}</span></li>' for i, t in enumerate(INTEG, 1))
+YTS = '<svg class="yts" viewBox="0 0 28 20" aria-hidden="true"><path fill="#FF0033" d="M27.400 3.100A3.500 3.500 0 0 0 25 .6C22.800 0 14 0 14 0S5.200 0 3 .6A3.500 3.500 0 0 0 .6 3.100C0 5.300 0 10 0 10s0 4.700.6 6.900A3.500 3.500 0 0 0 3 19.400c2.200.6 11 .6 11 .6s8.800 0 11-.6a3.500 3.500 0 0 0 2.400-2.500c.6-2.200.6-6.900.6-6.900s0-4.700-.6-6.900z"/><path fill="#fff" d="M11.200 14.300 18.500 10l-7.300-4.300z"/></svg>'
+chaines = ''.join(f'<div class="carte chn rv"><a class="chn-h" href="https://www.youtube.com/@{c}" target="_blank" rel="noopener"><img src="/assets/v3/{p}.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span><strong>{n}</strong><em>{YTS}@{c}</em><small>{nb}</small></span><span class="voir"><span class="tx-l">Voir la chaîne</span><span class="tx-c">Voir</span></span></a><a class="ytc" href="https://www.youtube.com/watch?v={y}" target="_blank" rel="noopener" data-yt="{y}" data-titre="{html.escape(t)}"><span class="mi"><img src="/assets/v3/{m}.webp" width="760" height="428" loading="lazy" decoding="async" alt=""><span class="rond">{PLAY}</span><span class="dur">{du}</span></span><span class="tx"><b>{t}</b><span>{x}</span></span></a></div>' for n, c, nb, p, y, m, du, t, x in CHAINES)
+taf = ''.join(f'<li><b>{n}</b><span>{t}</span></li>' for n, t in TAF)
 prob = ''.join(f'<article class="carte rv mq"><span class="n">Problème {i+1}</span><h3>{t}</h3><p>{p}</p><div class="sol"><em>Ce qu\'on fait au Scaling Lab\'</em>{x}</div></article>' for i, (t, p, x) in enumerate(PROB))
 def module(L, nom):
     g = d = ''
@@ -71,7 +81,7 @@ N = [(240, 78, '1', 'On te connaît', 'middle', 0, -32), (394, 190, '2', 'Ils si
 CYCLE = '<svg viewBox="-70 20 620 430" style="width:100%;overflow:visible"><defs><path id="orb" d="M240,78 A162,162,0,0,1,240,402 A162,162,0,0,1,240,78"/><radialGradient id="cg"><stop stop-color="#6055FF" stop-opacity=".5"/><stop offset="1" stop-color="#3B2FE8" stop-opacity="0"/></radialGradient></defs><circle cx="240" cy="240" r="200" fill="url(#cg)"/><circle cx="240" cy="240" r="162" fill="none" stroke="#5A50E8" stroke-width="2"/><circle cx="240" cy="240" r="58" fill="#0A0A1C" stroke="#6055FF" stroke-width="1.500"/><text x="240" y="256" text-anchor="middle" font-size="46" fill="#C8C4FF">∞</text>' + ''.join(f'<circle cx="{x}" cy="{y}" r="22" fill="#14133A" stroke="#8F87FF" stroke-width="2"/><text x="{x}" y="{y+6}" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">{n}</text><text x="{x+dx}" y="{y+dy}" text-anchor="{an}" font-size="17" font-weight="600" fill="#ECEBF8">{t}</text>' for x, y, n, t, an, dx, dy in N) + '<circle r="6" fill="#C8C4FF"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orb"/></animateMotion></circle></svg>'
 
 src = (B/'src.html').read_text(encoding='utf-8')
-for k, v in {'__BANDEAU__': bandeau, '__CENT__': cent, '__ETAPES__': etapes, '__DEALS__': deals, '__POLA__': pola, '__UNE__': une, '__PROB__': prob, '__SYSTEME__': module(SYSTEME, 'sys'), '__LIVRABLES__': livr, '__BOUCLIER__': ic('bouclier'), '__NON__': li(NON, KO), '__VS__': vs, '__PLAN__': plan, '__ITW__': itw, '__MUR__': mur, '__OUI__': li(LOUI, OK), '__PASOUI__': li(LNON, KO), '__APRES__': li(APRES, OK), '__FAQ__': faq, '__CYCLE__': CYCLE, '__PIED__': PIED, '__LOGO__': LOGO, '__PLAY__': PLAY, '__FLECHE__': FLECHE, '__IG__': IGS}.items():
+for k, v in {'__BANDEAU__': bandeau, '__CENT__': cent, '__ETAPES__': etapes, '__DEALS__': deals, '__POLA__': pola, '__UNE__': une, '__POSTS__': posts, '__VERIF__': VERIF, '__PROJETS__': projets, '__PATRONS__': patrons, '__DEBUTANTS__': debut, '__AUSSI__': aussi, '__TAF__': taf, '__INTEG__': integ, '__CHAINES__': chaines, '__PROB__': prob, '__SYSTEME__': module(SYSTEME, 'sys'), '__LIVRABLES__': livr, '__BOUCLIER__': ic('bouclier'), '__NON__': li(NON, KO), '__VS__': vs, '__PLAN__': plan, '__ITW__': itw, '__MUR__': mur, '__OUI__': li(LOUI, OK), '__PASOUI__': li(LNON, KO), '__APRES__': li(APRES, OK), '__FAQ__': faq, '__CYCLE__': CYCLE, '__PIED__': PIED, '__LOGO__': LOGO, '__PLAY__': PLAY, '__FLECHE__': FLECHE, '__IG__': IGS}.items():
     src = src.replace(k, v)
 def typographie(s):
     out, i = [], 0
@@ -79,6 +89,7 @@ def typographie(s):
         out.append(typo(s[i:m.start()])); out.append(m[0]); i = m.end()
     out.append(typo(s[i:])); return ''.join(out)
 corps = typographie(src)
+corps = corps.replace(' en 1-1', ' en'+NB+'1-1')
 corps = re.sub(r'>[^<]*1-1[^<]*<', lambda m: m[0].replace('1-1', '<span class="nb">1-1</span>'), corps)
 css = re.sub(r'/\*.*?\*/', '', (B/'style.css').read_text(encoding='utf-8'), flags=re.S); css = re.sub(r'\n+', '', css)
 js = (B/'app.js').read_text(encoding='utf-8')

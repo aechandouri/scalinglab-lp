@@ -1,7 +1,7 @@
 Aller au contenu
 Ce que tu vends
 Qui je suis
-Le problème
+Débutants
 Ce que t’as
 Résultats
 FAQ
@@ -10,7 +10,7 @@ Menu
 Fermer
 Ce que tu vends
 Qui je suis
-Le problème
+Tu pars de zéro ?
 Ce que t’as exactement
 Le plan de 120 jours
 Résultats
@@ -18,13 +18,13 @@ FAQ
 Postuler au Scaling Lab’
 Accompagnement 1-1 · 6 mois · 4 places par mois
 Lance et scale ton agence IAavec un mec qui a la sienneà 300k€/an et +80% de marges
-Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient cher pour ça. Et je te montre comment faire, en 1-1.
+Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient cher pour ça. Et je te montre comment faire, en 1-1.
 Postuler au Scaling Lab’
 Regarder la présentation
-Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
-+723k$encaissés par ma propre agence
+Débutant complet ou agence qui plafonne, je prends les deux. Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
++850k$encaissés par ma propre agence
 86%de marge : sur 100€ encaissés, il m’en reste 86
-115+agences accompagnées en 1-1
+115+agences accompagnées en 1-1
 75+niches (métiers) testées
 Rayane et Julien
 70k€+ signés en un moisLouis
@@ -33,18 +33,35 @@ Rayane et Julien
 2,5k€   17k€ signés sur un moisArthur et Matys
 1k€   9,8k€ en 3 mois et demiSimon
 premier client à 3k€ en 5 semainesArnaud
-3k€   7,3k€ sur un moisRayane et Julien
+3k€   plus de 10k€ par moisRayane et Julien
 70k€+ signés en un moisLouis
 58k€ en 2 moisYannis
 0   17 540€ signés en 2,5 moisDylan
 2,5k€   17k€ signés sur un moisArthur et Matys
 1k€   9,8k€ en 3 mois et demiSimon
 premier client à 3k€ en 5 semainesArnaud
-3k€   7,3k€ sur un mois
+3k€   plus de 10k€ par mois
 Présentation
 Regarde avant de postuler
 14 minutes. Je t’explique ce qu’on va construire ensemble, dans quel ordre, et pour qui ce n’est pas fait.
 Poser ma candidature
+Ta situation
+Ça fait des moisque tu joues avec Claude
+T’as sauvegardé 278 reels sur « les meilleurs outils IA ». Tu connais 45 skills. T’as testé n8n, Make et les 3 derniers MCP qui allaient « tout changer ». Et t’as toujours aucune foutue idée de comment en faire de l’argent.
+Ce que t’as construit
+Agent qui trie mes mailsAbandonné
+Mon ChatGPT à moi, version 4Abandonné
+Dashboard Notion + ClaudeJamais ouvert
+Chatbot pour le coiffeur de ma rueIl a pas répondu
+Encaissé en 6 mois
+0€
+Ce qui coûte cher aux patrons, en ce moment
+Le plombier rate des appels quand il est sous un évier.Argent
+Le cuisiniste rappelle ses demandes de devis le lendemain.Argent
+Le paysagiste fait ses devis le dimanche soir.Temps
+Le comptable relance chaque client à la main.Temps
+Un patron paie pour faire disparaître ces problèmes. On t’a juste jamais montré comment.
+Montre-moi comment
 Pourquoi maintenant
 La ruée vers l’or de l’IAest entrée dans sa deuxième phase
 Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont compris que ça pouvait leur rapporter. Elles essaient seules, avec un abonnement à 20€ par mois. Et elles bricolent.
@@ -54,7 +71,23 @@ Sur 100 TPE-PME françaises
 17paient un abonnement, type ChatGPT
 3ont payé un développement sur mesure
 Baromètre France Num 2026, 9 655 entreprises interrogées.
-Trois ont payé pour un truc construit pour eux. Les 97 autres n’ont encore rien payé de tel. Toi, tu vises ceux qui ont de quoi payer.
+97% des boîtes n’ont encore aucun système IA construit pour elles. Il reste tout à faire.
+Elles ont des dizaines de problèmes qui leur coûtent du temps et de l’argent, et elles savent absolument pas quoi installer, ni comment. Des geeks de l’IA, y’en a plein. Des gens qui comprennent aussi le business, y’en a très peu.
+Le geek de l’IA
+Il connaît tous les outils. Mais demande-lui combien un appel manqué coûte à un plombier, il a aucune idée.+
+Le mec du business
+Il voit tout de suite où l’entreprise perd de l’argent. Mais il sait pas quel système installer pour régler ça.
+L’intégrateur IALes deux à la fois
+1Il repère
+le problème qui coûte le plus cher au patron.
+2Il calcule
+combien ça lui coûte de rien faire (le coût d’opportunité).
+3Il montre
+combien ça va lui rapporter pour chaque euro payé (le ROI).
+4Il installe
+le système IA qui règle le problème.
+C’est cette double compétence qui fait de l’intégrateur IA le profil le plus voulu de 2027.
+C’est ce métier-là que je t’apprends, en 1-1.
 Concrètement, tu vends quoi ?
 Personne n’achète de l’IA.Ils achètent du temps et de l’argent.
 Un vendeur de cuisines s’en fout de ton agent vocal (une IA qui répond au téléphone). Il paie pour avoir des rendez-vous dans son agenda, avec des gens prêts à acheter. Voilà le système avec lequel mon agence a fait ses premiers 30 000€ par mois, en le vendant à des agents immobiliers.
@@ -93,39 +126,68 @@ samedi 7 mars
 7
 Rendez-vous avec JuliePropriétaire, budget 15 000 €, projet pour avril. Elle a confirmé hier.
 Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
-Et ça se facture combien ?Des vrais contrats, pas des exemples.
+Et ça se facture combien ?
+Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenaires du Scaling Lab’.
 15 000$Moi. Un seul système, facture payée d’un coup.
 Voir la preuvePreuve : 15 000$
-7 000€ + 5 000€Rayane et Julien, élèves. Deux clients dans la rénovation, payés d’avance.
+7 000€ + 5 000€Rayane et Julien. Deux clients dans la rénovation, payés d’avance.
 Voir la preuvePreuve : 7 000€ + 5 000€
 30 000€ / anRayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.
 Voir la preuvePreuve : 30 000€ / an
-6 000€ + 350€/moisYannis, élève, parti de zéro. Signé pendant son premier mois.
+6 000€ + 350€/moisYannis, parti de zéro. Signé pendant son premier mois.
 Voir la preuvePreuve : 6 000€ + 350€/mois
 2 000€ + 150€/rdvYannis. Des frais d’installation, puis un prix par rendez-vous livré.
 Voir la preuvePreuve : 2 000€ + 150€/rdv
 Je veux vendre ça
 Le fondateur
 Je m’appelle Abdé Chan.
-J’ai ma propre agence IA sur le marché américain : 723k$ encaissés, 86% de marge, une équipe de trois.
+J’ai ma propre agence IA sur le marché américain : plus de 850k$ encaissés, 86% de marge, une équipe de trois.
 J’ai commencé en 2021, étudiant fauché. 1 700€ gagnés en 6 mois. J’ai même claqué 2 000€, sur les 2 500€ de mes stages, dans un service qui devait me trouver des clients. Zéro résultat : mon offre était éclatée.
 Et je ne sais pas coder. J’ai séché mes cours de code. Aujourd’hui, Claude Code (une IA qui code à ta place) construit en quelques jours ce qui prenait des semaines à une équipe.
 Contrairement à mes concurrents, je fais la grande majorité de mon argent avec le business que je t’apprends.
-200+ vidéos gratuites
+Bosser avec moi
+Vérifie par toi-même
+Va voir avant de me croire
+Tout est public. Sur Instagram, les résultats sont en story à la une. Sur mes deux chaînes YouTube, je montre ce que je vends et ce que mon agence encaisse, chiffres à l’écran.
 its.abdechan
-30 000+ abonnés
-Voir mon Instagram
-« J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers. »
-START HERE
-Résultats 12
-Résultats 11
-Résultats 10
-Valeur 6
-Valeur 5
-Valeur 4
-Life 3
-34 000$ en un moisAvril 2026. Je montre les chiffres de l’agence à l’écran dans cette vidéo.
-3,2M de vues en 30 joursSur Instagram, dont 3,2% seulement grâce à la pub.
+13publications
+31,8 kfollowers
+282suivi(e)s
+Abde ChanOwner @ai.scalinglab🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽taap.it/500k-en-agence-ia
+SuivreMessage
+START HERELife 3Résultats 12Valeur 6Valeur 5Résultats 11Valeur 4Life 2Résultats 10Valeur 3
+Ouvrir mon Instagram
+Ma chaîne principale @abdechan
+173 vidéos gratuitesVoir la chaîneVoir
+21:24
+Comment je vends de simples infrastructures IA à des boomersUn peu moins de 10 000$ générés en 4 jours. Je te montre les systèmes que j’ai vendus, et comment je m’y suis pris.
+Ma nouvelle chaîne @itsabdechan
+Mes dernières vidéosVoir la chaîneVoir
+28:44
+De 5k à 30k€ par mois avec mon agence IAUn peu plus de 34 000$ générés en avril 2026. Je montre les chiffres de l’agence, puis la méthode palier par palier.
+Tu pars de zéro ?
+Zéro client mais t’as la dalle ?T’es au bon endroit
+J’accompagne aussi des débutants complets qui veulent leur part du gâteau dans l’IA. Zéro client, zéro audience, zéro ligne de code. Je te suis en 1-1, tu suis le plan d’action bêtement, et tu manges. Comme Yannis. Comme Simon.
+Yannis
+N’avait jamais vendu de services à des entreprises
+1er mois
+Un devis signé à
+6 000€ + 350€ par mois
+2 mois et demi
+17 540€ signés, dont 9 000€ déjà encaissés
+Simon
+Sortait de son stage étudiant
+5 semaines
+Son premier client, à
+3 000€
+Ensuite
+Un nouveau client signé à
+1 400€
+MaxDe 0 à 7 000€ par mois en 4 mois
+AdamSes premiers 10 000€ en partant débutant
+KaimAucun business avant, 63 appels récupérés en 2 jours pour un garage
+Ce sont leurs résultats, avec leur travail. Les tiens dépendront du tien.
+Je pars de zéro, je postule
 Le diagnostic
 Les 4 choses qui tuent ton agence
 T’en as au moins une. Et si t’as pas encore commencé, t’es en train de préparer la tienne.
@@ -196,7 +258,7 @@ Ce que t’as exactement
 Tout ce que tu reçoisle jour où tu rejoins
 Voilà ce que t’as, ligne par ligne. C’est aussi ce qui est écrit dans ton contrat.
 Moi, en direct
-Pas un coach que j’ai sous-payé. Moi.
+Tu me parles à moi, tout le long.
 Jusqu’à 9 appels par mois en visio, de 45 minutes à 1 h 30.
 Un Slack privé : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
 Un suivi de tes chiffres. Si tu traînes, je te tire les oreilles.
@@ -290,8 +352,8 @@ La pub, avec des preuves derrière
 Tes chiffres suivis chaque semaine
 Tu sais ce que te coûte un client, et ce qu’il te rapporte.
 Et les 2 derniers mois, on corrige ce qui coince et on pousse ce qui marche.
-Résultats des élèves
-Ils partaientdu même endroit que toi
+Les partenaires du Scaling Lab’
+Ils partaientdu même endroit que toi
 Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Ne confonds pas les deux.
 6interviews
 3 h 20de vidéo
@@ -308,7 +370,7 @@ AbdouExperts-comptables, au Canada0  à 15k$canadiens, encaissés sur un mois
 29:59
 Arthur et MatysYouTube pour entreprises et infopreneurs1k€  à 9,8k€sur un mois, en 3 mois et demi
 38:04
-ArnaudHabitat, après 4-5 ans bloqué3k€  à 7,3k€sur un mois, au moment de l’interview
+ArnaudHabitat, après 4-5 ans bloqué3k€  à 10k€+par mois. Il était à 7,3k€ le jour de l’interview
 Il pleut au Scaling Lab’
 Leurs messages, tels que je les reçois. Touche une capture pour la lire en grand.
 Yannis17 540 € signés en 2 mois et demi. Ouvrir en grand
@@ -324,17 +386,17 @@ Ce sont leurs résultats. Les tiens dépendront de ton travail et de ton marché
 Postuler
 Avant de postuler
 C’est pour toi ? Sois honnête.
-Le boulot que ça demande, en vrai
-Objectif 5 000€ par mois. Un client te paie 1 500€ par mois, il t’en faut 4. Sur 2 mois, avec des taux de débutant :
-975messages envoyés, soit 23 par jour du lundi au vendredi
-39rendez-vous pris
-27rendez-vous où le patron vient
-4clients signés
-Des taux de départ, pas des promesses. La pub et les vidéos prennent le relais ensuite.
+On va pas se mentir, va falloir taffer
+Compte 2 à 3 heures de deep work par jour, minimum. (Deep work hein. Être sur ta chaise à scroller entre deux prompts Claude, ça compte pas.)
+ProspecterDes messages, des emails, des appels à des patrons. Tous les jours.
+RelancerCeux qui ont pas répondu, ou qui « veulent réfléchir ».
+PublierDu contenu qui montre que tu connais leur métier.
+VendreTes appels de vente, tes propositions, tes signatures.
+Ça se fait à côté des cours ou d’un boulot. Et je te lâche pas dans la nature : tu sais quoi faire chaque jour, et on corrige ensemble à chaque appel.
 Postule si
 Tu pars de zéro et t’as la dalle.
 T’as une agence (sites, pubs, réseaux sociaux) et tu plafonnes.
-Tu peux bloquer 2 heures par jour, du lundi au samedi.
+Tu peux bloquer 2 à 3 heures de deep work par jour, du lundi au samedi.
 T’es prêt à écrire à des patrons qui ne te connaissent pas. Tous les jours.
 Tu préfères qu’on te dise cash ce qui va pas.
 Ne postule pas si
@@ -361,7 +423,7 @@ Le guide est gratuit, mes vidéos aussi.
 C’est quoi la garantie ?
 Ton contrat fixe un montant à ajouter à tes revenus. Si t’as appliqué le plan et que t’y es pas à la fin, je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas. Pas de « satisfait ou remboursé » : ça attire le pire type de client.
 Ça prend combien de temps par semaine ?
-2 heures par jour, du lundi au samedi, c’est le minimum. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
+2 à 3 heures de deep work par jour, du lundi au samedi, c’est le minimum. Dedans il y a la prospection, les relances, le contenu et les appels de vente. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
 Quand est-ce que je signe mon premier client ?
 Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j’ai mis 5-6 mois. Un message que t’envoies aujourd’hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d’une semaine.
 Le marché est pas déjà saturé ?
@@ -396,12 +458,13 @@ Postuler
 Gratuit
 Le guide IA
 24 articles
-YouTube
 Me suivre
-@its.abdechan
+Instagram @its.abdechan
+YouTube @abdechan
+YouTube @itsabdechan
 Confidentialité
 Les résultats cités sont ceux de ces personnes, à un moment donné. Ils dépendent de leur travail et de leur marché, et ne sont pas une promesse de revenu.
-© 2026 Scaling Lab', édité par AC Scaling Ltd
+© 2026 Scaling Lab’, édité par AC Scaling Ltd
 Fermer
 Fermer
 Précédent

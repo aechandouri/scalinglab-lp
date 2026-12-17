@@ -30,7 +30,7 @@ Tu publies de temps en temps, quelques personnes aiment, et aucun patron ne t’
    Filme ton écran : une demande de devis arrive, l’assistant répond, le rendez-vous se pose. Explique ce que ça change dans la journée du patron, sans détailler la technique. Si tu cites un client, demande son accord et donne des chiffres que tu peux prouver.
 4. ### Garde un rythme que tu tiens
 
-   Une vidéo ou un post par semaine, le même jour, vaut mieux qu’une grosse série suivie d’un long silence. Bloque un créneau pour écrire et un autre pour filmer. Le reste de tes 2 heures par jour va à la prospection (contacter toi-même des patrons).
+   Une vidéo ou un post par semaine, le même jour, vaut mieux qu’une grosse série suivie d’un long silence. Bloque un créneau pour écrire et un autre pour filmer. Le reste de tes 2 à 3 heures par jour va à la prospection (contacter toi-même des patrons).
 5. ### Termine par une suite claire
 
    À la fin, propose une seule chose, comme réserver un appel ou voir la démonstration. Puis demande à chaque nouveau rendez-vous comment la personne t’a trouvé, et note sa réponse dans un tableau. Après quelques mois, tu sais quels sujets amènent des clients et lesquels refaire.
@@ -47,7 +47,7 @@ Si tes futurs clients y passent du temps, oui. Sinon, ces réseaux t’apportero
 
 Le contenu peut-il remplacer la prospection ?
 
-Pas au début. Personne ne te connaît encore, donc tes premières vidéos seront peu vues. Envoie 20 à 30 messages par jour et publie à côté. Ton contenu aide déjà : les patrons que tu contactes vont le regarder avant de te répondre.
+Pas au début. Personne ne te connaît encore, donc tes premières vidéos seront peu vues. Écris à des patrons tous les jours et publie à côté. Ton contenu aide déjà : les patrons que tu contactes vont le regarder avant de te répondre.
 
 Peut-on faire écrire ses posts par une IA ?
 

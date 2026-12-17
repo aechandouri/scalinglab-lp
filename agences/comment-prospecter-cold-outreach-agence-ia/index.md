@@ -33,7 +33,7 @@ Tu envoies des messages, et tu reçois du silence.
    En France, écris à des professionnels, avec un objet en rapport avec leur métier et une désinscription facile. Utilise un nom de domaine à part (la partie après le @), jamais ton adresse principale, et augmente les envois petit à petit. Lemlist et Instantly, deux outils d’envoi, t’aident à gérer ça.
 5. ### Compte et corrige chaque semaine
 
-   Vise 20 à 30 messages par jour. Un bon message donne 4 à 7 rendez-vous pour 100 envois. Si personne ne répond, change la première phrase. Si on te répond non, écoute la raison. Modifie une seule chose à la fois, sinon tu ne sauras pas laquelle a compté.
+   Écris à de nouveaux patrons tous les jours, et relance les anciens. Un bon message donne 4 à 7 rendez-vous pour 100 envois. Si personne ne répond, change la première phrase. Si on te répond non, écoute la raison. Modifie une seule chose à la fois, sinon tu ne sauras pas laquelle a compté.
 
 ## En vidéo
 
@@ -47,7 +47,7 @@ Va là où tes patrons répondent. Un dirigeant de cabinet ouvre LinkedIn, un ar
 
 Combien de temps avant les premiers résultats ?
 
-Souvent 2 à 4 semaines entre les messages et leurs premiers résultats. Prévois 2 heures par jour et ne juge rien sur les premiers jours. Beaucoup de gens arrêtent au bout d’une semaine, et leurs réponses arrivent après leur abandon (ballot).
+Souvent 2 à 4 semaines entre les messages et leurs premiers résultats. Prévois 2 à 3 heures par jour et ne juge rien sur les premiers jours. Beaucoup de gens arrêtent au bout d’une semaine, et leurs réponses arrivent après leur abandon (ballot).
 
 Comment éviter le dossier des indésirables ?
 

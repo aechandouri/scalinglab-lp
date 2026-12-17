@@ -21,7 +21,7 @@ Tu travailles beaucoup, et tu ne sais pas dire ce qui marche.
 
 1. ### Messages envoyés et rendez-vous obtenus
 
-   Note tes messages chaque jour, en visant 20 à 30 messages par jour. Le vendredi, calcule combien de rendez-vous tu obtiens. À 4 à 7 rendez-vous pour 100 messages, ton texte marche et tu peux en envoyer plus. En dessous, change la liste ou la première phrase.
+   Note tes messages chaque jour, avec tes relances et tes rendez-vous. Le vendredi, calcule combien de rendez-vous tu obtiens. À 4 à 7 rendez-vous pour 100 messages, ton texte marche et tu peux en envoyer plus. En dessous, change la liste ou la première phrase.
 2. ### Rendez-vous tenus
 
    Compare ceux qui ont eu lieu avec ceux qui étaient prévus. Avec de bons rappels, 70 à 80 % des gens se présentent. Si tu en es loin, regarde les messages envoyés entre la réservation et l’appel, et le délai : un rendez-vous fixé trop loin s’oublie.

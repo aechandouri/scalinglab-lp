@@ -30,7 +30,7 @@ Tu as les outils et une idée d’offre, mais personne n’a encore signé.
    Un paiement par rendez-vous, un essai payant de courte durée, ou une garantie : tu continues sans facturer ton travail jusqu’à atteindre l’objectif. Ton prix peut être plus bas que ceux de tes futurs clients, et tu dis pourquoi : tu veux un cas à montrer, avec un témoignage.
 4. ### Envoie des messages tous les jours
 
-   20 à 30 messages par jour, à des patrons du même métier, pendant des semaines. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. Avec des inconnus, vise au minimum 15 % de rendez-vous signés. Note chaque envoi et chaque réponse dans un tableau.
+   Écris chaque jour à des patrons du même métier et relance ceux qui n’ont pas répondu, pendant des semaines. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. Avec des inconnus, vise au minimum 15 % de rendez-vous signés. Note chaque envoi et chaque réponse dans un tableau.
 5. ### Livre, mesure, demande un témoignage
 
    Relève les chiffres du client avant de commencer, puis après. Préviens-le dès que quelque chose coince, sans attendre qu’il s’en rende compte. Quand le résultat est là, demande un témoignage filmé et le nom d’un confrère que ça pourrait intéresser.
@@ -59,7 +59,7 @@ Cherche où ça bloque : pas assez de demandes, des gens mal rappelés, ou des 
 
 Faut-il quitter son travail pour se lancer ?
 
-Non. 2 heures par jour, avant ou après ta journée, suffisent pour démarrer. Garde ton salaire tant que ton agence ne le remplace pas. Quand le loyer du mois dépend du prochain contrat, tu acceptes des clients que tu aurais dû refuser.
+Non. 2 à 3 heures par jour, avant ou après ta journée, suffisent pour démarrer. Garde ton salaire tant que ton agence ne le remplace pas. Quand le loyer du mois dépend du prochain contrat, tu acceptes des clients que tu aurais dû refuser.
 
 ## Le faire avec moi
 

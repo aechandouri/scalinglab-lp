@@ -1,6 +1,6 @@
 # Scaling Lab'
 
-> L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
+> L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA, même en partant de zéro : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
 
 Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous.
 
@@ -8,7 +8,7 @@ Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophon
 - Places : quatre personnes par mois au maximum, sur candidature.
 - Prix : plusieurs milliers d'euros, fourchette donnée dans le formulaire de réservation.
 - Garantie : un objectif de revenu écrit dans le contrat. S'il n'est pas atteint alors que le plan a été appliqué, l'accompagnement continue gratuitement jusqu'à ce qu'il le soit.
-- Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. 723 000 $ encaissés au total, 86 % de marge, une équipe de trois.
+- Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. Plus de 850 000 $ encaissés au total, 86 % de marge, une équipe de trois.
 - Candidature : https://lescalinglab.com/#apply
 
 ## Résultats d'élèves
@@ -37,7 +37,7 @@ Plusieurs milliers d'euros. La fourchette est écrite dans le formulaire, avant 
 Ton contrat fixe un montant à ajouter à tes revenus. Si t'as appliqué le plan et que t'y es pas à la fin, je continue à t'accompagner gratuitement jusqu'à ce que ce soit le cas. Pas de « satisfait ou remboursé » : ça attire le pire type de client.
 
 ### Ça prend combien de temps par semaine ?
-2 heures par jour, du lundi au samedi, c'est le minimum. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
+2 à 3 heures de deep work par jour, du lundi au samedi, c'est le minimum. Dedans il y a la prospection, les relances, le contenu et les appels de vente. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
 
 ### Quand est-ce que je signe mon premier client ?
 Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j'ai mis 5-6 mois. Un message que t'envoies aujourd'hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d'une semaine.
@@ -87,5 +87,5 @@ N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes client
 - [Comment utiliser GoHighLevel pour ton agence IA](https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/) : Monter un premier système dans GoHighLevel : les demandes, la réponse automatique, les rappels, puis un modèle à copier chez chaque client.
 
 ## Liens officiels
-- YouTube : https://www.youtube.com/@abdechan
+- YouTube : https://www.youtube.com/@abdechan (173 vidéos) et https://www.youtube.com/@itsabdechan (nouvelle chaîne)
 - Instagram : https://www.instagram.com/its.abdechan/

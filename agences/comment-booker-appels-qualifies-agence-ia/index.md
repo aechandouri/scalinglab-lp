@@ -21,7 +21,7 @@ Ton agenda est vide, ou rempli de gens qui ne signeront jamais.
 
 1. ### Contacte du monde chaque jour
 
-   Vise 20 à 30 messages par jour, à des patrons du même métier. Quand ton message marche, compte 4 à 7 rendez-vous pour 100 messages. Si tu en es loin, change d’abord la liste ou la première phrase. Envoyer plus ne répare pas un message flou.
+   Bloque 2 à 3 heures de travail concentré par jour : nouveaux messages à des patrons du même métier, relances, contenu. Quand ton message marche, compte 4 à 7 rendez-vous pour 100 messages. Si tu en es loin, change d’abord la liste ou la première phrase. Envoyer plus ne répare pas un message flou.
 2. ### Dis à quoi sert l’appel
 
    Sur ta page de réservation, écris pour qui est l’appel, ce que vous allez regarder ensemble et combien de temps ça dure. « On regarde combien de demandes de devis restent sans réponse chez vous » donne plus envie de cliquer que « Appel découverte ».

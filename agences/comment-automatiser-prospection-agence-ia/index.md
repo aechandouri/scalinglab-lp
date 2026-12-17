@@ -59,7 +59,7 @@ Je te le déconseille. Garde l’IA vocale pour les gens qui ont rempli un formu
 
 Combien de temps avant les premiers résultats ?
 
-Les messages envoyés aujourd’hui donnent souvent leurs résultats 2 à 4 semaines plus tard. Même avec des outils, garde 2 heures par jour pour la prospection : choisir les entreprises, relire, répondre vite à ceux qui s’intéressent. Juge ton système sur un mois complet.
+Les messages envoyés aujourd’hui donnent souvent leurs résultats 2 à 4 semaines plus tard. Même avec des outils, garde 2 à 3 heures par jour pour la prospection : choisir les entreprises, relire, répondre vite à ceux qui s’intéressent. Juge ton système sur un mois complet.
 
 ## Le faire avec moi
 

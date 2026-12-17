@@ -24,7 +24,7 @@ Tu travailles tous les soirs, et tu n’as toujours pas signé.
    Dis ce que le patron reçoit, comme des demandes de devis ou des appels manqués rattrapés. Relis ta phrase d’offre et enlève le mot IA. Si elle ne veut plus rien dire, tu vendais l’outil. Réécris-la avec un résultat qu’il peut compter à la fin du mois.
 2. ### Construire au lieu de vendre
 
-   J’ai passé des mois à construire des systèmes que personne ne m’avait demandés. Claude Code (une IA qui code à ta place) rend ça encore plus tentant. Monte une seule démonstration, puis consacre 2 heures par jour à contacter des patrons jusqu’à ce que ton agenda se remplisse.
+   J’ai passé des mois à construire des systèmes que personne ne m’avait demandés. Claude Code (une IA qui code à ta place) rend ça encore plus tentant. Monte une seule démonstration, puis consacre 2 à 3 heures par jour à contacter des patrons jusqu’à ce que ton agenda se remplisse.
 3. ### Parler à tout le monde
 
    Un message écrit pour toutes les entreprises n’intéresse aucun patron en particulier. Choisis un métier où chaque vente rapporte beaucoup et tiens-le assez longtemps pour avoir des réponses. Elles arrivent souvent 2 à 4 semaines plus tard. Change ton message avant de changer de métier.

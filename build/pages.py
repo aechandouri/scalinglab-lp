@@ -117,7 +117,7 @@ Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophon
 - Places : quatre personnes par mois au maximum, sur candidature.
 - Prix : plusieurs milliers d'euros, fourchette donnée dans le formulaire de réservation.
 - Garantie : un objectif de revenu écrit dans le contrat. S'il n'est pas atteint alors que le plan a été appliqué, l'accompagnement continue gratuitement jusqu'à ce qu'il le soit.
-- Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. 723 000 $ encaissés au total, 86 % de marge, une équipe de trois.
+- Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. Plus de 850 000 $ encaissés au total, 86 % de marge, une équipe de trois.
 - Candidature : https://lescalinglab.com/#apply
 
 ## Résultats d'élèves
@@ -137,7 +137,7 @@ Ces résultats dépendent du travail et du marché de chacun et ne sont pas une 
 {arts}
 
 ## Liens officiels
-- YouTube : https://www.youtube.com/@abdechan
+- YouTube : https://www.youtube.com/@abdechan (173 vidéos) et https://www.youtube.com/@itsabdechan (nouvelle chaîne)
 - Instagram : https://www.instagram.com/its.abdechan/
 ''', encoding='utf-8')
 print('pages ok', len(A), 'articles')

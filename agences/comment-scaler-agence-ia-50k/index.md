@@ -21,7 +21,7 @@ Ton agence tourne, et tout passe encore par toi.
 
 1. ### Garde une offre et un métier
 
-   Le même système pour le même métier, avec quelques réglages par client. Laisse finir les contrats qui sortent de ce cadre. Rayane et Julien, deux élèves, n’ont gardé que la rénovation et ont signé plus de 70 000 € de contrats en un mois. Ce résultat est le leur, pas une promesse.
+   Le même système pour le même métier, avec quelques réglages par client. Laisse finir les contrats qui sortent de ce cadre. Rayane et Julien, deux élèves, n’ont gardé que la rénovation et ont signé plus de 70 000 € de contrats en un mois. C’est leur résultat, le tien dépendra de ton travail.
 2. ### Stabilise l’arrivée des clients
 
    Avant de recruter, fais tourner au moins deux sources de rendez-vous, par exemple la prospection (contacter toi-même des patrons) et des vidéos. La publicité arrive bien à ce moment-là, parce que tu as des résultats à montrer. Un seul bon mois ne suffit pas pour payer quelqu’un.

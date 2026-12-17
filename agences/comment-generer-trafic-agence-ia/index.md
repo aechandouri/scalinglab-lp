@@ -21,7 +21,7 @@ Tu sais livrer, mais personne ne te connaît dans le métier que tu vises.
 
 1. ### Commence par la prospection
 
-   Tu contactes toi-même des patrons qui ne te connaissent pas, par email, message ou note vocale. Prévois 2 heures par jour et 20 à 30 messages. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. En prime, tu apprends ce que les patrons répondent.
+   Tu contactes toi-même des patrons qui ne te connaissent pas, par email, message ou note vocale. Prévois 2 à 3 heures de travail concentré par jour. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. En prime, tu apprends ce que les patrons répondent.
 2. ### Ajoute du contenu
 
    Réponds en vidéo aux questions que ces patrons te posent. YouTube et LinkedIn conviennent bien quand tu vends à des entreprises. Une vidéo utile continue d’amener du monde longtemps après sa sortie. Elle rassure aussi les gens que tu contactes ailleurs et qui viennent vérifier qui tu es.

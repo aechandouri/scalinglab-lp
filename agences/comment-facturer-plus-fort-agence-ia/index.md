@@ -1,143 +1,64 @@
 ---
-title: Comment facturer plus fort en agence IA | Scaling Lab'
-description: Comment augmenter ses tarifs en agence IA — de 500-1500€ à 3000-8000€ par client. Méthode de pricing axé valeur par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Facturer plus cher avec son agence IA | Scaling Lab'
+description: Calculer ton prix à partir de ce que tu rapportes au client, choisir une forme de paiement selon tes preuves, et augmenter sans perdre tes clients.
+url: https://lescalinglab.com/agences/comment-facturer-plus-fort-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment facturer plus fort avec ton agence IA — de 500 à 5 000 €
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment facturer plus cher avec ton agence IA
 
-# Comment facturer plus fort avec ton agence IA — de 500 à 5 000 €
+Ton prix se calcule sur ce que tu rapportes au client. Ton temps passé et le coût de tes outils ne l’intéressent pas.
 
-La différence entre 500 € et 5 000 € pour le même travail, c'est uniquement le positionnement, l'offre et la confiance — pas la complexité technique.
+Tu travailles beaucoup pour des clients qui paient peu.
 
-2k–15k€
+- Tu fixes ton prix en regardant ce que demandent les autres.
+- Tu annonces un montant sans savoir ce que vaut une vente chez ton client.
+- Tu n’as jamais proposé plus cher, donc tu ne sais pas si on te dirait oui.
+- Tes plus petits clients te prennent le plus de soirées.
 
-fourchette setup projet dans le programme
+## Calculer et annoncer ton prix
 
-30 000 €
+1. ### Demande ce que vaut une vente
 
-contrat signé par Ryan (BTP)
+   En rendez-vous, demande combien rapporte une vente en moyenne, ce qui reste une fois le travail payé, et combien de rendez-vous finissent en contrat. La plupart des patrons connaissent la réponse à peu près. Sans ces chiffres, ton prix est une devinette, et il le sent.
+2. ### Fais le calcul avec lui
 
-×2,3
+   Prends le nombre de rendez-vous que tu amènes. Multiplie par la part des gens qui viennent, par la part qui signe, puis par ce qu’il gagne sur une vente. Tu obtiens ce que ton système lui rapporte par mois. Ton prix doit en rester une petite partie.
+3. ### Adapte la forme du prix à tes preuves
 
-ticket moyen élèves après le programme
+   Sans résultat à montrer, fais-toi payer au rendez-vous ou avec une garantie. Avec des résultats, passe à des frais d’installation plus un montant mensuel. Plus tard, propose un lot de rendez-vous payé d’avance, ou l’année entière contre une remise.
+4. ### Change de clients avant de changer de tarif
 
-Le problème réel
+   Le même travail vaut plus chez une entreprise dont chaque vente rapporte beaucoup. Un installateur solaire peut te payer un prix qu’un petit commerce ne pourra jamais sortir. Si tout le monde te trouve trop cher, regarde d’abord à qui tu parles.
+5. ### Augmente dès que tu as une preuve
 
-Tu travailles 60 heures par semaine pour 3 000 €/mois alors que la même infrastructure vaut 10 fois plus ailleurs.
+   Le jour où tu as un résultat chiffré et un témoignage, double ton prix pour les clients suivants. Quelques personnes diront non, c’est prévu. Garde tes clients actuels à leur tarif jusqu’au renouvellement, et préviens-les à l’avance de ce qui va changer.
 
-- ✕
-  Tu fixes tes prix en regardant ce que font tes concurrents sur LinkedIn — et tout le monde est au plancher
-- ✕
-  Tu penses que le client ne peut pas payer plus — mais tu ne lui as jamais proposé
-- ✕
-  Tu vends une prestation technique et non une transformation commerciale
-- ✕
-  Tu as peur d'augmenter — et cette peur coûte des dizaines de milliers d'euros par an
+## En vidéo
 
-La méthode
+[Vendre une infrastructure de croissance IA](https://www.youtube.com/watch?v=sR30bykcK4g)[Comment faire grandir le contrat d’un client](https://www.youtube.com/watch?v=aKnuQys0xAs)
 
-## Le framework de pricing à la valeur
+## Questions
 
-1
+Quand peut-on augmenter ses prix ?
 
-Calculer la valeur générée, pas ton coût
+Dès que tu peux montrer un résultat obtenu pour un client du même métier. Commence avec le prochain client et laisse tranquille celui qui vient de signer. Si presque tout le monde accepte sans discuter, ton prix est sans doute encore bas.
 
-Si ton infrastructure génère 5 RDV/mois à ton client, et que son taux de closing est de 30% à 2 000 € de ticket : 5×0.3×2 000 = 3 000 €/mois de CA supplémentaire. Facturer 1 500 €/mois est une évidence.
+Comment annoncer une hausse à un client actuel ?
 
-2
+Préviens-le bien avant le renouvellement, au téléphone puis par écrit. Rappelle ce que le système lui a ramené depuis le début, puis donne le nouveau montant et la date. Laisse-lui le choix entre le nouveau tarif et une version réduite du service.
 
-Présenter le ROI avant le prix
+Faut-il facturer à l’heure ?
 
-Montre d'abord ce que le client gagne. Quand le ROI est clair (3x minimum), le prix devient une formalité. Abdé enseigne : présente la valeur, puis le prix. Jamais l'inverse.
+Non, ça te pénalise quand tu travailles vite. Claude Code (une IA qui code à ta place) monte en quelques jours ce qui prenait des semaines. Facture ce que le client obtient et le suivi. Garde l’heure pour une petite demande en dehors du contrat.
 
-3
+Paiement au résultat ou montant mensuel ?
 
-Structurer un ticket en 3 niveaux
+Au résultat quand tu débutes, le patron risque peu et tu prouves ce que tu sais faire. Si ses contrats mettent des mois à se signer, fais-toi payer au rendez-vous. Dans les métiers réglementés, comme la santé ou le droit, vérifie d’abord que ce type de paiement est autorisé.
 
-Setup unique : 3 000-8 000 €. Retainer mensuel : 1 000-2 500 €. Upsell additionnel : +1 500-3 000 €. Trois niveaux de revenus par client.
+## Le faire avec moi
 
-4
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-La psychologie du prix haut
-
-Un prix élevé qualifie les clients sérieux. Les clients à 500 €/mois sont 3x plus chronophages que les clients à 3 000 €/mois. Monter les prix réduit souvent la charge de travail.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — 30 Milles balles en vendant une infrastructure de croissance IA
-
-« niche du BTP. Et la raison pour laquelle on arrive à vendre des I à 30000 balles à des clients pendant que toi tu galères à vendre des workflow sur NN, OK, pour trier les emails du plus urgent au moins urgent, c'est simple, c'est que on vend du résultat, on leur vend exactement ce qu'ils veulent. La raison pour laquelle ces personnesl travaillent »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=sR30bykcK4g)
-
-[▶ YouTube
-
-Abdé Chan — pov : tu expliques à ton élève comment transformer un client à 3k€ en client à 7k€
-
-« oblème et que c'était quelque chose qui existait vraiment dans la niche. Les trucs dont pareil dont on sait que ça va marcher pour tout le monde, c'est évidemment l'infrastructure de génération de rendez-vous. Donc là, on va leur faire ads plus bot de booking qui va qualifier les prospects et les convertir dans le calendrier plus un workflow de pré »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=aKnuQys0xAs)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment garantir des résultats à ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-garantir-resultats-clients-agence-ia/)
-[Comment générer du trafic qualifié pour une agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-generer-trafic-agence-ia/)
-[Comment gérer l'objection prix et ne plus baisser ses tarifs
-
-Lire le guide →](https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/)
-[Comment livrer ses clients avec une agence IA — sans te n…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/)
-[Comment négocier et structurer ses contrats pour une agen…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Comment justifier des prix élevés à ses clients ?
-
-En quantifiant le ROI avant de présenter le prix. Si ton infrastructure génère 8 RDV/mois au client avec un ticket moyen de 3k€, 15 000€ de setup est justifiable en quelques secondes.
-
-À partir de quel niveau d'expérience peut-on facturer 5k€+ ?
-
-Dès le deuxième ou troisième client si tu as un cas client à montrer. La première infrastructure peut être vendue à 1 500-2 500 € contre témoignage vidéo. La deuxième à 3 000-5 000 €. La troisième à 5 000-10 000 €.
-
-Comment annoncer une hausse de prix à ses anciens clients ?
-
-Tu n'augmentes pas les anciens clients — tu construis le nouveau prix pour les nouveaux clients. Les anciens continuent au même tarif jusqu'à renouvellement, où tu proposes le nouveau pack. Aucun choc, aucune friction.
-
-Comment upsell un client existant ?
-
-Attends le premier résultat significatif (généralement 30-60 jours). Présente le service complémentaire comme une « prochaine étape logique » basée sur les résultats obtenus. Le client satisfait dit oui dans plus de 50% des cas.
-
-Quel est le bon ticket pour démarrer ?
-
-Abdé recommande 1 500-2 500€ pour le premier client (pour apprendre à livrer), puis 3 000-5 000€ pour le deuxième et au-delà. Jamais en dessous de 1 000€ — en dessous, tu travailles à perte compte tenu du temps investi.
+[Postuler](https://lescalinglab.com/#apply)

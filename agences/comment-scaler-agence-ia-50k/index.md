@@ -1,135 +1,71 @@
 ---
-title: Comment scaler une agence IA à 50k€/mois | Scaling Lab'
-description: La stratégie pour passer de 10k à 50k€/mois avec une agence IA — systèmes, recrutement, délégation. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Scaler son agence IA sans tout faire seul | Scaling Lab'
+description: Dans quel ordre faire grandir une agence IA : une seule offre, deux sources de clients, une livraison écrite, un prix plus haut, puis recruter.
+url: https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment scaler son agence IA au-delà de 10k€/mois
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment scaler ton agence IA sans tout faire toi-même
 
-# Comment scaler son agence IA au-delà de 10k€/mois
+Scaler, c’est faire grandir l’agence sans que tes heures grandissent avec. Personne ne peut te garantir un palier de revenu, mais l’ordre des étapes change peu d’une agence à l’autre.
 
-Le passage de 10k à 50k€/mois n'est pas linéaire. Ce qui t'a amené à 10k va t'empêcher d'aller plus loin — si tu ne changes pas ta structure.
+Ton agence tourne, et tout passe encore par toi.
 
-350k€/an
+- Tu vends la journée et tu livres le soir.
+- Quand tu livres beaucoup, tu ne contactes plus personne, et le mois suivant est vide.
+- Tu voudrais recruter, mais rien n’est écrit.
+- Tu acceptes encore des clients hors du métier que tu vises.
 
-revenue agence Qualifieds à 3 personnes
+## L’ordre dans lequel faire grandir ton agence
 
-86%
+1. ### Garde une offre et un métier
 
-marges nettes maintenues en scalant
+   Le même système pour le même métier, avec quelques réglages par client. Laisse finir les contrats qui sortent de ce cadre. Rayane et Julien, deux élèves, n’ont gardé que la rénovation et ont signé plus de 70 000 € de contrats en un mois. Ce résultat est le leur, pas une promesse.
+2. ### Stabilise l’arrivée des clients
 
-3 recrutements
+   Avant de recruter, fais tourner au moins deux sources de rendez-vous, par exemple la prospection (contacter toi-même des patrons) et des vidéos. La publicité arrive bien à ce moment-là, parce que tu as des résultats à montrer. Un seul bon mois ne suffit pas pour payer quelqu’un.
+3. ### Écris la livraison, puis confie-la
 
-pour passer de 10k à 30k€/mois
+   Filme chaque tâche qui revient et note les étapes. Confie d’abord l’installation et les réglages à un freelance, sur un client, puis sur plusieurs. Vérifie toi-même avant chaque mise en ligne. Tu récupères des heures pour vendre et parler à tes clients.
+4. ### Monte ton prix avant ton volume
 
-Le problème réel
+   Avec des preuves, de nouveaux clients acceptent un prix plus haut. Quelques contrats bien payés se suivent mieux qu’une longue liste de petits. Tu peux aussi proposer l’année payée d’avance contre une remise : tu as alors de quoi recruter sans te mettre à découvert.
+5. ### Confie les premiers échanges de vente
 
-Tu es à 10k€/mois mais tu travailles comme un salarié 60h/semaine et tu ne sais pas comment déléguer sans tout casser.
+   Quelqu’un peut envoyer les messages, trier les réponses et caler les rendez-vous, avec un texte qui marche déjà entre tes mains. Reste longtemps la personne qui signe les contrats, parce que tu y entends ce que veulent les patrons et ce qui les freine.
+6. ### Pilote avec peu de chiffres
 
-- ✕
-  Tu es le goulot d'étranglement de ton agence — tout passe par toi
-- ✕
-  Tu veux recruter mais tu as peur de perdre la qualité ou de manager mal
-- ✕
-  Tes processus ne sont pas documentés — impossible de déléguer ce que tu n'as pas formalisé
-- ✕
-  Tu n'as pas distingué les activités qui génèrent du revenu de celles qui en consomment
+   Rendez-vous obtenus, contrats signés, argent encaissé, marge (ce qui reste une fois tout payé), clients perdus. Une page, une fois par semaine. Si l’agence encaisse plus et garde moins, regarde d’abord quels clients te prennent le plus d’heures.
 
-La méthode
+## En vidéo
 
-## Le framework de scale en 4 phases
+[Quand abandonner ton offre d’agence pour une meilleure](https://www.youtube.com/watch?v=zNQrYw7AMEc)
 
-1
+## Questions
 
-Phase 1 : Industrialiser le produit (0-10k)
+Peut-on viser un montant précis par mois ?
 
-Un snapshot GoHighLevel par niche, un onboarding standardisé, un reporting automatique. Ton produit doit être livrable sans toi avant de recruter.
+Fixe-toi un objectif et remonte le calcul : nombre de clients, rendez-vous, messages par jour. Pars de 15 % de signatures au minimum et de 70 à 80 % de présents. Personne ne peut te garantir ce montant, et ce qu’il te reste à la fin du mois compte davantage.
 
-2
+Quand faire son premier recrutement ?
 
-Phase 2 : Déléguer la livraison (10-25k)
+Quand ta livraison est écrite, que tes semaines sont pleines et que tes contrats en cours couvrent cette dépense plusieurs mois. Commence par un freelance à la mission. Si tu passes ton temps à réexpliquer, tes procédures ne sont pas encore prêtes.
 
-Recruter un technicien junior pour les déploiements. Ton rôle : vente et stratégie client. Sa mission : exécution technique. ROI immédiat si ta livraison est documentée.
+Qui recruter en premier ?
 
-3
+En général, quelqu’un pour la technique et les installations, parce que ces tâches se répètent et s’expliquent bien. Si ta livraison est déjà légère, prends plutôt quelqu’un pour envoyer les messages. Note où passent tes heures pendant deux semaines avant de choisir.
 
-Phase 3 : Déléguer l'acquisition (25-50k)
+Peut-on grandir en restant seul ?
 
-Un closer junior ou un setter qui gère les premières étapes du funnel. Tu closes uniquement les gros deals. Coût : 1 000-2 000 €/mois + commission. ROI : 3x minimum.
+Oui, jusqu’à un certain point. Claude Code (une IA qui code à ta place) et un système identique pour tous te font gagner beaucoup de temps. La limite vient du nombre de clients à suivre. En montant tes prix, tu la repousses sans gérer d’équipe.
 
-4
+Comment garder ses marges en grandissant ?
 
-Phase 4 : Piloter par les métriques (50k+)
+Compte chaque mois les heures et les frais de chaque client. Recrute pour un travail précis, avec une période d’essai. Méfie-toi aussi des abonnements d’outils qui s’empilent (ouvre ton relevé bancaire, on en reparle).
 
-Tu n'exécutes plus — tu analyses les KPIs et tu décides. Abdé a atteint cette phase à 3 personnes et 350k€/an. La structure prime sur le volume.
+## Le faire avec moi
 
-Ce qu'Abdé Chan dit sur le sujet
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-[▶ YouTube
-
-Abdé Chan — Pourquoi abandonner ton agence IA à 10k/mois va te faire scaler à +50k/mois
-
-« . Mais on parle beaucoup moins de ce skill là qui est pourtant absolument essentiel si aujourd'hui tu as une agence ou même tout autre type de business qui est celui de savoir quand abandonner, savoir quand quitter le navire pour prendre un navire bien meilleur, un meilleur véhicule pour atteindre ta situation désirée. Récemment, je suis tombé sur »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=zNQrYw7AMEc)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment upseller ses clients et passer de 3k€ à 7k€+ par…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-upsell-clients-agence-ia/)
-[Comment utiliser GoHighLevel pour lancer et scaler son ag…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/)
-[Comment automatiser sa prospection pour générer des leads…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/)
-[Comment booker des appels de vente qualifiés pour ton age…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-booker-appels-qualifies-agence-ia/)
-[Comment choisir la bonne niche pour ton agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quand est-il temps de recruter dans son agence IA ?
-
-Quand tu passes plus de 20% de ton temps sur des tâches répétitives et documentables. En pratique : autour de 8 000-12 000€/mois de revenu récurrent, quand tu as un produit industrialisé à déléguer.
-
-Comment recruter sans prendre de risque financier ?
-
-Commence par un technicien en freelance ou à mi-temps sur mission spécifique. Pas de CDI immédiat. Teste la délégation sur 2-3 clients. Si ça fonctionne, fidélise. Si ça ne fonctionne pas, tu n'as pas de charge fixe à absorber.
-
-Peut-on scaler une agence IA en restant seul ?
-
-Jusqu'à 15 000-20 000€/mois avec des systèmes très industrialisés. Au-delà, la limite physique arrive. Abdé est passé à 30k€+/mois en introduisant 2 personnes au bon moment.
-
-Quel est le premier recrutement à faire ?
-
-Un technicien GoHighLevel. C'est la tâche la plus consommatrice de temps, la plus documentable, et la plus facile à déléguer. Une fois la livraison déléguée, tu te concentres sur la vente — qui est le seul levier de croissance.
-
-Comment maintenir les marges en scalant ?
-
-En industrialisant avant de recruter. Chaque recrutement doit être justifié par un calcul ROI simple : le coût du recrutement doit être amorti en moins de 3 mois par le revenu supplémentaire généré.
+[Postuler](https://lescalinglab.com/#apply)

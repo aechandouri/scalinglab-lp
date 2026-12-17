@@ -1,149 +1,68 @@
 ---
-title: Comment prospecter en cold outreach agence IA | Scaling Lab'
-description: Système de cold outreach pour agence IA — email, LinkedIn, séquence en 7 touchpoints. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Prospecter en cold outreach pour son agence IA | Scaling Lab'
+description: Une méthode de prospection à froid pour agence IA : la liste, le premier message, les relances, les règles à respecter par email et quoi compter.
+url: https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment prospecter en cold outreach pour remplir son pipeline agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment prospecter en cold outreach pour ton agence IA
 
-# Comment prospecter en cold outreach pour remplir son pipeline agence IA
+Le cold outreach, c’est contacter des patrons qui ne te connaissent pas, par email, LinkedIn ou note vocale. Ça coûte surtout du temps, et il faut s’y mettre tous les jours.
 
-Le cold outreach est le canal d'acquisition le moins coûteux et le plus contrôlable qu'une agence IA puisse opérer. Mais fait sans système, il ne produit rien.
+Tu envoies des messages, et tu reçois du silence.
 
-7
+- Ton premier message commence par « Je me présente ».
+- Il est long et parle surtout de ton agence.
+- Tu écris une fois, sans jamais relancer.
+- Ta liste mélange des métiers qui n’ont rien à voir.
 
-touchpoints dans la séquence optimale
+## Une prospection à froid, étape par étape
 
-2–4 sem.
+1. ### Fais une liste courte et juste
 
-avant le premier appel en cold outreach ciblé
+   Un métier, une zone, des entreprises qui ont déjà des clients. Regarde leur site et leur fiche Google avant de les ajouter. Cherche le nom du patron et son adresse professionnelle. N’achète pas de fichier : les adresses sont souvent périmées, et tu ne sais pas comment elles ont été récupérées.
+2. ### Écris un premier message de quelques lignes
 
-0 €
+   Une observation vraie sur son entreprise, puis une question. « Votre site promet une réponse rapide pour les devis. Qui s’en occupe quand vous êtes tous en chantier ? » N’invente jamais l’observation. Si tu n’as rien remarqué, passe à l’entreprise suivante.
+3. ### Relance avec du neuf
 
-coût du canal cold email/LinkedIn
+   Attends quelques jours, puis ajoute une information, comme un exemple du métier ou une courte vidéo de ta démonstration. Change de canal si tu peux : un email, puis un message LinkedIn. Après quelques relances sans réponse, écris que tu t’arrêtes là, et arrête-toi vraiment.
+4. ### Protège tes envois et respecte les règles
 
-Le problème réel
+   En France, écris à des professionnels, avec un objet en rapport avec leur métier et une désinscription facile. Utilise un nom de domaine à part (la partie après le @), jamais ton adresse principale, et augmente les envois petit à petit. Lemlist et Instantly, deux outils d’envoi, t’aident à gérer ça.
+5. ### Compte et corrige chaque semaine
 
-Tu envoies des messages en vrac et tu reçois des refus ou du silence.
+   Vise 20 à 30 messages par jour. Un bon message donne 4 à 7 rendez-vous pour 100 envois. Si personne ne répond, change la première phrase. Si on te répond non, écoute la raison. Modifie une seule chose à la fois, sinon tu ne sauras pas laquelle a compté.
 
-- ✕
-  Ton premier message commence par « Bonjour, je m'appelle... » — et le prospect ferme immédiatement
-- ✕
-  Tu n'as pas de séquence multi-touchpoints — un seul message sans relance est ignoré à 90%
-- ✕
-  Tu cibles trop large — « PME de moins de 50 personnes » n'est pas un ICP
-- ✕
-  Tu n'as aucune personnalisation — les prospects sentent l'automatisation de masse
+## En vidéo
 
-La méthode
+[Comment j’ai fait baisser le coût de mes rendez-vous](https://www.youtube.com/watch?v=Hku7EG3K10k)[La raison pour laquelle ton agence est bloquée](https://www.youtube.com/watch?v=H_Bgi13j9G4)
 
-## La séquence cold outreach en 7 touchpoints
+## Questions
 
-1
+Email ou LinkedIn pour commencer ?
 
-Définir un ICP ultra-précis
+Va là où tes patrons répondent. Un dirigeant de cabinet ouvre LinkedIn, un artisan regarde plutôt son téléphone et sa boîte mail. Teste les deux sur le même métier pendant quelques semaines et garde celui qui donne des rendez-vous. Essaie aussi la note vocale, peu de gens en envoient.
 
-Pas « restaurants » — « restaurants gastronomiques 40-120 couverts, Paris/Lyon/Bordeaux, actifs sur Instagram avec > 1k abonnés. » La précision × la pertinence = les réponses.
+Combien de temps avant les premiers résultats ?
 
-2
+Souvent 2 à 4 semaines entre les messages et leurs premiers résultats. Prévois 2 heures par jour et ne juge rien sur les premiers jours. Beaucoup de gens arrêtent au bout d’une semaine, et leurs réponses arrivent après leur abandon (ballot).
 
-Le message J1 : pattern interrupt
+Comment éviter le dossier des indésirables ?
 
-Commence par un insight sur leur business, pas sur le tien. « J'ai vu que vous répondez à vos DMs Instagram en moyenne 4h après — 60% de vos leads partent avant ça. » Source : leur propre contenu.
+Un domaine à part bien configuré, peu d’envois au départ et des adresses vérifiées. Ton outil d’envoi te guide pour les réglages. Écris court, sans pièce jointe ni lien inutile. Si des gens te signalent, arrête les envois et revois ta liste avant de reprendre.
 
-3
+Peut-on automatiser les messages ?
 
-Relance J3 : valeur pure
+Les relances par email, oui, une fois que ton message a fait ses preuves à la main. Sur LinkedIn, méfie-toi : la plateforme interdit les robots qui envoient à ta place et peut bloquer ton compte. Écris toujours toi-même la première phrase.
 
-Envoie un mini-audit gratuit ou un exemple concret d'un client similaire. Pas de pitch — de la valeur non sollicitée. Ça prouve la compétence avant même l'appel.
+Faut-il aussi appeler par téléphone ?
 
-4
+C’est une bonne idée avec des artisans, qui lisent peu leurs emails. Prépare une question simple et demande si le moment convient. Un refus au téléphone t’apprend quelque chose tout de suite, alors qu’un email ignoré te laisse deviner.
 
-Touchpoints J7, J10, J14 : variation de canal
+## Le faire avec moi
 
-Email → LinkedIn DM → Instagram DM si applicable. Chaque touchpoint ajoute une preuve ou une perspective différente. Pas de relance du type « juste pour m'assurer que vous avez bien reçu... »
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-5
-
-Le breakup email J21
-
-« Je vais clore ce sujet de mon côté. Si jamais vous souhaitez explorer comment [résultat spécifique], la porte reste ouverte. » Ce message génère souvent des réponses de prospects qui suivaient sans répondre.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai divisé par 3 mon coût par appel : de 153€ à 49€/appel qualifié
-
-« de confiance et pour trigger différents billets psychologiques chez eux. L'exemple typique, ça va être typiquement d'avoir du contenu qui va se décliner en format long et format court. Donc YouTube pour du format long et Instagram, donc Reels, TikTok, LinkedIn, donc à travers des posts textuels ou des posts vidéos pour du format cours. Donc ça ça »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Hku7EG3K10k)
-
-[▶ YouTube
-
-Abdé Chan — la raison pour laquelle t'es bloqué sous 10k€ - 20k€
-
-« ué, elle est simple, c'est que tu ne passes pas au moins 80 % voire 90 % de ton temps sur ces trois trucs qui sont essentiels, qui doivent littéralement t'obséder tous les matins quand tu te lèves et que tu commences ton deepwork. Priorité numéro 1, attirer du trafic. Personne ne sait qui tu es. Tu dois impérativement maximiser les points de touche »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=H_Bgi13j9G4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment réduire le churn et garder ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/)
-[Comment scaler son agence IA au-delà de 10k€/mois
-
-Lire le guide →](https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/)
-[Comment upseller ses clients et passer de 3k€ à 7k€+ par…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-upsell-clients-agence-ia/)
-[Comment utiliser GoHighLevel pour lancer et scaler son ag…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/)
-[Comment automatiser sa prospection pour générer des leads…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Combien d'emails froids envoyer par jour ?
-
-30 à 50 emails ultra-ciblés par jour > 500 emails génériques. La qualité de ciblage prime sur le volume — un email à 50 prospects parfaits génère plus de réponses qu'un blast à 500 PME random.
-
-Quel outil utiliser pour le cold outreach ?
-
-Lemlist ou Instantly pour l'email (rotation de domaines + warm-up). LinkedIn Sales Navigator pour l'enrichissement. Apollo ou Hunter.io pour les emails. Tout ça intégrable dans GoHighLevel.
-
-Comment éviter de finir en spam ?
-
-Warm-up du domaine (minimum 4 semaines), taux d'ouverture > 40% requis, variation des objets, liste propre (< 5% bounce rate). Ne jamais envoyer depuis ton domaine principal.
-
-Quel taux de réponse est normal en cold outreach ?
-
-3 à 8% de taux de réponse est correct. 1 à 2% de conversion en appel est réaliste. Sur 200 emails/semaine bien ciblés : 6 à 16 réponses, 2 à 4 appels. En cumulatif sur 4 semaines : 8 à 16 appels.
-
-Cold email ou LinkedIn en priorité pour une agence IA ?
-
-Les deux ensemble. LinkedIn pour les secteurs B2B (consultants, avocats, comptables). Email pour les secteurs locaux (dentistes, centres esthétiques, BTP). La combinaison des deux double le taux de réponse.
+[Postuler](https://lescalinglab.com/#apply)

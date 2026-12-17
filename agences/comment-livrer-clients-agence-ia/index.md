@@ -1,143 +1,68 @@
 ---
-title: Comment livrer ses clients agence IA sans se noyer | Scaling Lab'
-description: Système de livraison d'infrastructure IA pour agences — GoHighLevel, onboarding, suivi, rapport automatisé. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Livrer ses clients en agence IA sans se noyer | Scaling Lab'
+description: Installer le même système chez chaque client, lancer avec une liste, tester, montrer les chiffres : une livraison qui ne mange plus tes soirées.
+url: https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment livrer ses clients avec une agence IA — sans te noyer
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment livrer tes clients en agence IA sans te noyer
 
-# Comment livrer ses clients avec une agence IA — sans te noyer
+Livrer devient vivable quand tu installes presque le même système chez chaque client. Voici quoi préparer une fois pour toutes, et quoi suivre chaque semaine.
 
-Une agence qui ne livre pas est une agence qui s'effondre. La réputation se construit sur les résultats clients — pas sur les promesses commerciales.
+Plus tu signes, plus tes semaines débordent.
 
-7 jours
+- Chaque client a un système différent, monté de mémoire.
+- Tu attends ses accès pendant des jours et le projet glisse.
+- Il t’écrit le soir pour savoir où ça en est.
+- Toi seul sais comment tout fonctionne.
 
-pour un client opérationnel avec la méthode
+## Une livraison qui se répète
 
-3 personnes
+1. ### Garde un seul système par métier
 
-dans l'agence d'Abdé pour 30k€/mois
+   Attirer des demandes, répondre tout de suite, poser le rendez-vous, envoyer des rappels : la structure reste la même pour tous. Tu changes les textes, les questions et l’agenda. Dans GoHighLevel (un logiciel tout-en-un de suivi clients), tu peux enregistrer un compte modèle et le copier.
+2. ### Démarre avec une liste
 
-86%
+   Avant de commencer, demande tout en une fois : logiciel de suivi, agenda, compte publicitaire, zone servie, questions à poser aux gens. Fais un appel de lancement et remplis la liste avec lui. Le délai annoncé court à partir du jour où tu as tout reçu.
+3. ### Teste avec de fausses demandes
 
-marges nettes agence Qualifieds
+   Remplis le formulaire toi-même, réponds n’importe quoi, annule un rendez-vous, écris à minuit. Corrige, puis recommence. L’assistant doit dire qu’il est une IA et contacter seulement des gens qui ont fait une demande. Branche les vrais clients une fois que tout ça passe.
+4. ### Montre les chiffres avant qu’on te les demande
 
-Le problème réel
+   Un tableau simple suffit : demandes reçues, personnes rappelées, rendez-vous pris, rendez-vous tenus. Envoie un message chaque semaine avec ce qui a bougé et ce que tu corriges. Ton client n’a plus besoin de t’écrire le soir pour savoir où il en est.
+5. ### Écris ce que tu fais pour pouvoir le confier
 
-Tu as des clients mais tu passes 60 heures par semaine à les gérer manuellement.
+   Chaque tâche qui revient mérite une courte procédure : une vidéo de ton écran et quelques lignes. Tu la relis au client suivant et tu la corriges. Le jour où tu prends quelqu’un pour t’aider, il commence avec ça, sans t’appeler toutes les heures.
 
-- ✕
-  Pas de processus d'onboarding structuré — chaque client repart de zéro et tu réexpliques les mêmes choses
-- ✕
-  Tu livres des prestations personnalisées pour chaque client au lieu d'un produit reproductible
-- ✕
-  Aucun reporting automatisé — le client ne voit pas les résultats et commence à douter
-- ✕
-  Tu dépends de toi-même pour tout — aucun délégation possible sans tout refaire
+## En vidéo
 
-La méthode
+[L’interview de Dylan, agence pour cliniques esthétiques](https://www.youtube.com/watch?v=Y2heMDCgvto)[Comment j’ai réduit le churn dans mon agence](https://www.youtube.com/watch?v=kh2cXi8mKZ4)
 
-## Le système de livraison industrialisé
+## Questions
 
-1
+Peut-on livrer sans savoir coder ?
 
-L'infrastructure GoHighLevel en snapshot
+Oui. Claude Code (une IA qui code à ta place) relie les outils et écrit les relances à partir de tes explications en français. GoHighLevel couvre une grande partie du reste. À toi de bien décrire ce que tu veux, de tester longuement et de protéger les accès du client.
 
-Un snapshot GoHighLevel par niche = ton produit reproductible. Chaque nouveau client dans la même niche reçoit le même setup en 2-3 jours vs 3-4 semaines custom.
+Combien de clients peut-on suivre seul ?
 
-2
+Ça dépend de ce que tu livres. Avec le même système partout, bien plus qu’avec du sur-mesure. Note pendant un mois le temps passé sur chaque client. Quand tes semaines sont pleines, confie une partie de la livraison avant de signer le suivant.
 
-L'onboarding en 7 jours
+Pourquoi rappeler une demande aussi vite ?
 
-Checklist d'onboarding standardisée : accès, paramétrage Meta Ads, configuration du chatbot, tests. Le client est opérationnel en 1 semaine.
+Une étude parue dans la Harvard Business Review en 2011 a mesuré qu’une entreprise qui rappelle dans la première heure a environ sept fois plus de chances d’avoir une vraie discussion que celle qui rappelle une heure plus tard. L’assistant répond même quand ton client est occupé.
 
-3
+Que faire si le client n’a pas de résultats ?
 
-Le reporting automatisé mensuel
+Remonte les étapes : assez de demandes, des réponses rapides, des gens qui viennent, des contrats signés. Avec de bons rappels, 70 à 80 % des gens se présentent. Trouve l’étape la plus faible, corrige-la, et dis au client ce que tu changes.
 
-Tableau de bord GoHighLevel partagé avec le client + rapport automatique par email le 1er de chaque mois. Le client voit les chiffres sans que tu aies à les recompiler manuellement.
+Quelles précautions avec les données ?
 
-4
+Tu manipules les coordonnées des clients de ton client, donc le RGPD (le règlement européen sur les données personnelles) s’applique. Prévois un accord écrit sur ce que tu en fais et limite les accès. À la fin du contrat, supprime ce qui ne sert plus (oui, même ta vieille copie sur le Bureau).
 
-Les rituels de suivi
+## Le faire avec moi
 
-Call mensuel de 30 minutes pour analyser les métriques et identifier les optimisations. Slack pour les questions rapides. Réponse garantie sous 24h.
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Comment Dylan est passé de 2,5k/mois à 17k/mois avec son agence IA
-
-« 100 % ? Ouais, c'était résutage à 100 % sur le contenu, ben en fait même sur la partie marketing, je savais pas trop véhiculer le message que je devais avoir et cetera. Donc au fur et à mesure, ben quand on s'est rencontré, ça a été un peu l'élément de déclencheur qui a fait que je me suis dit "OK, il fallait que j'axe mon message sur une seule pr »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Y2heMDCgvto)
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai réduit mon taux de churn par 2 dans mon agence #smma #agencemarketing
-
-« -là. OK, c'est peut-être fini avec le client, mais tu vas pouvoir récupérer, comme je l'ai mis ici, beaucoup de feedback. Il faut que tu mettes en place bah l'inverse ou l'antittest du cold on boarding qui est un coldof boarding. C'est durant ce moment-là que tu vas pouvoir identifier le vrai problème avec ton client parce que là, il se barre. OK, »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=kh2cXi8mKZ4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment négocier et structurer ses contrats pour une agen…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/)
-[Comment passer de SMMA à agence IA sans perdre ses revenus
-
-Lire le guide →](https://lescalinglab.com/agences/comment-passer-smma-agence-ia/)
-[Comment piloter ses KPIs et scaler son agence IA par les…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/)
-[Comment prospecter en cold outreach pour remplir son pipe…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/)
-[Comment réduire le churn et garder ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Comment livrer une infrastructure IA sans être développeur ?
-
-GoHighLevel + Make + APIs IA font tout sans code. Un snapshot de l'infrastructure par niche = déploiement en 2-3 jours. Abdé Chan livre ses clients sans écrire une ligne de code depuis 3 ans.
-
-Combien de clients peut-on gérer en même temps ?
-
-Avec des systèmes de livraison industrialisés, 8 à 15 clients simultanément est gérable seul. Abdé gère 350k€/an à 3 personnes. La clé : un produit reproductible, pas du custom à chaque fois.
-
-Comment prouver les résultats à ses clients ?
-
-Tableau de bord GoHighLevel partagé en temps réel + rapport mensuel automatique. Les chiffres parlent d'eux-mêmes : nombre de leads générés, appels bookés, taux de qualification. Le client voit son ROI sans intervention manuelle.
-
-Que faire quand un client ne voit pas de résultats ?
-
-Protocole de revue mensuelle : identifier le maillon faible (trafic, qualification, taux de closing). Modifier une variable à la fois. Si les résultats ne suivent pas après ajustements, le programme propose une garantie résultat.
-
-Faut-il externaliser la livraison pour scaler ?
-
-Pas immédiatement. Industrialise d'abord ton produit jusqu'à ce qu'il soit reproductible à 90% sans toi. Ensuite seulement, recrute un technicien pour les déploiements. Abdé Chan a attendu d'être à 10k+/mois avant d'embaucher.
+[Postuler](https://lescalinglab.com/#apply)

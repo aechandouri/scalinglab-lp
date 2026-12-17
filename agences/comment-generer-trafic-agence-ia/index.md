@@ -1,143 +1,64 @@
 ---
-title: Comment générer du trafic pour une agence IA | Scaling Lab'
-description: Les 3 canaux d'acquisition validés pour une agence IA en 2025 — Meta Ads, cold outreach, contenu B2B. Par Abdé Chan (27k€/mois d'agence).
-url: https://lescalinglab.com/
-source: index.html
+title: Générer du trafic pour son agence IA | Scaling Lab'
+description: Prospection, contenu, publicité : dans quel ordre lancer tes sources de clients, combien en tenir à la fois et où envoyer les gens.
+url: https://lescalinglab.com/agences/comment-generer-trafic-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment générer du trafic qualifié pour une agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment générer du trafic pour ton agence IA
 
-# Comment générer du trafic qualifié pour une agence IA
+Le trafic, ce sont les gens qui découvrent ton agence chaque semaine. Pour remplir un agenda, il t’en faut au moins deux sources, et la première ne coûte que du temps.
 
-La technique IA ne fait pas de mal. Ce qui tue 99% des agences : l'incapacité à générer des prospects réguliers. Le trafic est la compétence n°1.
+Tu sais livrer, mais personne ne te connaît dans le métier que tu vises.
 
-49 €
+- Tu attends que ton profil LinkedIn ramène des clients tout seul.
+- Tu as testé les messages une semaine et conclu que ça ne marche pas.
+- Tu dépends du bouche-à-oreille, donc du hasard.
+- Tu veux payer de la publicité sans avoir de résultat à montrer.
 
-coût par appel qualifié d'Abdé Chan
+## Les sources de clients, dans l’ordre
 
-35–50 appels
+1. ### Commence par la prospection
 
-générés/mois avec la bonne VSL
+   Tu contactes toi-même des patrons qui ne te connaissent pas, par email, message ou note vocale. Prévois 2 heures par jour et 20 à 30 messages. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. En prime, tu apprends ce que les patrons répondent.
+2. ### Ajoute du contenu
 
-×3
+   Réponds en vidéo aux questions que ces patrons te posent. YouTube et LinkedIn conviennent bien quand tu vends à des entreprises. Une vidéo utile continue d’amener du monde longtemps après sa sortie. Elle rassure aussi les gens que tu contactes ailleurs et qui viennent vérifier qui tu es.
+3. ### Garde la publicité pour plus tard
 
-réduction du CPL avec la méthode
+   C’est la source la plus régulière, une fois que tu as des résultats à montrer. Avant, tu paies pour découvrir que ton message ne marche pas, alors que la prospection te l’apprend gratuitement. Commence avec une somme que tu peux te permettre de perdre.
+4. ### Tiens deux sources à la fois
 
-Le problème réel
+   Un compte bloqué ou une semaine de grippe, et ta seule source s’arrête. Avec deux, l’autre continue. Pour démarrer, prends la prospection chaque jour et une vidéo par semaine. Attends que les deux tournent avant d’en ajouter une troisième.
+5. ### Envoie tout le monde au même endroit
 
-Tu maîtrises GoHighLevel mais ton pipeline est vide depuis 3 semaines.
+   Une page avec ton offre en une phrase, une preuve et quatre questions avant de choisir un créneau. Demande à chaque personne comment elle t’a trouvé. Au bout de quelques semaines, tu sais quelle source t’amène des gens qui signent (et laquelle flatte juste ton ego).
 
-- ✕
-  Tu passes 80% de ton temps à apprendre la technique et 0% à prospecter
-- ✕
-  Tu attends que des clients arrivent « naturellement » via ton profil LinkedIn
-- ✕
-  Tu as testé un canal une semaine et conclu que « ça ne marche pas »
-- ✕
-  Tu n'as pas de système d'acquisition — tu envoies des messages quand tu penses y penser
+## En vidéo
 
-La méthode
+[Comment j’ai fait baisser le coût de mes rendez-vous](https://www.youtube.com/watch?v=Hku7EG3K10k)[Créer la VSL (vidéo de vente) de ton agence](https://www.youtube.com/watch?v=-MFIecpB17I)
 
-## Le système multicanal 3 axes
+## Questions
 
-1
+Combien de temps avant les premiers rendez-vous ?
 
-Meta Ads (acquisition payante)
+Les messages donnent souvent leurs premiers résultats 2 à 4 semaines plus tard. Le contenu demande plus de patience. La publicité peut aller vite, mais elle coûte cher si ton offre n’est pas claire. Laisse un mois complet à une source avant de la juger.
 
-La VSL vidéo + landing page simple. Coût par appel qualifié cible : 49€ (record d'Abdé, divisé par 3 vs son point de départ à 153€). Budget minimal : 1 500€/mois pour tester.
+Quel budget publicitaire prévoir ?
 
-2
+Une somme que tu peux perdre sans toucher à ton loyer. Dépense le même montant chaque jour pendant quelques semaines, puis compare le coût d’un rendez-vous avec ce que te rapporte un client. Si tu n’as pas ce budget, reste sur la prospection et les vidéos.
 
-Cold outreach ciblé
+Faut-il miser sur le référencement Google ?
 
-Séquence email/LinkedIn personnalisée sur 7 touchpoints. Pas du volume — de la pertinence. 30 emails/jour sur un ICP précis génèrent plus d'appels que 300 emails génériques.
+Plus tard. Un site met du temps à remonter dans Google, et tu as besoin de parler à des patrons maintenant. Les réponses que tu écris pour eux serviront aussi au référencement quand tu t’y mettras, donc ce travail n’est pas perdu.
 
-3
+Les plateformes de freelances valent-elles le coup ?
 
-Contenu B2B ciblé niche
+Pour dépanner, peut-être. Mais le client y compare des prix, et tu te retrouves face à des gens bien moins chers que toi. Contacte directement les entreprises du métier que tu vises : tu parles de leur problème avant de parler de tarif.
 
-1 vidéo courte par semaine qui parle directement au douleur de ta niche. Pas de personal branding générique — du contenu qui génère des inbounds du secteur ciblé.
+## Le faire avec moi
 
-4
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-La règle des 2 canaux minimum
-
-Abdé l'exige : tu dois opérer au moins 2 des 3 canaux simultanément. Un seul canal = un seul point de défaillance. Deux canaux = stabilité du pipeline.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai divisé par 3 mon coût par appel : de 153€ à 49€/appel qualifié
-
-« de confiance et pour trigger différents billets psychologiques chez eux. L'exemple typique, ça va être typiquement d'avoir du contenu qui va se décliner en format long et format court. Donc YouTube pour du format long et Instagram, donc Reels, TikTok, LinkedIn, donc à travers des posts textuels ou des posts vidéos pour du format cours. Donc ça ça »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Hku7EG3K10k)
-
-[▶ YouTube
-
-Abdé Chan — la VSL qui génère 35-50 appels de vente en 30j pour ton agence
-
-« ler de VSL et cetera et qui sait pas vraiment ce que c'est ou qui sait pas vraiment comment en faire une qui est de très haute qualité qui va le permettre de scaler son agence cette vidéo va être parfaite pour toi ok je vais te montrer exactement pourquoi est-ce que tu dois avoir aujourd'hui une VSL et que c'est absolument nécessaire pour toi pour »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=-MFIecpB17I)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment gérer l'objection prix et ne plus baisser ses tarifs
-
-Lire le guide →](https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/)
-[Comment livrer ses clients avec une agence IA — sans te n…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/)
-[Comment négocier et structurer ses contrats pour une agen…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/)
-[Comment passer de SMMA à agence IA sans perdre ses revenus
-
-Lire le guide →](https://lescalinglab.com/agences/comment-passer-smma-agence-ia/)
-[Comment piloter ses KPIs et scaler son agence IA par les…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quelle est la meilleure source de leads pour une agence IA ?
-
-La combinaison Meta Ads + cold outreach est la plus robuste en 2025. Les Ads génèrent du volume, l'outreach génère de la qualité. Le contenu B2B génère des inbounds chauds sur 3 à 6 mois.
-
-Quel budget pub faut-il pour lancer une agence IA ?
-
-1 500 à 3 000 €/mois est le seuil de test viable pour les Meta Ads. Sans ce budget, concentre-toi sur le cold outreach (coût : 0) et le contenu organique jusqu'à avoir des revenus récurrents.
-
-Comment créer une VSL qui génère des appels ?
-
-Abdé a une vidéo entière dédiée sur YouTube. Les 4 éléments clés : crochet en 5 secondes, problème du prospect verbalisé exactement comme il le vit, preuve sociale chiffrée, CTA direct.
-
-Combien de temps avant d'avoir son premier appel de vente ?
-
-En cold outreach, 2 à 4 semaines avec une séquence bien construite. En Ads, 1 à 2 semaines avec le bon angle. Dans le programme, la majorité des élèves ont leur premier appel en moins de 30 jours.
-
-Faut-il faire du SEO pour une agence IA ?
-
-Pas prioritaire au départ. Le SEO est un canal lent (6-12 mois pour des résultats). Pour les premiers 0 à 10k€/mois, priorise les canaux d'acquisition rapides : outreach + Ads.
+[Postuler](https://lescalinglab.com/#apply)

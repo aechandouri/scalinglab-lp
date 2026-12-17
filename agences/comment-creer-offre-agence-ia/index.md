@@ -1,143 +1,68 @@
 ---
-title: Comment créer une offre agence IA à 10k€+ | Scaling Lab'
-description: La méthode pour construire une offre d'agence IA que tes clients ne peuvent pas refuser — positionnement, valeur, prix. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Comment créer l'offre de son agence IA | Scaling Lab'
+description: Construire une offre qu'un patron comprend en une phrase : un métier, un résultat qui se compte, un risque partagé et zéro fois le mot IA.
+url: https://lescalinglab.com/agences/comment-creer-offre-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment créer une offre irrésistible pour ton agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment créer l’offre de ton agence IA
 
-# Comment créer une offre irrésistible pour ton agence IA
+Une offre dit à qui tu vends, ce que la personne obtient et ce qu’elle risque. Personne n’achète de l’IA : un patron paie pour du temps gagné ou de l’argent en plus.
 
-La majorité des agences IA restent bloquées sous 5k€/mois non pas parce qu'elles manquent de compétences techniques, mais parce qu'elles vendent une prestation au lieu de vendre un résultat.
+Ton offre s’appelle « automatisation IA », et le patron te demande à quoi ça sert.
 
-27 000 €/mois
+- Tu décris l’outil et tu oublies ce qu’il rapporte.
+- Tu proposes tout à tout le monde : sites, chatbots, réseaux sociaux, emails.
+- Ton prix vient de ton temps passé, que le patron ne voit pas.
+- Ton offre ressemble à toutes celles qu’il reçoit par message.
 
-revenus d'agence d'Abdé Chan
+## Construire ton offre, étape par étape
 
-10 000 → 30 000 €
+1. ### Un métier et un type de projet
 
-ticket setup Ryan (BTP)
+   Choisis une niche (le métier précis à qui tu vends) où chaque client rapporte beaucoup, comme la rénovation haut de gamme ou les installateurs solaires. Puis choisis le projet qui leur rapporte le plus. « Des poses de bornes de recharge » parle plus à un électricien que « des clients ».
+2. ### Un résultat qu’on peut compter
 
-×3,8
+   Des demandes de devis ou des rendez-vous tenus, par exemple. Mets un nombre et un délai que tu penses pouvoir tenir, après avoir demandé au patron où il en est aujourd’hui. Pars de ses chiffres et de son budget de publicité, jamais d’un nombre vu chez une autre agence.
+3. ### Ce qu’il n’aura plus à faire
 
-médiane revenus en 6 mois
+   Demande aux patrons ce qui les agace le plus : s’occuper de la publicité, relancer des gens qui ne répondent pas. Mets cette réponse dans ton offre, après le mot « sans ». Elle montre que tu connais leur journée, là où les autres agences récitent leurs outils.
+4. ### Un risque que tu prends en partie
 
-Le problème réel
+   Au début, fais-toi payer au résultat, ou garantis l’objectif : « Sinon, je continue sans facturer mon travail jusqu’à ce qu’on y soit. » Le budget publicitaire reste à la charge du client, et tu l’écris. Oublie le « satisfait ou remboursé », qui attire les mauvais clients.
+5. ### Une seule phrase, sans le mot IA
 
-Ton offre ressemble à celle de 95% des agences — et le prospect ne voit aucune raison de te choisir toi.
+   Assemble le tout : « J’aide les [métier] à obtenir [nombre] [résultat] en [délai], sans [ce qu’ils détestent]. Si on n’y est pas, [ta garantie]. » Lis-la à quelqu’un qui ne connaît pas ton travail. S’il te demande ce que ça veut dire, simplifie encore.
 
-- ✕
-  Tu proposes « automatisation IA » sans résultat mesurable — le prospect ne comprend pas la valeur
-- ✕
-  Tu te positionnes comme un prestataire technique plutôt que comme un partenaire de croissance
-- ✕
-  Ton prix est basé sur ton temps, pas sur la transformation que tu apportes
-- ✕
-  Tu n'as pas de niche claire — tu t'adresses à tout le monde, ce qui ne convainc personne
+## En vidéo
 
-La méthode
+[Je crée une offre IA à partir de zéro avec un élève (immobilier)](https://www.youtube.com/watch?v=Elm2E9HbNDk)[La raison pour laquelle ton agence est bloquée](https://www.youtube.com/watch?v=H_Bgi13j9G4)
 
-## La méthode Scaling Lab' : offre axée résultat
+## Questions
 
-1
+Que vendre quand on débute ?
 
-Choisir une niche verticale spécifique
+Un système qui rappelle vite les demandes et pose les rendez-vous, ou une prospection (des messages envoyés à des patrons) qui livre des rendez-vous à ton client. Les deux se comprennent en une phrase et se comptent facilement. Un chatbot vendu seul aide peu d’entreprises : il leur manque surtout des visiteurs.
 
-Pas « restaurants », mais « restaurants gastronomiques 50-200 couverts ». La spécificité = crédibilité immédiate.
+Quel prix pour une première offre ?
 
-2
+Calcule ce que tu rapportes : rendez-vous livrés, part qui signe, gain par vente. Ton prix doit laisser au patron une large part de ce gain. Sans résultat à montrer, prends un paiement au résultat. Ensuite, passe à des frais d’installation plus un montant mensuel.
 
-Définir le résultat livré, pas la prestation
+Faut-il savoir coder ?
 
-« 15 RDV qualifiés en 30 jours via l'IA » vaut 10 000× « mise en place d'un chatbot ». Le client paie un résultat, pas des heures.
+Non. Je ne sais pas coder, et mon agence vend ces systèmes à des entreprises américaines. Claude Code (une IA qui code à ta place) écrit le programme à partir de ce que tu lui décris en français. Choisir l’offre et trouver les clients reste ton travail.
 
-3
+Peut-on vendre sans aucun client à montrer ?
 
-Construire le stack qui délivre ce résultat
+Oui, si tu prends une partie du risque et que tu fais essayer une démonstration. Simon, un élève qui sortait de son stage étudiant, a signé son premier client à 3 000 € après 5 semaines. D’autres mettent plus longtemps, selon leur métier et le nombre de messages envoyés.
 
-Meta/Google Ads → agent IA de qualification → séquence de pré-vente automatisée dans GoHighLevel. Clé en main, pas de code nécessaire.
+Quand faut-il changer d’offre ?
 
-4
+Quand tu as parlé à assez de patrons pour savoir ce qui coince. S’ils ne répondent pas, change le message. S’ils répondent et refusent, écoute la raison qui revient le plus. Adapte les conditions, comme la durée ou le paiement, et garde le même métier.
 
-Pricer à la valeur, pas au temps
+## Le faire avec moi
 
-Si tu génères 30k€ de CA à ton client, 5 000€ de setup + 1 500€/mois est une évidence. Arrête de penser en coût horaire.
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — je crée une offre IA à 10k€ à partir de ZÉRO avec mon élève (niche de l’immobilier)
-
-« rôle quand il y aura des bugs, ce genre de choses. Le problème en fait quand tu prends un template qui est toutou fait, c'est que dès que tu veux le modifier, s'il y a quelque chose qui casse et ça va casser, tu seras totalement perdu. Tu en fait je sais même pas ce qu'il a fait de base. Maintenant que je dois débugger, bah je suis je suis complète »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Elm2E9HbNDk)
-
-[▶ YouTube
-
-Abdé Chan — la raison pour laquelle t'es bloqué sous 10k€ - 20k€
-
-« ué, elle est simple, c'est que tu ne passes pas au moins 80 % voire 90 % de ton temps sur ces trois trucs qui sont essentiels, qui doivent littéralement t'obséder tous les matins quand tu te lèves et que tu commences ton deepwork. Priorité numéro 1, attirer du trafic. Personne ne sait qui tu es. Tu dois impérativement maximiser les points de touche »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=H_Bgi13j9G4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment créer une VSL qui génère 35-50 appels/mois pour t…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-vsl-agence-ia/)
-[Comment décrocher son premier client en agence IA — de zé…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-decrocher-premier-client-agence-ia/)
-[Les 5 erreurs qui tuent les agences IA — et comment les é…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-eviter-erreurs-agence-ia/)
-[Comment facturer plus fort avec ton agence IA — de 500 à…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-facturer-plus-fort-agence-ia/)
-[Comment garantir des résultats à ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-garantir-resultats-clients-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Comment différencier son offre des autres agences IA ?
-
-En vendant un résultat chiffré sur une niche précise, pas une prestation technique. « 15 RDV qualifiés pour centres esthétiques en 30 jours, garanti » bat « automatisation IA GoHighLevel » à chaque fois.
-
-Quel est le bon prix pour une offre d'agence IA ?
-
-Un setup entre 2 000 et 15 000 € selon la complexité de l'infrastructure + 500 à 2 000 €/mois de retainer. Le programme Scaling Lab' cible 3 000 à 8 000 € de ticket moyen.
-
-Faut-il savoir coder pour livrer une offre IA ?
-
-Non. Toute l'infrastructure se construit avec GoHighLevel, Make et les APIs IA — aucune ligne de code. Si tu sais utiliser un navigateur, tu peux livrer ces systèmes.
-
-Combien de temps pour construire son offre ?
-
-Dans le programme, le positionnement offre est finalisé en 2 à 4 semaines. Le premier client suit généralement dans les 30 à 60 jours.
-
-Peut-on vendre une offre IA sans avoir de cas clients ?
-
-Oui — en utilisant les résultats d'autres élèves du programme comme preuves sociales de la méthode, et en proposant un premier client à tarif pilote contre témoignage. C'est exactement comme ça qu'Abdé a démarré.
+[Postuler](https://lescalinglab.com/#apply)

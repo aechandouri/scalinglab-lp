@@ -1,143 +1,68 @@
 ---
-title: Comment décrocher son premier client agence IA | Scaling Lab'
-description: La méthode pour signer son premier client en agence IA — positionnement, approche, offre pilote. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Décrocher son premier client en agence IA | Scaling Lab'
+description: Par où commencer pour signer un premier client : ton entourage, dix appels à des patrons, une offre peu risquée et des messages chaque jour.
+url: https://lescalinglab.com/agences/comment-decrocher-premier-client-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment décrocher son premier client en agence IA — de zéro à premier contrat
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment décrocher ton premier client en agence IA
 
-# Comment décrocher son premier client en agence IA — de zéro à premier contrat
+Le premier client se trouve en parlant à beaucoup de patrons, avec une offre simple et peu de risque pour eux. Voici par où commencer cette semaine.
 
-Le premier client est le plus difficile et le plus important. Il t'apprend plus en 30 jours que 6 mois de formation — et il devient ta première preuve sociale.
+Tu as les outils et une idée d’offre, mais personne n’a encore signé.
 
-39 jours
+- Tu attends que tout soit prêt pour écrire à quelqu’un.
+- Tu passes tes soirées à construire des systèmes que personne ne t’a demandés. (Je l’ai fait pendant des mois.)
+- Tu baisses ton prix avant même qu’on te le demande.
+- Tu envoies quelques messages, puis tu arrêtes faute de réponse.
 
-record pour le premier client dans le programme
+## De zéro à un premier contrat
 
-100 jours
+1. ### Fais le tour des gens que tu connais
 
-délai moyen avant premier système complet
+   Liste tes anciens collègues, ta famille, les commerçants du coin, les clients d’un ancien travail. Demande-leur s’ils connaissent un patron dans le métier que tu vises, et s’ils peuvent vous présenter. Tu demandes une introduction, rien d’autre. Ça te donne tes premières conversations.
+2. ### Appelle dix patrons sans rien vendre
 
-1 cas client
+   Demande-leur ce qui les empêche de gagner plus et ce qu’ils ont déjà essayé. Tu apprends leur vocabulaire et tu vois quel problème revient. Certains te demanderont ce que tu fais, et là tu peux répondre. Note tout, ces phrases serviront dans tes messages.
+3. ### Propose une offre facile à accepter
 
-suffit pour closer les 10 suivants
+   Un paiement par rendez-vous, un essai payant de courte durée, ou une garantie : tu continues sans facturer ton travail jusqu’à atteindre l’objectif. Ton prix peut être plus bas que ceux de tes futurs clients, et tu dis pourquoi : tu veux un cas à montrer, avec un témoignage.
+4. ### Envoie des messages tous les jours
 
-Le problème réel
+   20 à 30 messages par jour, à des patrons du même métier, pendant des semaines. Un message qui marche donne 4 à 7 rendez-vous pour 100 envois. Avec des inconnus, vise au minimum 15 % de rendez-vous signés. Note chaque envoi et chaque réponse dans un tableau.
+5. ### Livre, mesure, demande un témoignage
 
-Tu as une offre, tu as les outils, mais ton premier vrai client tarde à arriver.
+   Relève les chiffres du client avant de commencer, puis après. Préviens-le dès que quelque chose coince, sans attendre qu’il s’en rende compte. Quand le résultat est là, demande un témoignage filmé et le nom d’un confrère que ça pourrait intéresser.
 
-- ✕
-  Tu attends d'avoir « tout parfait » avant de prospecter — la perfection est une procrastination déguisée
-- ✕
-  Tu n'as pas de preuve sociale, donc tu proposes des prix trop bas qui disqualifient ta crédibilité
-- ✕
-  Tu cibles les mauvaises personnes (inconnus sur LinkedIn) au lieu de commencer par ton réseau proche
-- ✕
-  Tu n'as pas de landing page ni de page de réservation — les prospects intéressés ne savent pas comment aller plus loin
+## En vidéo
 
-La méthode
+[Mon histoire, de zéro à mon agence IA](https://www.youtube.com/watch?v=Fn9FivNMmzQ)[La raison pour laquelle ton agence est bloquée](https://www.youtube.com/watch?v=H_Bgi13j9G4)
 
-## La stratégie premier client en 4 étapes
+## Questions
 
-1
+Combien de temps pour trouver un premier client ?
 
-Étape 1 : Liste de 20 contacts chauds
+Ça varie beaucoup. Simon, un élève, a signé le sien à 3 000 € après 5 semaines, et d’autres mettent plus longtemps. Compte en messages envoyés plutôt qu’en jours : les réponses arrivent souvent 2 à 4 semaines après le premier contact.
 
-Qui autour de toi connaît des business locaux ? Famille, amis, anciens collègues, réseaux pro. 20 contacts chaleureux bien briefés valent mieux que 500 cold emails. L'objectif : une introduction, pas une vente.
+Quel prix pour le premier client ?
 
-2
+Un prix qui te permet de bien faire le travail et que le patron peut accepter sans te connaître. Le paiement au résultat règle souvent la question. Évite le gratuit : un client qui n’a rien payé oublie de te donner ses accès et finit par ne plus répondre.
 
-Étape 2 : L'offre pilote stratégique
+Faut-il un site avant de chercher un client ?
 
-Propose un premier client à tarif réduit (50-70% du tarif normal) contre témoignage vidéo et droit d'utiliser les résultats en commercial. Ce n'est pas « travailler gratis » — c'est acheter une preuve sociale.
+Non. Une page de réservation avec ton offre en une phrase et une démonstration à montrer suffisent. Chaque soirée passée sur ton logo est une soirée sans contacter de patron. Tu feras le site quand tu auras un premier résultat à mettre dessus.
 
-3
+Que faire si le premier client n’a pas de résultats ?
 
-Étape 3 : L'audit gratuit pour ouvrir la porte
+Cherche où ça bloque : pas assez de demandes, des gens mal rappelés, ou des rendez-vous que ton client ne signe pas. Dis-lui ce que tu as trouvé et ce que tu changes. Corrige une chose à la fois, et applique ta garantie comme prévu.
 
-Offre un audit de 30 minutes qui montre au prospect combien de leads il perd chaque mois. 3 chiffres concrets suffisent. L'audit positionne ton expertise avant même l'offre.
+Faut-il quitter son travail pour se lancer ?
 
-4
+Non. 2 heures par jour, avant ou après ta journée, suffisent pour démarrer. Garde ton salaire tant que ton agence ne le remplace pas. Quand le loyer du mois dépend du prochain contrat, tu acceptes des clients que tu aurais dû refuser.
 
-Étape 4 : Livrer + documenter
+## Le faire avec moi
 
-Livre le premier client avec soin. Documente chaque étape : screenshots, métriques, témoignage. Ce premier case study devient l'argument de closing de tes 50 prochains prospects.
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — De 0 à 27'000€ /mois avec l'IA (mon histoire)
-
-« à te montrer comment est-ce que je fais, quelle méthode de prospection a marché pour moi. Je vais littéralement juste te raconter mon histoire, te montrer les hauts, les bas et comment j'en suis arrivé à là. Je suis un foutu immigré. OK. Je suis né au Maroc à Casablanca. Je suis arrivé en France à 4 ans environ. Et l'idée, elle était simple, c'étai »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Fn9FivNMmzQ)
-
-[▶ YouTube
-
-Abdé Chan — la raison pour laquelle t'es bloqué sous 10k€ - 20k€
-
-« ué, elle est simple, c'est que tu ne passes pas au moins 80 % voire 90 % de ton temps sur ces trois trucs qui sont essentiels, qui doivent littéralement t'obséder tous les matins quand tu te lèves et que tu commences ton deepwork. Priorité numéro 1, attirer du trafic. Personne ne sait qui tu es. Tu dois impérativement maximiser les points de touche »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=H_Bgi13j9G4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Les 5 erreurs qui tuent les agences IA — et comment les é…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-eviter-erreurs-agence-ia/)
-[Comment facturer plus fort avec ton agence IA — de 500 à…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-facturer-plus-fort-agence-ia/)
-[Comment garantir des résultats à ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-garantir-resultats-clients-agence-ia/)
-[Comment générer du trafic qualifié pour une agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-generer-trafic-agence-ia/)
-[Comment gérer l'objection prix et ne plus baisser ses tarifs
-
-Lire le guide →](https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Doit-on avoir une landing page avant de chercher son premier client ?
-
-Non. Une page Notion ou un simple PDF d'offre suffisent pour les premières approches. La landing page vient quand tu as un premier témoignage à y mettre.
-
-Quel tarif pour le premier client ?
-
-1 500 à 2 500 € de setup contre témoignage vidéo et droit de réutiliser les résultats. Jamais gratuit — un client qui ne paie pas ne s'engage pas.
-
-Et si le premier client ne donne pas de résultats ?
-
-Ça fait partie du processus d'apprentissage. Dans le programme, Abdé accompagne chaque élève pour diagnostiquer et corriger rapidement. Le premier client est souvent imparfait — c'est normal et attendu.
-
-Doit-on avoir tout appris avant de chercher son premier client ?
-
-Non. Tu apprends 10x plus vite avec un vrai client que dans n'importe quel cours. La règle d'Abdé : commence à prospecter dès que tu sais livrer les bases. Le reste s'apprend en faisant.
-
-Comment trouver son premier client sans réseau ?
-
-LinkedIn + cold email sur une niche ultra-précise dans ta ville. Propose l'audit gratuit comme premier contact. Dans une petite ville, 30 emails ciblés génèrent souvent 3-5 audits dans la première semaine.
+[Postuler](https://lescalinglab.com/#apply)

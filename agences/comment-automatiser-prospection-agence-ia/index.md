@@ -1,143 +1,68 @@
 ---
-title: Comment automatiser sa prospection agence IA | Scaling Lab'
-description: Automatiser sa prospection en agence IA — outils, séquences, enrichissement. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Automatiser la prospection de son agence IA | Scaling Lab'
+description: Ce qui s'automatise dans ta prospection (relances, suivi, prise de rendez-vous), ce qui se fait à la main, et les précautions par email.
+url: https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment automatiser sa prospection pour générer des leads en pilote automatique
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment automatiser la prospection de ton agence IA
 
-# Comment automatiser sa prospection pour générer des leads en pilote automatique
+Automatise ce qui se répète : les relances, le suivi et la prise de rendez-vous. Le choix des entreprises et la première phrase du message, garde-les pour toi.
 
-La prospection manuelle est la première chose à automatiser dans une agence IA. Un système bien construit génère des appels pendant que tu livres tes clients actuels.
+Dès qu’un client te prend ta semaine, ta prospection (contacter des patrons qui ne te connaissent pas) s’arrête.
 
-2h
+- Tu cherches tes contacts un par un, le soir, quand il te reste de l’énergie.
+- Tu écris une fois à chaque patron et tu oublies de le relancer.
+- Tu as payé un outil d’envoi avant de savoir si ton message marche.
+- Personne ne répond, et tu ne sais pas si ça vient de la liste, du message ou de l’adresse d’envoi.
 
-pour créer une base de 500 prospects enrichis
+## Quoi automatiser, et dans quel ordre
 
-×2
+1. ### Valide ton message à la main
 
-taux de réponse avec personnalisation IA
+   Envoie tes premiers messages toi-même, un par un, à des patrons du même métier. Quand tu obtiens 4 à 7 rendez-vous pour 100 messages, ton texte marche et tu peux passer à un outil. Avant ça, tu enverrais juste plus vite un message que personne ne lit.
+2. ### Construis une liste propre
 
-0 min/jour
+   Pars d’un seul métier et d’une seule zone. Apollo (une base de contacts professionnels) ou Google Maps te donnent les entreprises, puis tu vérifies chaque fiche : le nom du patron, son activité, son adresse professionnelle. N’achète pas de fichier tout fait, tu ne sais jamais d’où viennent les adresses.
+3. ### Prépare ton adresse d’envoi
 
-une fois le système lancé
+   Pour les emails, prends un nom de domaine à part (la partie après le @), proche du nom de ton agence. Ton adresse principale reste à l’abri si des messages partent en indésirables. Commence par quelques envois par jour, puis monte doucement. Lemlist et Instantly, deux outils d’envoi, gèrent cette montée.
+4. ### Programme les relances
 
-Le problème réel
+   Un patron occupé oublie ton message, même quand il l’intéresse. Prévois quelques relances espacées, chacune avec une information nouvelle, comme un exemple dans son métier ou une question précise. L’outil les envoie et s’arrête dès que la personne répond. Chaque email contient une désinscription qui marche.
+5. ### Relie les réponses à ton agenda
 
-Tu prospectes manuellement ou tu ne prospectes pas — les deux détruisent ta croissance.
+   Quand quelqu’un répond oui, il doit pouvoir réserver tout de suite. n8n ou Make (des outils qui relient tes logiciels entre eux) peuvent créer sa fiche dans ton logiciel de suivi clients et lui envoyer ton lien Calendly (la prise de rendez-vous en ligne). Toi, tu prépares l’appel.
 
-- ✕
-  Tu passes 3-4 heures par jour à chercher des contacts et envoyer des messages manuellement
-- ✕
-  Ta prospection s'arrête quand tu as des clients à gérer — le pipeline se vide
-- ✕
-  Tu n'as pas de système de qualification automatique — tu passes du temps avec des prospects non ciblés
-- ✕
-  Tu n'utilises pas les outils IA pour personnaliser à grande échelle
+## En vidéo
 
-La méthode
+[Comment j’ai fait baisser le coût de mes rendez-vous](https://www.youtube.com/watch?v=Hku7EG3K10k)[Comment éviter le piège des automatisations IA](https://www.youtube.com/watch?v=PSe--JoHb34)
 
-## Le système de prospection automatisé
+## Questions
 
-1
+Quels outils pour automatiser sa prospection ?
 
-Étape 1 : Base de données enrichie automatiquement
+Un outil pour trouver les contacts (Apollo), un autre pour envoyer et relancer (Lemlist ou Instantly), un agenda en ligne (Calendly) et un logiciel de suivi clients comme GoHighLevel. Au départ, un tableur et ta boîte mail suffisent. Ajoute un outil le jour où une tâche te ralentit.
 
-Apollo.io ou Findymail + Sales Navigator pour scraper des listes de prospects ultra-ciblés. 500 prospects enrichis (email + LinkedIn + téléphone) en 2 heures. Re-enrichissement automatique chaque semaine.
+A-t-on le droit de prospecter par email en France ?
 
-2
+Oui, auprès de professionnels, avec un objet en rapport avec leur métier. Tu dis qui tu es, la personne sait comment tu utilises son adresse, et elle peut se désinscrire facilement. Lis la page de la CNIL sur le sujet. Les règles changent selon le pays, vérifie avant d’écrire en Belgique ou en Suisse.
 
-Étape 2 : Séquence email automatisée
+L’IA peut-elle écrire les messages à ma place ?
 
-Lemlist ou Instantly pour envoyer des séquences personnalisées à l'IA. La personnalisation IA (ligne d'ouverture basée sur le profil LinkedIn) double le taux de réponse vs template générique.
+Elle peut préparer un brouillon à partir du site de l’entreprise. Relis chaque première phrase avant l’envoi : une IA qui félicite un couvreur pour son « bel univers de marque », ça se voit. Si tu n’as rien de précis à dire sur une entreprise, retire-la de ta liste.
 
-3
+Peut-on faire appeler des inconnus par une IA vocale ?
 
-Étape 3 : Qualification automatique dans GHL
+Je te le déconseille. Garde l’IA vocale pour les gens qui ont rempli un formulaire et qui attendent un rappel. Elle doit dire dès le début qu’elle est une IA, c’est une obligation du règlement européen sur l’IA. Pour un premier contact, appelle toi-même.
 
-Les réponses positives déclenchent un workflow GHL : email de booking + rappel SMS + qualification bot. Le prospect est guidé vers ton calendrier sans intervention manuelle.
+Combien de temps avant les premiers résultats ?
 
-4
+Les messages envoyés aujourd’hui donnent souvent leurs résultats 2 à 4 semaines plus tard. Même avec des outils, garde 2 heures par jour pour la prospection : choisir les entreprises, relire, répondre vite à ceux qui s’intéressent. Juge ton système sur un mois complet.
 
-Étape 4 : Reporting automatique hebdomadaire
+## Le faire avec moi
 
-Dashboard Make/n8n qui compile chaque lundi : emails envoyés, taux d'ouverture, taux de réponse, appels bookés. Tu sais exactement ce qui fonctionne sans manipulation manuelle des données.
+Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
 
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai divisé par 3 mon coût par appel : de 153€ à 49€/appel qualifié
-
-« de confiance et pour trigger différents billets psychologiques chez eux. L'exemple typique, ça va être typiquement d'avoir du contenu qui va se décliner en format long et format court. Donc YouTube pour du format long et Instagram, donc Reels, TikTok, LinkedIn, donc à travers des posts textuels ou des posts vidéos pour du format cours. Donc ça ça »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Hku7EG3K10k)
-
-[▶ YouTube
-
-Abdé Chan — en 23s tu lui expliques comment éviter le piège des automatisations IA
-
-« onde tombe, c'est de se présenter comme un vendeur d'IA. On n'est pas des vendeurs d'IA, on n'est pas des vendeurs d'automatisation. Ça c'est des commodités, c'est pas vraiment quelque chose de très puissant ou de très euh valorisé. On utilise effectivement l'IA, on utilise des automatisations mais pour créer un résultat. OK. pour vendre du résulta »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=PSe--JoHb34)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment booker des appels de vente qualifiés pour ton age…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-booker-appels-qualifies-agence-ia/)
-[Comment choisir la bonne niche pour ton agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/)
-[Comment closer en appel de vente pour une agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-closer-appels-vente-agence-ia/)
-[Comment construire sa crédibilité en agence IA sans expér…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-construire-credibilite-agence-ia/)
-[Comment créer du contenu B2B qui génère des inbounds pour…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-contenu-b2b-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quels outils pour automatiser sa prospection ?
-
-Stack recommandé : Apollo.io (enrichissement) + Lemlist (séquences email) + LinkedIn Sales Navigator (ciblage) + GoHighLevel (qualification + booking). Budget total : 150-250 €/mois.
-
-L'automatisation remplace-t-elle la personnalisation ?
-
-Non — elle la rend scalable. Les outils IA génèrent des lignes d'ouverture personnalisées basées sur le profil LinkedIn du prospect. Le résultat : des emails qui semblent écrits main à la main mais envoyés à 100 prospects/jour.
-
-La prospection automatisée fonctionne-t-elle pour les business locaux ?
-
-Oui, avec les bons outils de scraping local (Google Maps, Pages Jaunes scrapers). Tu cibles les dentistes de Paris, les artisans BTP de Lyon, les centres esthétiques de Bordeaux — avec des emails personnalisés selon leur fiche Google.
-
-Faut-il chauffer ses domaines avant d'automatiser ?
-
-Obligatoire. 3 à 4 semaines de warm-up avec Mailwarm ou Warmbox avant d'envoyer le premier email de prospection. Sans warm-up, tes emails finissent en spam dès le premier jour.
-
-Peut-on automatiser le cold calling ?
-
-Avec les voice AI agents de GoHighLevel, oui. Un agent vocal appelle les prospects qui ont ouvert ton email mais n'ont pas répondu, qualifie en 90 secondes, et book directement dans ton calendrier si qualifié.
+[Postuler](https://lescalinglab.com/#apply)

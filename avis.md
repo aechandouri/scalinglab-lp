@@ -16,11 +16,11 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 
 - Trustpilot : 16 avis, 4,3 sur 5 au 17 décembre 2026. Les derniers datent d’août 2025.
 - Un avis à 1 étoile, de février 2025, parle d’un remboursement refusé. Il est plus bas, avec ma réponse.
-- Six élèves racontent leur parcours en vidéo, pendant 21 à 52 minutes chacun.
+- Six interviews, huit élèves, de 21 à 52 minutes chacune.
 
 ## Les avis Trustpilot
 
-[La page Trustpilot du Scaling Lab’](https://fr.trustpilot.com/review/lescalinglab.com) compte 16 avis, pour une note de 4,3 sur 5. Trustpilot les classe en « avis spontanés » : la plateforme ne vérifie pas que leurs auteurs sont des clients. Voici ce qu’on y lit.
+[La page Trustpilot du Scaling Lab’](https://fr.trustpilot.com/review/lescalinglab.com) compte 16 avis, pour une note de 4,3 sur 5. Trustpilot les classe en « avis spontanés », sans le statut « vérifié ». Voici ce qu’on y lit.
 
 > « de 0 à 7k par mois en 4 mois- vous allez devoir travailler mais ça en vaut la peine »
 >
@@ -42,7 +42,7 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 
 Il date du 15 février 2025. La personne parle du « pire service d’accompagnement » qu’elle ait acheté, dit qu’une promesse de remboursement n’a pas été tenue, et que ses accès ont été coupés quand elle s’est plainte.
 
-J’ai répondu que je n’ai pas de garantie de remboursement. Elle maintient sa version. Tu peux lire [l’échange entier sur Trustpilot](https://fr.trustpilot.com/review/lescalinglab.com).
+J’ai répondu que je n’ai pas de garantie de remboursement et que je pensais à un concurrent. Cette personne dit que non et maintient sa version. Tu peux lire [l’échange entier sur Trustpilot](https://fr.trustpilot.com/review/lescalinglab.com).
 
 Ce que tu peux en retenir pour toi : avant de payer qui que ce soit, lis ce que le contrat dit du remboursement. Chez moi, c’est écrit sur [la page du programme](https://lescalinglab.com/programme-et-prix) : il n’y en a pas, et si tu as appliqué le plan sans atteindre l’objectif, je continue gratuitement.
 
@@ -65,7 +65,7 @@ Le détail de chaque parcours et les messages reçus sont sur [la page des résu
 
 Les gens qui réussissent témoignent plus facilement que les autres. J’ai accompagné plus de 115 agences : 16 avis et six interviews, c’est une petite partie. Ces chiffres montrent que c’est possible. Ils ne te disent pas combien y arrivent.
 
-Les montants ne mesurent pas tous la même chose non plus : signé, encaissé et chiffre d’affaires, c’est trois choses différentes. J’ai précisé à chaque fois.
+Les montants ne mesurent pas tous la même chose non plus : signé, encaissé et chiffre d’affaires, c’est trois choses différentes. Pour certains élèves, l’interview ne dit pas lequel.
 
 ## Arnaque ou fiable : comment vérifier, chez moi comme ailleurs
 

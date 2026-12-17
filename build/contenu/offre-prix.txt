@@ -23,7 +23,7 @@ ancien: comment-negocier-contrats-agence-ia
 | Qui | Ce qui a été vendu | Le prix |
 | Moi | Un seul système complet, à une entreprise américaine | 15 000 $ en une fois |
 | Rayan et Julien | 150 demandes de chantier sur l'année, avec le système qui les trie | 30 000€ par an |
-| Rayan et Julien | 80 demandes de chantier garanties | 7 000€ d'avance |
+| Rayan et Julien | Deux clients, avec 80 et 60 demandes de chantier garanties | 7 000€ et 5 000€ d'avance |
 | Yannis, parti de zéro | Son premier contrat | 6 000€ puis 350€ par mois |
 | Yannis | Un client venu par recommandation | 2 000€ puis 150€ par rendez-vous |
 | Simon, parti de zéro | Son premier client | 3 000€ |
@@ -58,7 +58,7 @@ Pour trouver cette phrase, appelle dix patrons du métier et demande-leur quel t
 ## Quand augmenter tes prix
 # Après 3 à 5 résultats | Tu passes du paiement au résultat à une installation plus un montant par mois.
 # Quand on te dit oui trop vite | Si tout le monde accepte sans discuter, tu es trop bas.
-# Quand tu es plein | Double, et accepte de signer un peu moins. Chez moi, ça a donné 5 à 10% de signatures en moins et un mois à 31 000 $ au lieu de 18 000.
+# Quand tu es plein | Monte franchement, et accepte de signer 5 à 10% de rendez-vous en moins. Quand je l'ai fait, je suis passé en deux semaines de 15 à 18 000 $ par mois à mon premier mois à 31 000 $.
 Ensuite viennent les paquets payés d'avance : 10 rendez-vous à 3 000€, puis 20, puis 30 avec 10 à 20% de remise. Tu encaisses avant de livrer, et lui sait exactement ce qu'il achète.
 
 ## « C'est trop cher »

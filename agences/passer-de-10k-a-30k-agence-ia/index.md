@@ -15,8 +15,8 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 ## En bref
 
 - Sous 12 000€ par mois, ce qui te freine, c’est ton offre et le nombre de patrons qui te voient.
-- Entre 10 et 20 000€, ce sont les clients qui partent. La moitié des départs vient de la communication, même quand les résultats sont bons.
-- Au-delà, j’ai doublé mes prix et coupé les petites offres. Deux semaines plus tard, je faisais mon premier mois à 31 000 $, à trois.
+- Entre 10 et 20 000€, ce sont les clients qui partent. Même avec de bons résultats, un client mal informé finit par s’en aller.
+- Au-delà, j’ai monté mes prix et coupé les petites offres. Deux semaines plus tard, je faisais mon premier mois à 31 000 $, à trois.
 
 ## Les trois paliers
 
@@ -46,13 +46,13 @@ C’est aussi le moment d’écrire tes process. Une page par tâche qui revient
 
 ## Troisième palier : arrêter de grossir bêtement
 
-Arrivé à 15 ou 20 000 $ par mois, j’ai failli faire comme tout le monde : dépenser en pub, recruter, passer mes journées en réunion et finir à 30% de marge. J’ai vu plein de patrons d’agence à 50 ou 100 000 par mois gagner moins que moi et détester leurs journées.
+Vers 20 000 $ par mois, j’ai failli faire comme tout le monde : dépenser en pub, recruter, passer mes journées en réunion et finir entre 20 et 40% de marge. J’ai vu plein de patrons d’agence à 50 ou 100 000 par mois gagner moins que moi et détester leurs journées.
 
 Voilà ce que j’ai fait à la place.
 
-1. ### J’ai doublé mes prix
+1. ### J’ai monté mes prix
 
-   J’ai accepté de signer 5 à 10% de rendez-vous en moins. En deux semaines, je suis passé de 15 à 18 000 $ par mois à mon premier mois à 31 000 $.
+   Tu signes un peu moins de rendez-vous (5 à 10% de moins, c’est acceptable) et tu gagnes plus. En deux semaines, je suis passé de 15 à 18 000 $ par mois à mon premier mois à 31 000 $.
 2. ### J’ai supprimé les petites offres
 
    Plus d’agent à l’unité, plus de formule d’entrée. Des clients signés sur une petite offre sont montés d’eux-mêmes sur la grosse, parce qu’il n’y avait plus que celle-là.

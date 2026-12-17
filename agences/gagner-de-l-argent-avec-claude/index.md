@@ -39,7 +39,7 @@ Un patron paie pour deux raisons : gagner plus, ou récupérer du temps. Si ta 
 | La relance des anciens clients | Il a des centaines de numéros qui dorment dans un tableur | Trie la liste, écrit les messages, suit les réponses |
 | Un outil sur mesure pour ses devis ou ses chantiers | La paperasse lui bouffe ses soirées | Construit l’application et les écrans |
 
-Le premier est celui que je vends. Le système complet m’a déjà rapporté 20 794 $ en 4 jours, et je l’ai vendu jusqu’à 15 000 $ à un seul client. Tout est détaillé dans [quoi vendre à des artisans](https://lescalinglab.com/agences/vendre-ia-artisans/).
+Le premier est celui que je vends. Le système complet m’a rapporté 20 794 $ en 4 jours (la capture Stripe est dans la vidéo), et je l’ai vendu 15 000 $ à un seul client. Tout est détaillé dans [quoi vendre à des artisans](https://lescalinglab.com/agences/vendre-ia-artisans/).
 
 [**20 794 $ en 4 jours avec ce système IA**21 min · le système morceau par morceau](https://www.youtube.com/watch?v=MR7IUNi2iaU)
 
@@ -85,7 +85,7 @@ Donne-lui de la merde, il te rendra de la merde. La qualité de ce qui sort dép
 
 Moi aussi, pendant des mois, j’ai construit des systèmes que personne ne m’avait demandés.
 
-Le scénario est toujours le même. Un an plus tard : zéro client, des centaines d’euros d’abonnements, 36 outils dans un dossier. C’est confortable de construire, parce qu’un ordinateur ne te dit jamais non.
+Le scénario est toujours le même. Un an plus tard : zéro client, des centaines d’euros d’abonnements, des dizaines d’outils dans un dossier. C’est confortable de construire, parce qu’un ordinateur ne te dit jamais non.
 
 **Fais l’inverse.** Trouve un patron qui a un problème qui lui coûte cher, dis-lui ce que tu peux faire et à quel prix, et construis après son oui. Kaim, parti de zéro, a fait monter son premier système par un freelance pour 90 $. Il a récupéré 63 appels manqués en 2 jours pour un garage.
 

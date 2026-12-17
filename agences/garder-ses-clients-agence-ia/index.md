@@ -24,7 +24,7 @@ Il était chez moi depuis 6 mois. Pour chaque dollar qu’il me donnait, il en 
 
 J’ai cherché ce que j’avais raté dans le système. Rien. J’avais raté la communication.
 
-Des semaines sans nouvelles et un tableau rempli de sigles, vu de chez lui, ça ressemble à quelqu’un qui ne fait rien.
+Un client qui reçoit un tableau rempli de sigles et peu de nouvelles finit par croire que tu ne fais rien, même quand ça marche.
 
 ## Ce que j’ai changé
 
@@ -44,7 +44,7 @@ Des semaines sans nouvelles et un tableau rempli de sigles, vu de chez lui, ça 
 
    Il n’a plus rien à te cacher. Quand un client te dit « c’est le budget », c’est rarement le budget.
 
-Le mois où j’ai mis ça en place, j’ai perdu 38% de clients en moins. Je n’avais rien touché aux résultats.
+Le mois où j’ai mis ça en place, les départs ont baissé de plus de 38%. Je n’avais rien touché aux résultats.
 
 [**Comment j’ai réduit les départs de clients de mon agence IA**18 min · les cinq changements en détail](https://www.youtube.com/watch?v=oU3AbNTxXbI)
 
@@ -107,7 +107,7 @@ C’est aussi le bon moment pour demander s’il connaît quelqu’un dans son m
 
 Combien de temps garde-t-on un client en moyenne ?
 
-Ça dépend surtout de toi. Mes plus anciens sont restés entre 2 et 3 ans. À mes débuts, un client m’a demandé un remboursement au bout de deux semaines.
+Ça dépend surtout de toi. Mes plus anciens sont restés entre 2 et 3 ans. À mes débuts, un client m’a demandé un remboursement quelques semaines après avoir signé.
 
 Faut-il faire signer un engagement de 6 ou 12 mois ?
 

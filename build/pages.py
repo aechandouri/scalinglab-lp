@@ -14,6 +14,7 @@ def typographie(s):
     out.append(typo(s[i:])); return ''.join(out)
 ENT = f'''<a class="saut" href="#contenu">Aller au contenu</a><div class="grille-fond" aria-hidden="true"></div><header class="nav"><div class="d"><a class="logo" href="/" aria-label="Scaling Lab', accueil">{LOGO}</a><nav aria-label="Navigation principale"><a href="/abde-chan">Qui je suis</a><a href="/programme-et-prix">Programme et prix</a><a href="/avis">Avis</a><a href="/resultats">Résultats</a><a href="/agences/">Guides</a></nav><div class="dr"><a class="btn" href="/#apply">Postuler</a></div></div></header>'''
 UTM = "<script>(()=>{const q=new URLSearchParams(location.search),c=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];try{const o=JSON.parse(sessionStorage.getItem('utm')||'{}');let n=0;c.forEach(k=>{if(q.get(k)){o[k]=q.get(k).slice(0,120);n=1}});n&&sessionStorage.setItem('utm',JSON.stringify(o))}catch(e){}})()</script>"
+LIRE_V = "<script>document.addEventListener('click',e=>{const a=e.target.closest('a.vid');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&rel=0&hl=fr';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;f.className='vid-l';a.querySelector('.im').replaceWith(f);a.classList.add('lu');a.removeAttribute('data-v');a.addEventListener('click',x=>x.preventDefault())})</script>"
 def page(chemin, titre, desc, corps, ld=None, cls='', robots='index,follow,max-image-preview:large', md=True):
     url = 'https://lescalinglab.com/' + chemin
     t = typographie(f'{ENT}<main id="contenu">{corps}</main>{PIED}')
@@ -24,7 +25,7 @@ def page(chemin, titre, desc, corps, ld=None, cls='', robots='index,follow,max-i
 <meta property="og:type" content="{'article' if 'comment-' in chemin else 'website'}"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Scaling Lab'"><meta property="og:title" content="{html.escape(titre)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="https://lescalinglab.com/assets/v3/partage.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/assets/fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/{CSS_NOM}">
 {'<script type="application/ld+json">'+json.dumps(ld, ensure_ascii=False, separators=(",", ":"))+'</script>' if ld else ''}</head>
-<body class="page {cls}">{t}{UTM}</body></html>
+<body class="page {cls}">{t}{UTM}{LIRE_V if "data-v=" in corps else ""}</body></html>
 '''
     f = R/(chemin + ('index.html' if chemin.endswith('/') else '.html')); f.parent.mkdir(parents=True, exist_ok=True); f.write_text(h, encoding='utf-8')
     if md: miroir(f.with_suffix('.md'), titre, desc, url, corps)
@@ -82,7 +83,6 @@ COURT = {'abde-chan': 'Qui est Abdé Chan', 'programme-et-prix': 'Programme et p
 SITE = 'https://lescalinglab.com/'
 MOI = {"@type": "Person", "@id": SITE+"#abdechan", "name": "Abdé Chan", "url": SITE+"abde-chan", "jobTitle": "Dirigeant d'agence IA, fondateur du Scaling Lab'", "image": SITE+"assets/v3/yt-photo.webp", "sameAs": ["https://www.youtube.com/@abdechan", "https://www.youtube.com/@itsabdechan", "https://www.instagram.com/its.abdechan/"]}
 ORGA = {"@type": "Organization", "@id": SITE+"#scalinglab", "name": "Scaling Lab'", "alternateName": ["Scaling Lab d'Abdé Chan", "Le Scaling Lab"], "url": SITE, "logo": SITE+"apple-touch-icon.png", "founder": {"@id": SITE+"#abdechan"}, "legalName": "AC Scaling Ltd", "sameAs": ["https://fr.trustpilot.com/review/lescalinglab.com", "https://www.instagram.com/ai.scalinglab/"]}
-LIRE_V = "<script>document.addEventListener('click',e=>{const a=e.target.closest('a.vid');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&rel=0&hl=fr';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;f.className='vid-l';a.querySelector('.im').replaceWith(f);a.classList.add('lu');a.removeAttribute('data-v');a.addEventListener('click',x=>x.preventDefault())})</script>"
 for u, d in C.items():
     off = d['type'] == 'officielle'
     h, som, faq, vids = D.rendre(d['corps'], PLUS)
@@ -94,7 +94,7 @@ for u, d in C.items():
 <div class="bref"><h2>En bref</h2><ul>{bref}</ul></div>
 {h}
 <nav class="suite" aria-label="À lire ensuite"><h2>À lire ensuite</h2><ul>{rel}</ul></nav></article>
-<aside class="cote"><nav class="som" aria-label="Sur cette page"><h2>Sur cette page</h2><ul>{sommaire}</ul></nav><div class="carte bloc"><h2>Le faire avec moi</h2><p>6 mois en individuel pour monter ou faire grandir ton agence IA.</p><a class="btn" href="/#apply">Postuler</a><a class="lien" href="/programme-et-prix">Programme et prix</a></div></aside></div>{LIRE_V if vids else ""}'''
+<aside class="cote"><nav class="som" aria-label="Sur cette page"><h2>Sur cette page</h2><ul>{sommaire}</ul></nav><div class="carte bloc"><h2>Le faire avec moi</h2><p>6 mois en individuel pour monter ou faire grandir ton agence IA.</p><a class="btn" href="/#apply">Postuler</a><a class="lien" href="/programme-et-prix">Programme et prix</a></div></aside></div>'''
     url = SITE + u
     ch = ariane(('Accueil', '/'), *([] if off else [('Guides', '/agences/')]), (d['h1'], '/'+u))
     dates = {"datePublished": d['publie'], "dateModified": d['maj'], "inLanguage": "fr"}

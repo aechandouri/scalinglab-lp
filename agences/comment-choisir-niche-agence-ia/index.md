@@ -14,7 +14,7 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 
 ## En bref
 
-- Prends un métier où un client rapporte au moins 3 000€ à l’entreprise, avec de bonnes marges et plusieurs milliers d’entreprises à contacter.
+- Prends un métier où un client rapporte au moins 3 000€ à l’entreprise, avec de bonnes marges et au moins 15 000 entreprises à contacter.
 - Évite les restaurants, les boutiques en ligne, les avocats et les cabinets dentaires si tu débutes.
 - Choisir prend une journée. Le vrai travail commence après : reste au moins 6 mois sur le même métier.
 
@@ -86,11 +86,11 @@ Une niche sans aucun concurrent m’inquiète davantage. En général, quelqu’
 
    Si le même problème revient dans plusieurs appels, tu tiens ton offre. Sinon, passe au métier suivant.
 
-## L’erreur qui m’a coûté plus de 100 000 $
+## L’erreur qui m’a coûté, à la louche, plus de 100 000 $
 
 Au début, je vendais à trois métiers à la fois : agents immobiliers, rénovation et marques de cosmétiques. Avec trois offres différentes, livrées de cinq façons. Trois fois trois fois cinq : 45 versions de mon propre travail dans la tête.
 
-Je n’étais même pas à 2 000 $ par mois. Quand j’ai refait le calcul plus tard, ce manque à gagner dépassait 100 000 $.
+Je n’étais même pas à 2 000 $ par mois. D’après un calcul rapide, ce manque à gagner a dépassé 100 000 $.
 
 Je retrouve la même chose chez à peu près 7 personnes sur 10 que j’accompagne. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois. [Leur histoire est ici](https://lescalinglab.com/resultats).
 
@@ -100,7 +100,7 @@ Je retrouve la même chose chez à peu près 7 personnes sur 10 que j’accompag
 
 Le jour où tu choisis, tu es nul dans ce métier. C’est normal : tu ne connais ni leurs mots ni leurs objections. Compte quelques mois pour devenir correct, et 6 mois à un an pour prendre de l’avance sur ceux qui ont abandonné.
 
-Ma règle : je ne change pas de métier avant d’avoir atteint 10 000€ par mois dedans. Si ça bloque avant, je change le message ou l’offre.
+Ma règle : je ne change pas de métier avant d’avoir atteint 10 000 $ par mois dedans. Si ça bloque avant, je change le message ou l’offre.
 
 ## Questions
 

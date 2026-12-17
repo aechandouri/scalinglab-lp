@@ -55,7 +55,7 @@ Avec une bibliothèque de vidéos, tu avances à ton rythme et tu peux revenir e
 
 ### Ton niveau de départ
 
-The Ecosystem écrit que sa formation n’est pas conçue pour les débutants sans business. Offbound dit la même chose de ceux qui démarrent sans client. Crois-les. Une méthode faite pour recruter des vendeurs ne sert à rien quand tu n’as pas encore vendu.
+La page de The Ecosystem dit que la formation n’est pas conçue pour les débutants sans business, même si leur FAQ précise qu’ils en prennent parfois. Offbound dit la même chose de ceux qui démarrent sans client. Crois-les. Une méthode faite pour recruter des vendeurs ne sert à rien quand tu n’as pas encore vendu.
 
 ## Dans quels cas ne pas me choisir
 

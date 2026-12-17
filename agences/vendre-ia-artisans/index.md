@@ -16,7 +16,7 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 
 - Ne vends pas de l’IA. Vends des demandes de devis, des appels rattrapés ou des soirées sans paperasse.
 - Le système le plus facile à vendre répond à chaque demande en moins d’une minute et cale le rendez-vous.
-- Compte 1 400 à 7 000€ d’installation, puis un montant par mois ou par rendez-vous, chez des artisans dont les chantiers valent cher.
+- Le système complet se vend 3 000 à 8 000€ d’installation, puis 500 à 1 000€ par mois, ou un prix par rendez-vous.
 
 ## Ce qu’un artisan achète
 
@@ -24,19 +24,19 @@ Un électricien est sur un chantier, les mains prises. Le téléphone sonne. Il 
 
 Ton travail commence là. Tu chiffres le trou, puis tu proposes de le boucher.
 
-| Son problème | Ce que tu installes | Comment il le dit, lui |
+| Son problème | Ce que tu installes | Ce que tu vas l’entendre dire, à peu près |
 | --- | --- | --- |
-| Il rappelle trop tard | Une réponse à chaque demande en moins d’une minute | « Les gens demandent trois devis et prennent le premier qui répond » |
-| Il rate des appels | Un accueil qui prend le message et propose un créneau | « Je peux pas décrocher quand je suis sur un toit » |
-| Il ne relance personne | Des messages automatiques aux anciens devis et anciens clients | « Faudrait que je rappelle tout ce monde » |
-| Il a peu d’avis | Une demande d’avis après chaque chantier terminé | « Mes clients sont contents mais ils écrivent rien » |
-| Il fait ses devis la nuit | Un outil qui prépare le devis à partir de ses prix | « J’y passe mes dimanches soir » |
+| Il rappelle trop tard | Une réponse à chaque demande en moins d’une minute | Les gens demandent trois devis et prennent le premier qui répond |
+| Il rate des appels | Un accueil qui prend le message et propose un créneau | Je peux pas décrocher quand je suis sur un toit |
+| Il ne relance personne | Des messages automatiques aux anciens devis et anciens clients | Faudrait que je rappelle tout ce monde |
+| Il a peu d’avis | Une demande d’avis après chaque chantier terminé | Mes clients sont contents mais ils écrivent rien |
+| Il fait ses devis la nuit | Un outil qui prépare le devis à partir de ses prix | J’y passe mes dimanches soir |
 
 ## Lesquels viser
 
 Les artisans qui ont déjà du travail et qui vendent cher : toiture, rénovation intérieure haut de gamme, paysagistes, panneaux solaires, cuisinistes, bornes de recharge. Un chantier de plus rembourse ton installation.
 
-Celui qu’on trouve à la page 17 de Google Maps, sans site ni avis, a besoin de toi. Il n’a simplement pas de quoi te payer. Regarde plutôt ceux qui ont 50 avis ou plus : beaucoup d’avis, c’est beaucoup d’appels, donc beaucoup d’appels ratés.
+Celui qu’on trouve à la page 17 de Google Maps, sans site ni avis, a besoin de toi. Il n’a simplement pas de quoi te payer. Regarde plutôt ceux qui ont beaucoup d’avis : beaucoup d’avis, c’est beaucoup d’appels, donc beaucoup d’appels ratés.
 
 Pour trier les métiers, passe par [la méthode de la niche](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/).
 
@@ -55,9 +55,9 @@ Pour trier les métiers, passe par [la méthode de la niche](https://lescalingla
 
    Avec une photo d’un chantier similaire et la réponse à la question que tout le monde pose. C’est ce qui fait venir 7 à 8 personnes sur 10.
 
-Dans une étude de la [Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads), les entreprises qui recontactaient un prospect dans l’heure avaient 7 fois plus de chances d’avoir une vraie discussion que celles qui attendaient une heure de plus. Le délai moyen était de 42 heures.
+Dans une étude de la [Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads), les entreprises qui recontactaient un prospect dans l’heure avaient presque 7 fois plus de chances d’avoir une vraie discussion avec un décideur que celles qui attendaient une heure de plus. Parmi celles qui finissaient par répondre, le délai moyen était de 42 heures.
 
-[**Comment je vends de simples infrastructures IA à des boomers**21:24 · les systèmes vendus et les encaissements](https://www.youtube.com/watch?v=cAXwZpL90YI)
+[**Comment je vends de simples infrastructures IA à des boomers**21:24 · les systèmes, et comment je les vends](https://www.youtube.com/watch?v=cAXwZpL90YI)
 
 ## Combien ça se vend
 
@@ -67,7 +67,7 @@ Dans une étude de la [Harvard Business Review](https://hbr.org/2011/03/the-shor
 | La demande d’avis automatique | 300 à 500€ par mois |
 | Le système complet, installation | 3 000 à 8 000€ |
 | Le suivi du système complet | 500 à 1 000€ par mois |
-| Des rendez-vous à l’unité | 150 à 500€, selon la valeur du chantier |
+| Des rendez-vous à l’unité | 50 à 500€, selon la valeur du chantier |
 
 Pour un débutant, la voie la plus courte, c’est le paiement au rendez-vous : l’artisan ne risque rien, et toi tu récoltes ta première preuve. Tous les calculs sont dans [offre et prix](https://lescalinglab.com/agences/offre-et-prix-agence-ia/).
 
@@ -77,7 +77,7 @@ Un message court, qui parle de son métier et qui ne demande presque rien. Par e
 
 > « Bonjour Marc, j’ai vu vos terrasses à Annecy. Je cherche un paysagiste qui a encore de la place pour 5 rendez-vous de devis ce mois-ci. Vous ne payez que ceux qui ont lieu. Vous êtes complet, ou je vous en dis plus ? »
 
-Zéro fois le mot IA, et tu ne le sors pas avant le deuxième rendez-vous. S’il te demande comment tu fais, réponds simplement. Il ne te le demandera presque jamais.
+Zéro fois le mot IA, et tu ne le sors pas avant le deuxième rendez-vous. S’il te demande comment tu fais, réponds simplement.
 
 Au premier appel, pose surtout des questions.
 
@@ -109,7 +109,7 @@ Tu peux aussi déléguer le montage. Un technicien le fait pour 50 à 200 $. C
 
 Le système que tu installes chez le deuxième couvreur est le même que chez le premier, à 5 ou 10% près. **C’est là que tu commences à bien gagner ta vie.**
 
-## Ce que je ne vendrais pas
+## Ce qu’il vaut mieux éviter
 
 - **Un chatbot sur un site que personne ne visite.**
 - **Un accueil téléphonique vocal à quelqu’un qui reçoit trois appels par jour.** Garde-le pour ceux qui en ratent beaucoup. Kaim l’a posé dans un garage débordé : 63 appels rattrapés en 2 jours.
@@ -132,7 +132,9 @@ Si sa boîte reçoit déjà des demandes, commence par bien les traiter : c’e
 
 Peut-on appeler les clients d’un artisan avec une IA ?
 
-Seulement des gens qui ont demandé à être contactés. Depuis le 11 août 2026, démarcher un particulier par téléphone sans son accord est interdit en France ([CNIL](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles)). Répondre à une demande de devis reste permis.
+Seulement des gens qui ont demandé à être contactés. Depuis le 11 août 2026, démarcher un particulier par téléphone sans son accord est interdit en France ([CNIL](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles)). Répondre vite à une demande de devis reste permis, seulement sur ce que la personne a demandé.
+
+Dans la rénovation énergétique, le démarchage par téléphone est totalement interdit : renseigne-toi avant de viser l’isolation ou le solaire. Et une IA qui appelle toute seule compte comme un automate d’appel, donc il faut l’accord de la personne.
 
 ## Le faire avec moi
 

@@ -22,7 +22,7 @@ ancien: comment-upsell-clients-agence-ia
 ## Le client qui gagnait 7 fois sa mise, et qui est parti
 Il était chez moi depuis 6 mois. Pour chaque dollar qu'il me donnait, il en récupérait 7. Et un matin il arrête. Entre 3 500 et 6 000 $ par mois en moins.
 J'ai cherché ce que j'avais raté dans le système. Rien. J'avais raté la communication.
-Des semaines sans nouvelles et un tableau rempli de sigles, vu de chez lui, ça ressemble à quelqu'un qui ne fait rien.
+Un client qui reçoit un tableau rempli de sigles et peu de nouvelles finit par croire que tu ne fais rien, même quand ça marche.
 
 ## Ce que j'ai changé
 # Les attentes, dès le premier appel | Je regarde ce qu'ont obtenu mes clients précédents et j'annonce la fourchette basse, en résultat et en délai. S'il a mieux, il est content. S'il a juste ça, c'était prévu.
@@ -30,7 +30,7 @@ Des semaines sans nouvelles et un tableau rempli de sigles, vu de chez lui, ça 
 # Un premier résultat tout de suite | Des pubs, ça met des semaines à tourner. En attendant, installe un petit système utile. Chez un couvreur ou un plombier : la réponse automatique aux appels manqués, posée en 48 heures.
 # Des nouvelles toutes les semaines | Trois lignes suffisent. Même s'il ne répond pas. Surtout s'il ne répond pas.
 # Un appel quand quelqu'un part | Il n'a plus rien à te cacher. Quand un client te dit « c'est le budget », c'est rarement le budget.
-Le mois où j'ai mis ça en place, j'ai perdu 38% de clients en moins. Je n'avais rien touché aux résultats.
+Le mois où j'ai mis ça en place, les départs ont baissé de plus de 38%. Je n'avais rien touché aux résultats.
 !video oU3AbNTxXbI | Comment j'ai réduit les départs de clients de mon agence IA | 18 min | les cinq changements en détail
 
 ## Quels chiffres lui montrer
@@ -74,7 +74,7 @@ C'est aussi le bon moment pour demander s'il connaît quelqu'un dans son métier
 
 ## Questions
 ? Combien de temps garde-t-on un client en moyenne ?
-Ça dépend surtout de toi. Mes plus anciens sont restés entre 2 et 3 ans. À mes débuts, un client m'a demandé un remboursement au bout de deux semaines.
+Ça dépend surtout de toi. Mes plus anciens sont restés entre 2 et 3 ans. À mes débuts, un client m'a demandé un remboursement quelques semaines après avoir signé.
 
 ? Faut-il faire signer un engagement de 6 ou 12 mois ?
 Un contrat de 3 mois renouvelable marche bien : assez long pour que le système tourne, assez court pour que le client signe. Dylan travaille comme ça.

@@ -15,7 +15,7 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 ## En bref
 
 - Un intégrateur IA installe dans une entreprise des systèmes qui répondent, relancent, prennent des rendez-vous ou traitent la paperasse.
-- À ton compte, aucun diplôme n’est exigé : la profession n’est pas réglementée. En tant que salarié, les offres demandent souvent un bac +5.
+- À ton compte, aucun diplôme n’est exigé : la profession n’est pas réglementée. Pour un poste salarié, les écoles parlent plutôt d’un bac +5.
 - Ce qui te fait payer, c’est de comprendre où l’entreprise perd de l’argent. La partie technique s’apprend en quelques semaines.
 
 ## Le métier, avec un exemple
@@ -24,14 +24,14 @@ Un plombier est sous un évier. Son téléphone sonne dans la camionnette, il ne
 
 L’intégrateur IA voit ça, calcule ce que ça coûte au plombier, et installe un système qui répond à sa place : il prend le message, pose deux questions, cale le rendez-vous. Le plombier ne sait pas comment ça marche. Il voit des rendez-vous dans son agenda.
 
-Le marché est là : 40% des petites et moyennes entreprises françaises utilisent déjà l’IA, et seulement 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises). La plupart ont un abonnement à ChatGPT et personne pour leur dire quoi en faire.
+Le marché est là : 40% des TPE et PME françaises utilisent déjà l’IA, et seulement 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises). La plupart ont un abonnement à ChatGPT et personne pour leur dire quoi en faire.
 
 ## Salarié ou à ton compte : deux métiers différents
 
 |  | Salarié | À ton compte |
 | --- | --- | --- |
 | Qui te paie | Un éditeur, une société de conseil, une grande entreprise | Des PME, des artisans, des cabinets |
-| Diplôme | Souvent bac +5 dans les offres | Aucun, la profession n’est pas réglementée |
+| Diplôme | Bac +5 en général, d’après les écoles | Aucun, la profession n’est pas réglementée |
 | Ce qu’on regarde | Ton niveau technique | Ce que tu as rapporté à un autre client |
 | Ce que ça paie | Autour de 2 900€ brut par mois en début de carrière selon [une école qui publie la fiche métier](https://guardia.school/metiers/integrateur-ia.html) | Ce que tu signes : rien les premiers mois, parfois plusieurs milliers d’euros ensuite |
 | Le plus dur | Être recruté | Trouver des clients |
@@ -79,7 +79,7 @@ Je te conseille d’oublier la journée. Si ton système ramène 15 000€ de c
 
    Payé au résultat, en échange d’un témoignage en vidéo. Ta première preuve vaut plus que ta première facture.
 
-Pour un ordre de grandeur : avec 4 rendez-vous pour 100 patrons contactés, 7 personnes sur 10 qui viennent et 15% qui signent, il faut contacter à peu près 975 patrons pour signer 4 clients.
+Pour un ordre de grandeur : avec 4 rendez-vous pour 100 patrons contactés, 7 personnes sur 10 qui viennent et 15% qui signent, il faut contacter à peu près 975 patrons pour signer 4 clients. Au début, tu seras plutôt à 2 rendez-vous pour 100 : compte le double.
 
 ## Les papiers à ne pas oublier
 
@@ -93,7 +93,7 @@ Pour un ordre de grandeur : avec 4 rendez-vous pour 100 patrons contactés, 7 
 
 Faut-il un diplôme pour devenir intégrateur IA ?
 
-À ton compte, non. Pour un poste salarié, les offres et les écoles parlent le plus souvent d’un bac +5.
+À ton compte, non. Pour un poste salarié, les écoles qui publient la fiche métier parlent d’un bac +5.
 
 Faut-il savoir coder ?
 

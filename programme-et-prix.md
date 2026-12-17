@@ -22,7 +22,7 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 
 Entre 4 000 et 7 000€ pour les 6 mois. La fourchette est aussi écrite dans le formulaire de réservation.
 
-Le montant dépend de ton point de départ. Quelqu’un qui part de zéro et une agence qui encaisse déjà tous les mois n’ont pas besoin du même travail. Je te donne le prix exact pendant l’appel, quand je connais ta situation.
+Le montant dépend de ton point de départ. Quelqu’un qui part de zéro et une agence qui encaisse déjà tous les mois n’ont pas besoin du même travail. Je te donne le prix exact pendant l’appel, quand je connais ta situation. Si tu as besoin de payer en plusieurs fois, dis-le dans le formulaire.
 
 Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste 4 mois te rapporte 6 000€. **Tant que tu ne l’as pas signé, par contre, c’est ton argent qui est dehors.** Si cette somme te met dans le rouge, ne postule pas. [Le guide](https://lescalinglab.com/guide) et mes vidéos sont gratuits.
 
@@ -74,7 +74,7 @@ Il n’y a pas de « satisfait ou remboursé ». Je le dis ici pour que ce soi
 
    Tu as accès au Slack et aux documents, et on choisit le métier à qui tu vas vendre.
 
-Je prends quatre personnes par mois au maximum, parce que c’est moi qui fais tous les appels.
+Je prends quatre personnes par mois au maximum : c’est moi qui fais tous les appels, et j’ai mon agence à faire tourner.
 
 ## Questions
 
@@ -84,7 +84,7 @@ Yannis a signé pendant son premier mois, Simon au bout de 5 semaines. Moi, j�
 
 J’ai vu d’autres prix ailleurs, c’est lesquels les bons ?
 
-Ceux de cette page. Les prix au mois (52€, 79 $ ou 110 $) concernent une communauté Skool avec des ressources enregistrées, qui ne fait pas partie de l’accompagnement. Les estimations « entre 1 500 et 3 000€ » viennent d’un site tiers et sont fausses.
+Ceux de cette page. Les prix au mois (52€, 79 $ ou 110 $) concernent une communauté Skool avec des ressources enregistrées, qui ne fait pas partie de l’accompagnement. Les estimations « entre 1 500 et 3 000€ » viennent d’un site tiers, ce ne sont pas mes prix.
 
 Pourquoi c’est aussi cher ?
 

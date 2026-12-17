@@ -26,7 +26,7 @@ Chaque mois, une nouvelle vague arrive avec la même offre. Cette partie-là du 
 
 ## Ce qui ne l’est pas
 
-En 2026, 40% des petites et moyennes entreprises françaises utilisent l’IA. 17% paient un abonnement. 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées).
+En 2026, 40% des TPE et PME françaises utilisent l’IA. 17% paient un abonnement. 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées).
 
 Traduction : beaucoup de patrons ont ChatGPT ouvert sur un écran pendant que leur téléphone sonne dans le vide. Presque personne n’est venu leur installer quelque chose qui règle un vrai problème.
 
@@ -38,11 +38,11 @@ Et demande-toi combien de personnes disent à un installateur solaire : « Je 
 | --- | --- |
 | « 10 000€ dès le premier mois » | Ça arrive à quelques personnes. Moi, j’ai gagné 1 700€ en 6 mois |
 | « Pas besoin de prospecter » | Alors quelqu’un d’autre le fait, et il faut le payer |
-| « Ce site fait en 5 minutes se vend 10 000 $ » | Celui qui te le montre ne l’a pas vendu |
+| « Ce site fait en 5 minutes se vend 10 000 $ » | Demande à voir la facture et le client |
 | « Des chatbots à 500€ par mois pour tous les commerces de ta ville » | Ça sert à une petite partie des entreprises. Les autres n’ont pas de visiteurs |
 | « Revenu passif » | Tes clients t’appellent. C’est un métier de service |
 
-Beaucoup de ceux qui apprennent à vendre des chatbots gagnent leur argent en apprenant à vendre des chatbots. Demande à voir les clients de leur agence, pas ceux de leur formation. [Les vérifications à faire sont ici](https://lescalinglab.com/avis), et elles valent pour moi aussi.
+Beaucoup de ceux qui t’apprennent à vendre des chatbots gagnent leur argent en te l’apprenant. Demande à voir les clients de leur agence, pas ceux de leur formation. [Les vérifications à faire sont ici](https://lescalinglab.com/avis), et elles valent pour moi aussi.
 
 [**Vendre l’IA est un scam, voici ce qui fonctionne**15 min · ma version longue](https://www.youtube.com/watch?v=05s8yEUiesk)
 
@@ -50,7 +50,7 @@ Beaucoup de ceux qui apprennent à vendre des chatbots gagnent leur argent en ap
 
 1. ### Ils jouent avec les outils
 
-   Un an plus tard : zéro client, des centaines d’euros d’abonnements, 36 projets jamais montrés à personne. J’ai fait ça pendant des mois.
+   Un an plus tard : zéro client, des centaines d’euros d’abonnements, des dizaines d’outils jamais montrés à personne. J’ai fait ça pendant des mois.
 2. ### Ils vendent à des gens qui n’ont pas d’argent
 
    Le commerce sans site ni avis a besoin d’aide. Il n’a pas de budget.
@@ -64,7 +64,7 @@ Beaucoup de ceux qui apprennent à vendre des chatbots gagnent leur argent en ap
 
    « C’est saturé » est confortable. Ça évite de se dire que son offre n’est pas bonne.
 
-En France, un micro-entrepreneur sur deux gagne moins de 330€ par mois, tous métiers confondus ([Insee, 2024](https://www.insee.fr/fr/statistiques/9013403)). Se lancer à son compte est difficile dans n’importe quel domaine. Les vidéos oublient souvent de le dire.
+En France, parmi les micro-entrepreneurs qui ont un revenu, un sur deux gagne moins de 330€ par mois ([Insee, 2024](https://www.insee.fr/fr/statistiques/9013403)). Se lancer à son compte est difficile dans n’importe quel domaine. Les vidéos oublient souvent de le dire.
 
 ## Les bonnes raisons de ne pas te lancer
 

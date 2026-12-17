@@ -26,7 +26,7 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 | Elle a vu plusieurs de tes vidéos | Nettement plus, sans règle précise |
 | Un client te l’a envoyée | 85 à 90% chez moi |
 
-Si un mec se vante de signer 80% de ses appels, demande-lui d’où viennent ses prospects. (spoiler : de ses potes et de ses anciens clients.)
+Si un mec se vante de signer 80% de ses appels, demande-lui d’où viennent ses prospects. (souvent de ses vidéos, de ses potes ou de ses anciens clients. C’est très bien, mais ce n’est pas le même sport.)
 
 Quand tu es sous 15%, le réflexe c’est d’acheter une formation de closing. Regarde d’abord qui tu as en face de toi.
 
@@ -45,7 +45,7 @@ Quand tu es sous 15%, le réflexe c’est d’acheter une formation de closing. 
 
    Une vidéo de 8 minutes maximum qui explique ton système, et une histoire de client avec un avant et un après chiffrés. Le premier jour où il te voit ne doit pas être le jour de l’appel.
 
-En faisant ça, je suis passé de 70% à plus de 90% de gens présents au rendez-vous. C’est beaucoup plus simple que de devenir un bon vendeur.
+Avec ces gestes et quelques autres, je suis passé d’environ 70% à plus de 90% de gens présents au rendez-vous. C’est beaucoup plus simple que de devenir un bon vendeur.
 
 [**10 astuces pour que tes prospects viennent à l’appel**12 min · les messages que j’envoie](https://www.youtube.com/watch?v=XVkvwklvpU8)
 
@@ -107,7 +107,7 @@ La remise et la garantie arrivent en dernier. Si tu les sors tout de suite, il e
 
 ## Après l’appel
 
-Le jour même, envoie un message avec les trois chiffres qu’il t’a donnés, ce que tu proposes et la date de démarrage. S’il a dit « je réfléchis », relance-le. Chez moi, 70% des clients signés l’ont été après une relance.
+Le jour même, envoie un message avec les trois chiffres qu’il t’a donnés, ce que tu proposes et la date de démarrage. S’il a dit « je réfléchis », relance-le. La relance, c’est ce que presque tout le monde oublie.
 
 Et réécoute-toi une fois par semaine. C’est pénible, tu vas détester ta voix. Tu vas aussi entendre le moment exact où tu l’as perdu.
 
@@ -115,7 +115,7 @@ Et réécoute-toi une fois par semaine. C’est pénible, tu vas détester ta vo
 
 Combien de temps doit durer un appel de vente ?
 
-De 45 minutes à une heure quand la personne te découvre. Beaucoup moins quand elle a vu tes vidéos et tes résultats avant : certains de mes appels ne servent qu’à fixer la date de démarrage.
+De 50 minutes à 1 h 30 quand la personne te découvre. Beaucoup moins quand elle a vu tes vidéos et tes résultats avant : mon diagnostic prend alors moins de dix minutes, je réponds à ses questions et on démarre.
 
 Faut-il un script ?
 
@@ -123,7 +123,7 @@ Une trame, oui. Le script récité mot à mot s’entend au bout de deux phrases
 
 Peut-on signer sans appel ?
 
-Oui, quand un ancien client t’envoie quelqu’un. J’ai signé un contrat à 11 000 $ comme ça, par messages : 5 000 d’avance, le reste après 30 rendez-vous livrés. N’attends pas ça d’un inconnu.
+Oui, quand un ancien client t’envoie quelqu’un. Un client recommandé m’a déjà payé son acompte après quelques messages, sans aucun appel. N’attends pas ça d’un inconnu.
 
 Quand recruter un vendeur ?
 

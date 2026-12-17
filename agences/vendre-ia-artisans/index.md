@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/vendre-ia-artisans/
 
 Aucun couvreur ne se lève le matin en rêvant d’IA. Voilà ce qu’il achète, combien il le paie, et comment tu l’installes.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Le système le plus facile à vendre répond à chaque demande en moins d’une minute et cale le rendez-vous.
 - Le système complet se vend 3 000 à 8 000€ d’installation, puis 500 à 1 000€ par mois, ou un prix par rendez-vous.
 
-## Ce qu’un artisan achète
+## Qu’est-ce qu’un artisan achète vraiment ?
+
+Des demandes de devis, des appels rattrapés et des soirées sans paperasse.
 
 Un électricien est sur un chantier, les mains prises. Le téléphone sonne. Il rappelle le soir, et la personne a déjà quelqu’un. Il sait très bien que ça arrive, il ne sait juste pas combien ça lui coûte.
 
@@ -32,15 +35,17 @@ Ton travail commence là. Tu chiffres le trou, puis tu proposes de le boucher.
 | Il a peu d’avis | Une demande d’avis après chaque chantier terminé | Mes clients sont contents mais ils écrivent rien |
 | Il fait ses devis la nuit | Un outil qui prépare le devis à partir de ses prix | J’y passe mes dimanches soir |
 
-## Lesquels viser
+## Quels artisans viser ?
 
-Les artisans qui ont déjà du travail et qui vendent cher : toiture, rénovation intérieure haut de gamme, paysagistes, panneaux solaires, cuisinistes, bornes de recharge. Un chantier de plus rembourse ton installation.
+Les artisans qui ont déjà du travail et qui vendent cher : toiture, rénovation intérieure haut de gamme, paysagistes, panneaux solaires, cuisinistes, bornes de recharge. Un chantier de plus rembourse ton installation. Côté taille, tu as de quoi faire : la France compte environ 43 400 entreprises de couverture, dont 8 700 avec au moins un salarié, et 61 900 de paysagisme, dont 15 600 avec salariés ([les autres métiers](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/)).
 
 Celui qu’on trouve à la page 17 de Google Maps, sans site ni avis, a besoin de toi. Il n’a simplement pas de quoi te payer. Regarde plutôt ceux qui ont beaucoup d’avis : beaucoup d’avis, c’est beaucoup d’appels, donc beaucoup d’appels ratés.
 
 Pour trier les métiers, passe par [la méthode de la niche](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/).
 
-## Le système à vendre en premier
+## Quel système vendre en premier ?
+
+Celui qui répond à chaque demande de devis en moins d’une minute et qui cale le rendez-vous. Vu par la personne qui cherche un artisan :
 
 1. ### Quelqu’un demande un devis
 
@@ -59,7 +64,9 @@ Dans une étude de la [Harvard Business Review](https://hbr.org/2011/03/the-shor
 
 [**Comment je vends de simples infrastructures IA à des boomers**21:24 · les systèmes, et comment je les vends](https://www.youtube.com/watch?v=cAXwZpL90YI)
 
-## Combien ça se vend
+## Combien ça se vend ?
+
+Entre 300 et 600€ par mois pour un morceau seul, 3 000 à 8 000€ d’installation pour le système complet.
 
 | Ce que tu vends | Le prix que je vois passer |
 | --- | --- |
@@ -71,7 +78,7 @@ Dans une étude de la [Harvard Business Review](https://hbr.org/2011/03/the-shor
 
 Pour un débutant, la voie la plus courte, c’est le paiement au rendez-vous : l’artisan ne risque rien, et toi tu récoltes ta première preuve. Tous les calculs sont dans [offre et prix](https://lescalinglab.com/agences/offre-et-prix-agence-ia/).
 
-## Le premier contact
+## Quoi écrire à un artisan ?
 
 Un message court, qui parle de son métier et qui ne demande presque rien. Par exemple, à un paysagiste :
 
@@ -88,7 +95,7 @@ Au premier appel, pose surtout des questions.
 
 Avec ces quatre réponses, tu as ton prix et ton argument. Pour les volumes et les relances, va voir [trouver ses premiers clients](https://lescalinglab.com/agences/premiers-clients-agence-ia/).
 
-## L’installer sans coder
+## Comment l’installer sans savoir coder ?
 
 J’ai deux outils principaux : GoHighLevel, qui gère les contacts, les messages et l’agenda, et Claude Code, qui écrit ce qui manque quand je lui décris en français.
 
@@ -118,19 +125,19 @@ Le système que tu installes chez le deuxième couvreur est le même que chez le
 
 ## Questions
 
-Les artisans ne sont-ils pas contre l’IA ?
+### Les artisans ne sont-ils pas contre l’IA ?
 
 Ils sont surtout fatigués des commerciaux. Parle de chantiers et d’appels ratés, la discussion sur l’IA n’a pas lieu.
 
-Faut-il se déplacer ?
+### Faut-il se déplacer ?
 
 Pas au début. Le téléphone et la visio suffisent. Passer en vrai aide à signer les plus gros dans ta région.
 
-Faut-il faire la pub de l’artisan aussi ?
+### Faut-il faire la pub de l’artisan aussi ?
 
 Si sa boîte reçoit déjà des demandes, commence par bien les traiter : c’est plus rapide et il voit la différence en deux semaines. Sinon, oui, il faudra amener des demandes. Compte 30 à 50€ de budget pub par jour, payés par lui.
 
-Peut-on appeler les clients d’un artisan avec une IA ?
+### Peut-on appeler les clients d’un artisan avec une IA ?
 
 Seulement des gens qui ont demandé à être contactés. Depuis le 11 août 2026, démarcher un particulier par téléphone sans son accord est interdit en France ([CNIL](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles)). Répondre vite à une demande de devis reste permis, seulement sur ce que la personne a demandé.
 

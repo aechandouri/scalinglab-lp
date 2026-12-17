@@ -1,6 +1,6 @@
 # Scaling Lab'
 
-> L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA, même en partant de zéro : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
+> L'accompagnement 1-1 d'Abdé Chan pour monter ton agence IA en 6 mois, même en partant de zéro : niche, offre, système, clients, vente.
 
 Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous.
 
@@ -13,12 +13,12 @@ Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophon
 
 ## Résultats d'élèves
 Ces résultats dépendent du travail et du marché de chacun et ne sont pas une promesse de revenu.
-- Rayan et Julien (Agence pour entreprises de rénovation). Avant : Entre 5 000 et 7 000€ par mois. Après : Ils n'ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois. Interview : https://www.youtube.com/watch?v=f5lM0ymB2SQ
-- Louis (Centres d'épilation). Avant : Entre 3 000 et 4 000€ par mois. Après : Avec un associé, il installe des systèmes d'acquisition chez des centres d'épilation. Plus de 58 000€ générés en deux mois. Interview : https://www.youtube.com/watch?v=R5c1iT4V_Ts
-- Dylan (Cliniques esthétiques). Avant : Environ 2 500€ par mois. Après : Il s'est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu'à 17 000€ signés en un mois. Interview : https://www.youtube.com/watch?v=7G31z3wOkSY
-- Abdou (Experts-comptables, au Canada). Avant : Zéro. Après : 15 000 dollars canadiens encaissés en un mois. Interview : https://www.youtube.com/watch?v=E4vwqmR9ooo
-- Arthur et Matys (YouTube pour entreprises et infopreneurs). Avant : Environ 1 000€ par mois. Après : 9 800€ sur un mois, au bout de 3 mois et demi. Interview : https://www.youtube.com/watch?v=RnQPJ1ECUB4
-- Arnaud (Habitat, après 4-5 ans bloqué). Avant : Bloqué autour de 3 000€ par mois pendant plus de 4 ans. Après : Il a changé d'offre et s'est concentré sur l'habitat. Il a passé la barre des 10 000€ par mois. Interview : https://www.youtube.com/watch?v=01uFZGnZreQ
+- Rayan et Julien (Agence pour entreprises de rénovation). Avant : Entre 5 000 et 7 000€ par mois. Blocage : Ils parlaient à tout le monde, donc à personne. Pendant 8 mois, leurs pubs leur ont amené des gens froids, qui ne signaient que des petits montants. Déclic : Tout sur la rénovation, là où ils avaient déjà leurs meilleurs résultats. Ils montrent leur visage et leurs preuves avant l'appel, et ils refusent les mauvais profils. Après : Ils n'ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois. Interview : https://www.youtube.com/watch?v=f5lM0ymB2SQ
+- Louis (Centres d'épilation). Avant : Entre 3 000 et 4 000€ par mois. Blocage : Il vendait son temps : 1 000€ de forfait par client, quel que soit le travail. Son premier centre d'épilation le payait 300 à 400€ par mois et récupérait 10 à 15 fois sa mise. Déclic : Le centre paie 3 090€ d'installation, puis achète ses rendez-vous d'avance, autour de 50€ l'unité. Les fabricants et les distributeurs de machines lui envoient des clients. Après : Avec un associé, il installe des systèmes d'acquisition chez des centres d'épilation. Plus de 58 000€ générés en deux mois. Interview : https://www.youtube.com/watch?v=R5c1iT4V_Ts
+- Dylan (Cliniques esthétiques). Avant : Environ 2 500€ par mois. Blocage : Des sites à 2 000€ et du référencement à la carte. Aucun chiffre à montrer au client, et aucune idée de ce que donnerait le mois suivant. Déclic : Un seul problème, une seule cible. Il installe tout le système : pubs, suivi des demandes, relances, avis Google. Entre 1 000 et 1 500€ par mois, par contrats de 3 mois renouvelables. Après : Il s'est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu'à 17 000€ signés en un mois. Interview : https://www.youtube.com/watch?v=7G31z3wOkSY
+- Abdou (Experts-comptables, au Canada). Avant : Zéro. Blocage : Il vendait des pubs Facebook. On lui répondait qu'un freelance faisait pareil pour moins cher, et presque tous voulaient le payer à la commission. Déclic : Un client n'avait pas le temps de rappeler ses prospects et pensait embaucher quelqu'un. Abdou lui a installé une IA qui s'en charge, puis il a vendu le tout ensemble : pubs, chatbot, appels. Il dit avoir au moins doublé ses prix. Après : 15 000 dollars canadiens encaissés en un mois. Interview : https://www.youtube.com/watch?v=E4vwqmR9ooo
+- Arthur et Matys (YouTube pour entreprises et infopreneurs). Avant : Environ 1 000€ par mois. Blocage : Ils vendaient du montage et des miniatures, et on les traitait comme des freelances. Ils repoussaient la prospection parce qu'ils avaient déjà YouTube. Déclic : Ils vendent la stratégie, et plus seulement le montage. 50 messages par jour, en plus des vidéos. Après : 9 800€ sur un mois, au bout de 3 mois et demi. Interview : https://www.youtube.com/watch?v=RnQPJ1ECUB4
+- Arnaud (Habitat, après 4-5 ans bloqué). Avant : Bloqué autour de 3 000€ par mois pendant plus de 4 ans. Blocage : Des paniers de 250 à 450€, et jusqu'à 20 clients très différents à gérer. Pour lui, grandir voulait dire recruter, donc perdre sa marge. Déclic : Une seule offre en quatre étapes, vendue en chantiers et en devis. Sur LinkedIn : une note vocale, puis une courte vidéo, sans rien vendre au premier message. Après : Il a changé d'offre et s'est concentré sur l'habitat. Il a passé la barre des 10 000€ par mois. Interview : https://www.youtube.com/watch?v=01uFZGnZreQ
 
 ## Questions
 ### Je pars de zéro et je ne sais pas coder. C'est possible ?
@@ -81,3 +81,4 @@ N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes client
 ## Liens officiels
 - YouTube : https://www.youtube.com/@abdechan (173 vidéos) et https://www.youtube.com/@itsabdechan (nouvelle chaîne)
 - Instagram : https://www.instagram.com/its.abdechan/
+- LinkedIn : https://www.linkedin.com/in/abde-chan-3a91a4243

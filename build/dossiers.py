@@ -21,6 +21,13 @@ def lire(f):
     d['corps'] = corps.strip('\n'); return d
 def video(i, titre, duree, note=''):
     return f'<a class="vid" href="https://www.youtube.com/watch?v={i}" data-v="{i.split("&")[0]}" target="_blank" rel="noopener"><span class="im"><img src="/assets/v3/video-{i.split("&")[0]}.webp" width="760" height="428" loading="lazy" decoding="async" alt=""><span class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></span><span class="tx"><b>{titre}</b><span>{duree}{" · " + note if note else ""}</span></span></a>'
+def champ(i, t, v, u, aide=''):
+    return f'<label for="{i}"><span>{t}{f"<small>{aide}</small>" if aide else ""}</span><span class="ch"><input id="{i}" type="text" inputmode="decimal" autocomplete="off" value="{v}"><i>{u}</i></span></label>'
+res = lambda *x: ''.join(f'<div{" class=gros" if g else ""}><dt>{t}</dt><dd id="{i}">{v}</dd></div>' for i, t, v, g in x)
+CALC = {
+ 'prix': '<form class="calc" data-calc="prix" aria-label="Calculateur de prix"><div class="ent">' + champ('p-vente', "Ce que vaut une vente pour ton client", '10 000', '€') + champ('p-marge', 'Ce qui lui reste dessus', '30', '%', 'sa marge') + champ('p-rdv', 'Les rendez-vous que tu lui amènes', '20', 'par mois') + champ('p-venus', 'Les gens qui viennent vraiment', '70', '%') + champ('p-signe', "Les rendez-vous qu'il signe", '20', '%') + '</div><dl class="sor" aria-live="polite">' + res(('p-prix', 'Ton prix', '840 à 1 700€ par mois', 1), ('p-gain', 'Ce que ça lui rapporte', '8 400€ par mois', 0), ('p-unite', 'Soit, par rendez-vous tenu', '60 à 120€', 0)) + '</dl></form>',
+ 'revenu': '<form class="calc" data-calc="revenu" aria-label="Calculateur de revenu"><div class="ent">' + champ('r-jour', 'Nouveaux patrons contactés par jour', '22,5', 'patrons', 'du lundi au vendredi') + champ('r-mois', 'Pendant combien de temps', '2', 'mois') + champ('r-rdv', 'Rendez-vous pris pour 100 patrons', '4', 'sur 100', '2 au début, 4 à 7 quand ton message est bon') + champ('r-venus', 'Les gens qui viennent vraiment', '70', '%') + champ('r-signe', 'Les rendez-vous que tu signes', '15', '%') + champ('r-prix', 'Ce que te paie un client', '1 500', '€ par mois') + '</div><dl class="sor" aria-live="polite">' + res(('r-ca', 'Facturé par mois', '6 000€', 1), ('r-clients', 'Clients signés', '4', 0), ('r-tenus', 'Rendez-vous qui ont lieu', '27', 0), ('r-pris', 'Rendez-vous pris', '39', 0), ('r-total', 'Patrons contactés', '975', 0)) + '</dl></form>',
+}
 def rendre(c, PLUS):
     """Renvoie (html, sommaire, faq, videos)."""
     out, som, faq, vids, i, L = [], [], [], [], 0, c.split('\n')
@@ -44,6 +51,8 @@ def rendre(c, PLUS):
         elif l.startswith('!video '): p = l[7:].split(' | '); vids.append((p[0], nu(p[1]))); out.append(video(p[0], ligne(p[1]), p[2], ligne(p[3]) if len(p) > 3 else '')); i += 1
         elif l.startswith('!img '): p = l[5:].split(' | '); out.append(f'<figure class="img-d {p[4] if len(p) > 4 else ""}"><img src="{p[0]}" width="{p[1]}" height="{p[2]}" loading="lazy" decoding="async" alt="{html.escape(nu(p[3]))}"><figcaption>{ligne(p[3])}</figcaption></figure>'); i += 1
         elif l.startswith('!note '): out.append(f'<p class="note">{ligne(l[6:])}</p>'); i += 1
+        elif l.startswith('!cta '): p = l[5:].split(' | '); out.append(f'<div class="appel"><p>{ligne(p[0])}</p><a class="btn" href="{p[2]}">{p[1]}</a></div>'); i += 1
+        elif l.startswith('!calc '): out.append(CALC[l[6:].strip()]); i += 1
         elif l.startswith('!fort '): out.append(f'<p class="fort">{ligne(l[6:])}</p>'); i += 1
         elif l.startswith('? '):
             Q = []
@@ -52,6 +61,6 @@ def rendre(c, PLUS):
                 while i < len(L) and L[i].strip() and not L[i].startswith(('? ', '## ')): r.append(L[i]); i += 1
                 while i < len(L) and not L[i].strip(): i += 1
                 Q.append((q, r)); faq.append((nu(q), nu(' '.join(r))))
-            out.append('<div class="faq">' + ''.join(f"<details class='carte'><summary>{ligne(q)}{PLUS}</summary><div>" + ''.join(f'<p>{ligne(x)}</p>' for x in r) + '</div></details>' for q, r in Q) + '</div>')
+            out.append('<div class="faq">' + ''.join(f"<details class='carte'><summary><h3>{ligne(q)}</h3>{PLUS}</summary><div>" + ''.join(f'<p>{ligne(x)}</p>' for x in r) + '</div></details>' for q, r in Q) + '</div>')
         else: out.append(f'<p>{ligne(l)}</p>'); i += 1
     return '\n'.join(out), som, faq, vids

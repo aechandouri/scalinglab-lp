@@ -10,7 +10,8 @@ url: https://lescalinglab.com/avis
 
 Tout ce qui existe en public sur mon accompagnement, avec les liens pour lire par toi-même.
 
-Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
+Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -38,6 +39,8 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 >
 > Avis du 8 août 2025
 
+L’avis d’Adam sur Trustpilot. Il partait de zéro.
+
 ## L’avis à 1 étoile
 
 Il date du 15 février 2025. La personne parle du « pire service d’accompagnement » qu’elle ait acheté, dit qu’une promesse de remboursement n’a pas été tenue, et que ses accès ont été coupés quand elle s’est plainte.
@@ -61,15 +64,19 @@ Six vidéos, avec leurs chiffres de départ, ce qui a raté et ce qui a débloqu
 
 Le détail de chaque parcours et les messages reçus sont sur [la page des résultats](https://lescalinglab.com/resultats).
 
+Tu as lu le bon et le mauvais. Le reste, pose-moi la question.
+
+[Réserver mon appel](https://lescalinglab.com/#apply)
+
 ## Ce que ces avis ne prouvent pas
 
-Les gens qui réussissent témoignent plus facilement que les autres. J’ai accompagné plus de 115 agences : 16 avis et six interviews, c’est une petite partie. Ces chiffres montrent que c’est possible. Ils ne te disent pas combien y arrivent.
+Les gens qui réussissent témoignent plus facilement que les autres. J’ai accompagné plus de 115 agences : 16 avis et six interviews, c’est une petite partie. Ces chiffres montrent que c’est possible. Ils ne te disent pas combien y arrivent ([ce que gagne vraiment une agence IA](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/)).
 
 Les montants ne mesurent pas tous la même chose non plus : signé, encaissé et chiffre d’affaires, c’est trois choses différentes. Pour certains élèves, l’interview ne dit pas lequel.
 
 ## Arnaque ou fiable : comment vérifier, chez moi comme ailleurs
 
-Dans ce milieu, il y a des arnaques. Voilà ce que je regarderais avant de payer un accompagnement, le mien compris.
+Dans ce milieu, il y a des arnaques. Voilà ce que je regarderais avant de payer un accompagnement, le mien compris. J’ai aussi [comparé les principaux](https://lescalinglab.com/choisir-son-accompagnement).
 
 1. ### Il fait encore ce qu’il enseigne
 
@@ -89,11 +96,11 @@ Dans ce milieu, il y a des arnaques. Voilà ce que je regarderais avant de payer
 
 ## Questions
 
-Le Scaling Lab’ est-il une arnaque ?
+### Le Scaling Lab’ est-il une arnaque ?
 
 Non, et je suis mal placé pour être ton seul juge. Regarde les six interviews, lis les 16 avis avec le mauvais, et pose-moi tes questions en appel. Si un doute reste, ne paie pas.
 
-Où laisser un avis quand on est élève ?
+### Où laisser un avis quand on est élève ?
 
 Sur [Trustpilot](https://fr.trustpilot.com/review/lescalinglab.com), bon ou mauvais. Raconte d’où tu partais, ce que tu as fait et ce que tu aurais voulu savoir avant : c’est ce qui aide le plus celui qui hésite.
 

@@ -14,12 +14,12 @@ rel: abde-chan
 rel: choisir-son-accompagnement
 rel: agences/combien-gagne-une-agence-ia/
 ---
-## Combien coûte le Scaling Lab'
+## Combien coûte le Scaling Lab' ?
 Entre 4 000 et 7 000€ pour les 6 mois. La fourchette est aussi écrite dans le formulaire de réservation.
 Le montant dépend de ton point de départ. Quelqu'un qui part de zéro et une agence qui encaisse déjà tous les mois n'ont pas besoin du même travail. Je te donne le prix exact pendant l'appel, quand je connais ta situation. Si tu as besoin de payer en plusieurs fois, dis-le dans le formulaire.
 Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste 4 mois te rapporte 6 000€. **Tant que tu ne l'as pas signé, par contre, c'est ton argent qui est dehors.** Si cette somme te met dans le rouge, ne postule pas. [Le guide](/guide) et mes vidéos sont gratuits.
 
-## Ce que tu reçois
+## Qu'est-ce que tu reçois ?
 | Ce que tu as | Le détail |
 | Des appels avec moi | Jusqu'à 9 par mois en visio, de 45 minutes à 1 h 30 |
 | Un Slack privé | Tu m'envoies ton offre, ta pub, l'enregistrement de ton rendez-vous, je te réponds dessus |
@@ -34,7 +34,7 @@ Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste 4
 - **Tes outils** : ton abonnement Claude, les envois de SMS et d'emails, les appels.
 - **Ta pub**, si tu en fais. Rien ne t'y oblige au début.
 
-## Comment marche la garantie
+## Comment marche la garantie ?
 Ton contrat fixe un montant à ajouter à tes revenus. Si tu as appliqué le plan et que tu n'y es pas au bout des 6 mois, je continue à t'accompagner gratuitement jusqu'à ce que ce soit le cas.
 Il n'y a pas de « satisfait ou remboursé ». Je le dis ici pour que ce soit clair avant de signer. C'est aussi ce que je conseille aux agences que j'accompagne : la promesse de remboursement attire le pire type de client.
 
@@ -45,7 +45,9 @@ Il n'y a pas de « satisfait ou remboursé ». Je le dis ici pour que ce soit cl
 | Tu peux bloquer 2 à 3 heures par jour, même à côté d'un boulot ou des cours | Tu cherches un groupe, une communauté ou des vidéos à regarder seul |
 | Tu préfères qu'on te dise cash ce qui ne va pas | Tu veux apprendre l'IA pour apprendre l'IA |
 
-## Comment ça se passe pour entrer
+!cta Tu te reconnais dans la colonne de gauche ? | Réserver mon appel | /#apply
+
+## Comment ça se passe pour entrer ?
 # Tu réserves un appel | Tu choisis un créneau et tu réponds à quelques questions sur ta situation.
 # On se parle 30 minutes | Je regarde où tu en es et je te dis ce que je ferais à ta place. Si je ne peux pas t'aider, je te le dis et on s'arrête là.
 # Tu lis ton contrat | L'objectif, la garantie et tout ce qui est inclus sont écrits dedans. Prends le temps de le lire.

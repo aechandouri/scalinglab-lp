@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/combien-gagne-une-agence-ia/
 
 Aucune étude publique ne mesure ce que gagnent les agences IA en France. Je te donne ce que j’ai : mes chiffres, ceux d’élèves qui ont accepté de les montrer, et un calcul que tu peux refaire.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Les élèves qui ont montré leurs chiffres font le plus souvent entre 7 000 et 21 000€ sur un bon mois, après 3 mois à un an. Ce sont ceux pour qui ça a marché.
 - Pour comparer : parmi les micro-entrepreneurs qui ont un revenu, un sur deux gagne moins de 330€ par mois en France (Insee, 2024).
 
-## Au bout de 6 mois : cinq cas réels, partis de zéro
+## Combien gagne une agence IA au bout de 6 mois ?
+
+Ça va de 1 700€ en tout à 15 000 $ sur un seul mois. Ce sont les cinq cas que je peux te montrer, tous partis de zéro.
 
 | Qui | Ce que ça a donné | En combien de temps |
 | --- | --- | --- |
@@ -31,6 +34,8 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 Les quatre derniers étaient accompagnés, le premier non. Et il manque dans ce tableau tous ceux qui ont arrêté au bout de trois semaines : ceux-là ne m’envoient pas de captures.
 
 Si quelqu’un te donne un « revenu moyen d’une agence IA en France » au chiffre près, demande-lui d’où il le sort.
+
+L’avis de Max sur Trustpilot, en février 2025.
 
 ## Ceux qui avaient déjà une agence
 
@@ -64,7 +69,9 @@ Deux ans et demi avant que ça paie vraiment. J’ai fait presque toutes les err
 
 Quand quelqu’un t’annonce un montant en story, demande lequel des trois. Chez moi, sur 100 $ encaissés, il en reste environ 86 une fois l’équipe et les outils payés. Quand j’étais entre 10 et 20 000 par mois, c’était plutôt 60 à 75.
 
-## Le calcul pour tes 6 premiers mois
+## Combien peux-tu viser sur tes 6 premiers mois ?
+
+Quatre clients et 6 000€ par mois, si tu contactes 22 à 23 patrons par jour pendant deux mois avec un message qui marche. Voilà d’où ça sort.
 
 Prenons un client à 1 500€ par mois, et un débutant qui écrit bien à des patrons qui ne le connaissent pas.
 
@@ -83,9 +90,28 @@ Prenons un client à 1 500€ par mois, et un débutant qui écrit bien à des
 
 Maintenant, les mauvaises nouvelles. Les réponses arrivent 2 à 4 semaines après tes messages. Un client peut partir au bout de deux mois. Tes premiers rendez-vous seront mauvais, comme les miens. Et ce calcul ne vaut que si tu tiens le rythme tous les jours, ce que la plupart des gens ne font pas.
 
-Tu peux refaire le calcul avec tes propres chiffres dans [le guide gratuit](https://lescalinglab.com/guide), il y a un outil pour ça.
+### Refais le calcul avec tes chiffres
 
-## Comparé aux autres indépendants
+Nouveaux patrons contactés par jourdu lundi au vendredi*patrons*Pendant combien de temps*mois*Rendez-vous pris pour 100 patrons2 au début, 4 à 7 quand ton message est bon*sur 100*Les gens qui viennent vraiment*%*Les rendez-vous que tu signes*%*Ce que te paie un client*€ par mois*
+
+Facturé par mois
+:   6 000€
+
+Clients signés
+:   4
+
+Rendez-vous qui ont lieu
+:   27
+
+Rendez-vous pris
+:   39
+
+Patrons contactés
+:   975
+
+C’est ce que tu factures. Enlève tes outils, tes cotisations et tes impôts. Et commence avec 2 rendez-vous pour 100 patrons : c’est plus proche de ton premier mois.
+
+## Et les autres indépendants, ils gagnent combien ?
 
 En 2024, un micro-entrepreneur gagnait en moyenne 680€ par mois en France. Parmi ceux qui avaient un revenu, un sur deux était sous 330€, et un sur dix au-dessus de 1 790€. Les indépendants qui ont une entreprise classique étaient à 4 150€ en moyenne ([Insee Première n° 2114, juin 2026](https://www.insee.fr/fr/statistiques/9013403)).
 
@@ -108,19 +134,19 @@ Beaucoup de micro-entrepreneurs ont un salaire à côté, donc ces chiffres ne d
 
 ## Questions
 
-Peut-on vivre d’une agence IA ?
+### Peut-on vivre d’une agence IA ?
 
 Oui, plusieurs de mes élèves en vivent et moi aussi. Garde ton salaire ou tes études tant que tu n’as pas plusieurs mois de suite au-dessus de ce dont tu as besoin.
 
-Combien ça coûte de lancer une agence IA ?
+### Combien ça coûte de lancer une agence IA ?
 
 Un abonnement à Claude, un logiciel comme GoHighLevel pour gérer les contacts et les messages, un nom de domaine : compte un peu plus de 100€ par mois, parfois le triple selon la formule. La prospection coûte surtout du temps.
 
-Quelle marge pour une agence IA ?
+### Quelle marge pour une agence IA ?
 
 Entre 60 et 75% quand tu paies encore des gens pour livrer. Plus de 80% quand ton système se répète d’un client à l’autre. Je suis à 86% avec une équipe de trois.
 
-Est-ce que ça marche encore en 2027 ?
+### Est-ce que ça marche encore en 2027 ?
 
 3% des TPE et PME françaises ont payé un développement IA spécifique ([France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le)). Le marché est là. La concurrence aussi, et elle vend presque toujours la même chose. J’en parle dans [saturé ou arnaque](https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/).
 

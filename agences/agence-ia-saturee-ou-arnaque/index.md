@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/
 
 Je vends un accompagnement, donc j’ai intérêt à te dire que tout va bien. Je vais essayer de te donner les raisons de ne pas y aller aussi.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
+Mis à jour le 17 décembre 2026
 
 ## En bref
 
@@ -18,9 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Le modèle n’est pas une arnaque. Ce qu’on raconte dessus l’est souvent : 10 000€ en un mois, sans prospecter, avec trois clics.
 - La plupart des gens qui se lancent ne gagneront rien, parce qu’ils construisent des outils au lieu de parler à des patrons.
 
-## Ce qui est vraiment saturé
+## Le marché des agences IA est-il saturé ?
 
-Tape « agence IA » sur LinkedIn. Mille personnes, une seule phrase : « J’automatise votre entreprise avec l’IA. » Un patron qui reçoit quinze fois ce message le compare sur la seule chose qui change, le prix. Et il prend le moins cher.
+Pour ceux qui vendent « de l’IA », oui. Tape « agence IA » sur LinkedIn. Mille personnes, une seule phrase : « J’automatise votre entreprise avec l’IA. » Un patron qui reçoit quinze fois ce message le compare sur la seule chose qui change, le prix. Et il prend le moins cher.
 
 Chaque mois, une nouvelle vague arrive avec la même offre. Cette partie-là du marché est pleine, et elle va le rester.
 
@@ -32,7 +33,9 @@ Traduction : beaucoup de patrons ont ChatGPT ouvert sur un écran pendant que l
 
 Et demande-toi combien de personnes disent à un installateur solaire : « Je t’amène 15 études par mois, tu paies celles qui ont lieu. » Très peu. C’est pour ça que tout commence par [le choix du métier](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/).
 
-## Ce qui ressemble à une arnaque
+## Est-ce une arnaque ?
+
+Le métier, non. Certaines promesses, oui. Voilà celles que je vois passer.
 
 | Ce qu’on te promet | Ce qui se passe |
 | --- | --- |
@@ -46,7 +49,9 @@ Beaucoup de ceux qui t’apprennent à vendre des chatbots gagnent leur argent e
 
 [**Vendre l’IA est un scam, voici ce qui fonctionne**15 min · ma version longue](https://www.youtube.com/watch?v=05s8yEUiesk)
 
-## Pourquoi la plupart échouent
+## Pourquoi la plupart des agences IA échouent ?
+
+Parce qu’elles construisent des outils au lieu de parler à des patrons. Dans le détail :
 
 1. ### Ils jouent avec les outils
 
@@ -82,19 +87,19 @@ En France, parmi les micro-entrepreneurs qui ont un revenu, un sur deux gagne mo
 
 ## Questions
 
-Est-ce trop tard pour créer une agence IA en 2027 ?
+### Est-ce trop tard pour créer une agence IA en 2027 ?
 
 Non, si tu choisis un métier et un problème précis. Oui, si ton idée est de vendre « de l’IA » à toutes les entreprises.
 
-L’IA va-t-elle remplacer les agences IA ?
+### L’IA va-t-elle remplacer les agences IA ?
 
 Elle remplace déjà celles qui vendaient seulement la partie technique. Un patron de 55 ans ne va pas apprendre à brancher un assistant le soir après ses chantiers. Il paie quelqu’un pour que ça marche.
 
-Comment savoir si une formation agence IA est sérieuse ?
+### Comment savoir si une formation agence IA est sérieuse ?
 
 Regarde si la personne a encore une agence, si ses élèves racontent leur parcours en entier, et ce que le contrat prévoit en cas d’échec. J’ai comparé plusieurs options [ici](https://lescalinglab.com/choisir-son-accompagnement).
 
-Quel pourcentage des agences IA réussit ?
+### Quel pourcentage des agences IA réussit ?
 
 Je n’ai trouvé aucune étude sérieuse. Tout chiffre précis que tu liras là-dessus est inventé, sauf s’il donne sa source et sa méthode.
 

@@ -1,6 +1,6 @@
 ---
 title: Résultats des élèves | Scaling Lab'
-description: Les interviews et les messages des élèves d'Abdé Chan : d'où ils partaient et ce qu'ils font aujourd'hui avec leur agence IA.
+description: Les interviews et les messages des élèves d'Abdé Chan : d'où ils partaient, ce qui les bloquait, ce qu'ils ont changé et ce que ça a donné.
 url: https://lescalinglab.com/resultats
 ---
 
@@ -8,7 +8,7 @@ url: https://lescalinglab.com/resultats
 
 # Les résultats, avec le détail
 
-Les interviews en entier, et les messages que je reçois.
+D’où ils partaient, ce qui bloquait, ce qu’ils ont changé et ce qu’ils ont raté. Avec les interviews en entier.
 
 ## Rayan et Julien
 
@@ -19,6 +19,15 @@ Qui
 
 Avant
 :   Entre 5 000 et 7 000€ par mois.
+
+Le blocage
+:   Ils parlaient à tout le monde, donc à personne. Pendant 8 mois, leurs pubs leur ont amené des gens froids, qui ne signaient que des petits montants.
+
+Le déclic
+:   Tout sur la rénovation, là où ils avaient déjà leurs meilleurs résultats. Ils montrent leur visage et leurs preuves avant l’appel, et ils refusent les mauvais profils.
+
+Raté
+:   Un outil de devis par IA, construit en 2 semaines et offert à leurs clients. Presque personne ne s’en est servi.
 
 Après
 :   Ils n’ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois.
@@ -42,6 +51,12 @@ Qui
 Avant
 :   Entre 3 000 et 4 000€ par mois.
 
+Le blocage
+:   Il vendait son temps : 1 000€ de forfait par client, quel que soit le travail. Son premier centre d’épilation le payait 300 à 400€ par mois et récupérait 10 à 15 fois sa mise.
+
+Le déclic
+:   Le centre paie 3 090€ d’installation, puis achète ses rendez-vous d’avance, autour de 50€ l’unité. Les fabricants et les distributeurs de machines lui envoient des clients.
+
 Après
 :   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois.
 
@@ -57,6 +72,12 @@ Qui
 
 Avant
 :   Environ 2 500€ par mois.
+
+Le blocage
+:   Des sites à 2 000€ et du référencement à la carte. Aucun chiffre à montrer au client, et aucune idée de ce que donnerait le mois suivant.
+
+Le déclic
+:   Un seul problème, une seule cible. Il installe tout le système : pubs, suivi des demandes, relances, avis Google. Entre 1 000 et 1 500€ par mois, par contrats de 3 mois renouvelables.
 
 Après
 :   Il s’est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu’à 17 000€ signés en un mois.
@@ -74,6 +95,12 @@ Qui
 Avant
 :   Zéro.
 
+Le blocage
+:   Il vendait des pubs Facebook. On lui répondait qu’un freelance faisait pareil pour moins cher, et presque tous voulaient le payer à la commission.
+
+Le déclic
+:   Un client n’avait pas le temps de rappeler ses prospects et pensait embaucher quelqu’un. Abdou lui a installé une IA qui s’en charge, puis il a vendu le tout ensemble : pubs, chatbot, appels. Il dit avoir au moins doublé ses prix.
+
 Après
 :   15 000 dollars canadiens encaissés en un mois.
 
@@ -90,6 +117,15 @@ Qui
 Avant
 :   Environ 1 000€ par mois.
 
+Le blocage
+:   Ils vendaient du montage et des miniatures, et on les traitait comme des freelances. Ils repoussaient la prospection parce qu’ils avaient déjà YouTube.
+
+Le déclic
+:   Ils vendent la stratégie, et plus seulement le montage. 50 messages par jour, en plus des vidéos.
+
+Raté
+:   Ils disent eux-mêmes n’avoir appliqué que 10% de ce que je leur demandais.
+
 Après
 :   9 800€ sur un mois, au bout de 3 mois et demi.
 
@@ -105,6 +141,15 @@ Qui
 
 Avant
 :   Bloqué autour de 3 000€ par mois pendant plus de 4 ans.
+
+Le blocage
+:   Des paniers de 250 à 450€, et jusqu’à 20 clients très différents à gérer. Pour lui, grandir voulait dire recruter, donc perdre sa marge.
+
+Le déclic
+:   Une seule offre en quatre étapes, vendue en chantiers et en devis. Sur LinkedIn : une note vocale, puis une courte vidéo, sans rien vendre au premier message.
+
+Raté
+:   Il estime avoir perdu 4 à 5 mois, débordé par ses anciens clients.
 
 Après
 :   Il a changé d’offre et s’est concentré sur l’habitat. Il a passé la barre des 10 000€ par mois.

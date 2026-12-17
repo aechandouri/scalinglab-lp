@@ -23,10 +23,10 @@ document.addEventListener('click',e=>{const v=e.target.closest('[data-yt]'),c=e.
   if(v){e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=v.dataset.titre;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;boite.replaceChildren(f);ouvre(lec)}
   else if(c){e.preventDefault();voir(c,mur.indexOf(c))}});
 /* demonstration */
-const demo=$('#demo'),et=$$('.etape',demo),vu=$$('.vue',demo);let k=0,jeu=null,main=false;const H=['14:01','14:02','18:00','10:00'];
-const va=i=>{k=i;et.forEach((b,j)=>b.setAttribute('aria-current',i===j));vu.forEach((v,j)=>v.classList.toggle('on',i===j));$('#ht').textContent=H[i];$('#barre').style.color=$('.trait',demo).style.color=i===3?'#fff':'#000';if(demo.classList.contains('joue')){demo.classList.remove('joue');void demo.offsetWidth;demo.classList.add('joue')}};
+const demo=$('#demo'),et=$$('.etape',demo),vu=$$('.vue',demo);let k=0,jeu=null,main=false;
+const va=i=>{k=i;et.forEach((b,j)=>b.setAttribute('aria-current',i===j));vu.forEach((v,j)=>v.classList.toggle('on',i===j));if(demo.classList.contains('joue')){demo.classList.remove('joue');void demo.offsetWidth;demo.classList.add('joue')}};
 const arrete=()=>{clearInterval(jeu);jeu=null;demo.classList.remove('joue')};
-et.forEach((b,i)=>b.addEventListener('click',()=>{main=true;arrete();va(i)}));
+et.forEach((b,i)=>b.addEventListener('click',()=>{main=true;arrete();va(i);if(innerWidth<861)$('.tel').scrollIntoView({block:'start',behavior:doux?'smooth':'instant'})}));
 if(doux)new IntersectionObserver(([e])=>{if(main)return;if(e.isIntersecting&&!jeu){demo.classList.add('joue');va(k);jeu=setInterval(()=>va((k+1)%4),4800)}else if(!e.isIntersecting)arrete()},{threshold:.35}).observe($('.tel'));
 /* modules a onglets : panneau a droite, ou sous le bouton sur mobile */
 $$('[data-mod]').forEach(m=>{const g=m.firstElementChild,d=m.lastElementChild,bs=$$('.ong',m),ps=$$('.pan',m);

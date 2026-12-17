@@ -160,11 +160,22 @@ Vérifie par toi-même
 
 Tout est public. Sur Instagram, les résultats sont en story à la une. Sur mes deux chaînes YouTube, je montre ce que je vends et ce que mon agence encaisse, chiffres à l’écran.
 
-[**its.abdechan**
+[**14:08**
+
+**its.abdechan**
+
+**Abde Chan**
+
 **13**publications**31,8 k**followers**282**suivi(e)s
-**Abde Chan**Owner *@ai.scalinglab*🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽*taap.it/500k-en-agence-ia*
+
+Owner *@ai.scalinglab*
+🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽
+*taap.it/500k-en-agence-ia*
+
 SuivreMessage
+
 *START HERE**Life 3**Résultats 12**Valeur 6**Valeur 5**Résultats 11**Valeur 4**Life 2**Résultats 10**Valeur 3*
+
 Ouvrir mon Instagram](https://www.instagram.com/its.abdechan/)
 
 [**Ma chaîne principale***@abdechan*173 vidéos gratuitesVoir la chaîneVoir](https://www.youtube.com/@abdechan)[21:24**Comment je vends de simples infrastructures IA à des boomers**Un peu moins de 10 000$ générés en 4 jours. Je te montre les systèmes que j’ai vendus, et comment je m’y suis pris.](https://www.youtube.com/watch?v=cAXwZpL90YI)
@@ -340,15 +351,61 @@ Tu me parles à moi, tout le long.
 - **Un Slack privé** : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
 - **Un suivi de tes chiffres.** Si tu traînes, je te tire les oreilles.
 
-**Canal privé · Abdé**Exemple d’échange sur Slack
+Rechercher dans Scaling Lab’
+
+**toi-le-boss***2 membres • 2 onglets*
+
+**S**AccueilMPActivitéPlus tardPlus
+
+**Scaling Lab’**
+
+Fils de discussion
+
+Brouillons et envois
+
+Canaux
+
+toi-le-boss
+
+*+*Ajouter des canaux
+
+Messages directs
+
+Abde Chan
+
+**toi-le-boss***2*
+
+MessagesFichiers+
+
+Aujourd’hui
+
+**Toi**09:12
 
 J’ai du mal à signer en rendez-vous, je sais pas ce qui bloque.
 
+**Abde Chan**09:20
+
 Envoie-moi l’enregistrement de ton dernier rendez-vous. Je te dis exactement où tu perds le prospect et on règle ça.
 
-Et l’objection principale, c’est le prix, le timing ou la confiance ?
+**Toi**09:24
 
-La confiance je crois. Je t’envoie ça.
+@Abde Chan je t’envoie ça
+
+**rendez-vous cuisiniste.mp4***MP4*
+
+🗿*1*
+
+**Abde Chan**11:05
+
+Écouté. T’as parlé de l’IA pendant 12 minutes avant de lui demander son problème. On refait l’intro ensemble à l’appel de demain.
+
+Envoyer un message à toi-le-boss
+
+Aa
+
+Envoyer un message à toi-le-boss
+
+Exemple d’échange dans ton canal privé.
 
 ### Ta niche et ton offre
 
@@ -357,14 +414,6 @@ Ce que tu vends, à qui, à quel prix.
 - **Un atelier** pour choisir ta niche avec moi.
 - **Ton offre écrite ensemble** : la promesse, le délai, la garantie.
 - **Les modèles** : promesse, livrables, prix, conditions. T’as plus qu’à remplir.
-
-### Ton plan, jour par jour
-
-Tu te lèves, tu sais quoi faire.
-
-- **La feuille de route de 120 jours**, découpée en petites tâches quotidiennes.
-- **Les tableaux de suivi** : messages, rendez-vous, signatures, cash.
-- **Les guides pour déléguer** : qui recruter, dans quel ordre, quoi lui donner.
 
 ### De quoi trouver des clients
 
@@ -377,6 +426,14 @@ Les scripts que j’utilise.
 - **Partenaires** : le kit pour que d’autres t’envoient des clients.
 
 Trois des documents que tu reçois.
+
+### Ton plan, jour par jour
+
+Tu te lèves, tu sais quoi faire.
+
+- **La feuille de route de 120 jours**, découpée en petites tâches quotidiennes.
+- **Les tableaux de suivi** : messages, rendez-vous, signatures, cash.
+- **Les guides pour déléguer** : qui recruter, dans quel ordre, quoi lui donner.
 
 ### De quoi signer
 
@@ -625,7 +682,7 @@ Combien ça coûte ?
 
 Plusieurs milliers d’euros. La fourchette est écrite dans le formulaire, avant que tu confirmes ton créneau. Le montant exact, je te le donne en appel, quand je connais ta situation.
 
-Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content=faq-prix), mes vidéos aussi.
+Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://lescalinglab.com/guide), mes vidéos aussi.
 
 C’est quoi la garantie ?
 

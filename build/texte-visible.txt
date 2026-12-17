@@ -104,11 +104,16 @@ Jour J
 Encaisser
 Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il sait le faire, et toi t’as fait 80% du boulot.
 14:01
-showroom-cuisines
+ShowroomCuisines
 Merci Julie.
 Votre demande de devis est bien envoyée. On revient vers vous très vite.
-SCShowroom Cuisines
-Aujourd’hui 14:02
+Projet
+Cuisine avec îlot
+Envoyée
+Aujourd’hui à 14:01Voir nos réalisations
+showroom-cuisines.fr
+14:06
+Message texte • SMSAujourd’hui 14:02
 Bonjour Julie, ici l’assistant IA du showroom. Merci pour votre demande. Êtes-vous propriétaire ? Et c’est pour quand ?
 Oui, avril si possible
 Noté. Quel budget, électroménager compris ?
@@ -116,15 +121,24 @@ Noté. Quel budget, électroménager compris ?
 Marc vous reçoit samedi à 10 h. Ça vous va ?
 Parfait
 SCShowroom Cuisines
-Vendredi 18:00
+Message texte • SMS
+18:03
+Noté. Quel budget, électroménager compris ?
+15 000 max
+Marc vous reçoit samedi à 10 h. Ça vous va ?
+ParfaitAujourd’hui 18:00
 Bonjour Julie, Marc vous attend demain à 10 h. Toujours bon pour vous ?
 Oui, à demain !
-Super. En attendant, voici la cuisine de Nadia, posée le mois dernier, avec le prix qu’elle a payé.
+Super. En attendant, voici la cuisine de Nadia, posée le mois dernier. 14 200 €, électroménager compris.
 Magnifique
-samedi 7 mars
-10:00
-7
-Rendez-vous avec JuliePropriétaire, budget 15 000 €, projet pour avril. Elle a confirmé hier.
+SCShowroom Cuisines
+Message texte • SMS
+Orange F
+Sam. 6 mars
+09:45
+SAM.6
+Rendez-vous avec Juliemaintenant
+Aujourd’hui à 10:00. Propriétaire, budget 15 000 €, projet pour avril. Elle a confirmé hier.
 Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
 Et ça se facture combien ?
 Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenaires du Scaling Lab’.
@@ -149,11 +163,13 @@ Bosser avec moi
 Vérifie par toi-même
 Va voir avant de me croire
 Tout est public. Sur Instagram, les résultats sont en story à la une. Sur mes deux chaînes YouTube, je montre ce que je vends et ce que mon agence encaisse, chiffres à l’écran.
+14:08
 its.abdechan
+Abde Chan
 13publications
 31,8 kfollowers
 282suivi(e)s
-Abde ChanOwner @ai.scalinglab🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽taap.it/500k-en-agence-ia
+Owner @ai.scalinglab🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽 taap.it/500k-en-agence-ia
 SuivreMessage
 START HERELife 3Résultats 12Valeur 6Valeur 5Résultats 11Valeur 4Life 2Résultats 10Valeur 3
 Ouvrir mon Instagram
@@ -262,21 +278,39 @@ Tu me parles à moi, tout le long.
 Jusqu’à 9 appels par mois en visio, de 45 minutes à 1 h 30.
 Un Slack privé : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
 Un suivi de tes chiffres. Si tu traînes, je te tire les oreilles.
-Canal privé · AbdéExemple d’échange sur Slack
+Rechercher dans Scaling Lab’
+toi-le-boss2 membres • 2 onglets
+S Accueil MP Activité Plus tard Plus
+Scaling Lab’
+Fils de discussion
+Brouillons et envois
+Canaux
+toi-le-boss
++Ajouter des canaux
+Messages directs
+Abde Chan
+toi-le-boss  2
+Messages Fichiers+
+Aujourd’hui
+Toi09:12
 J’ai du mal à signer en rendez-vous, je sais pas ce qui bloque.
+Abde Chan09:20
 Envoie-moi l’enregistrement de ton dernier rendez-vous. Je te dis exactement où tu perds le prospect et on règle ça.
-Et l’objection principale, c’est le prix, le timing ou la confiance ?
-La confiance je crois. Je t’envoie ça.
+Toi09:24
+@Abde Chan je t’envoie ça
+rendez-vous cuisiniste.mp4MP4
+🗿1
+Abde Chan11:05
+Écouté. T’as parlé de l’IA pendant 12 minutes avant de lui demander son problème. On refait l’intro ensemble à l’appel de demain.
+Envoyer un message à  toi-le-boss
+Aa
+Envoyer un message à toi-le-boss
+Exemple d’échange dans ton canal privé.
 Ta niche et ton offre
 Ce que tu vends, à qui, à quel prix.
 Un atelier pour choisir ta niche avec moi.
 Ton offre écrite ensemble : la promesse, le délai, la garantie.
 Les modèles : promesse, livrables, prix, conditions. T’as plus qu’à remplir.
-Ton plan, jour par jour
-Tu te lèves, tu sais quoi faire.
-La feuille de route de 120 jours, découpée en petites tâches quotidiennes.
-Les tableaux de suivi : messages, rendez-vous, signatures, cash.
-Les guides pour déléguer : qui recruter, dans quel ordre, quoi lui donner.
 De quoi trouver des clients
 Les scripts que j’utilise.
 LinkedIn : les messages et toutes les relances.
@@ -285,6 +319,11 @@ Publicité : la méthode complète, les ciblages, une bibliothèque d’exemple
 Contenu : les trames pour tes vidéos, courtes et longues.
 Partenaires : le kit pour que d’autres t’envoient des clients.
 Trois des documents que tu reçois.
+Ton plan, jour par jour
+Tu te lèves, tu sais quoi faire.
+La feuille de route de 120 jours, découpée en petites tâches quotidiennes.
+Les tableaux de suivi : messages, rendez-vous, signatures, cash.
+Les guides pour déléguer : qui recruter, dans quel ordre, quoi lui donner.
 De quoi signer
 Pour arrêter d’improviser en rendez-vous.
 Le script de vente, étape par étape.

@@ -39,6 +39,7 @@ etapes = ''.join(f'<button class="etape" type="button" aria-current="{"true" if 
 deals = ''.join(f'<li><b>{m}</b><span>{q}</span><button class="voir" type="button" data-img="{i}" data-qui="{html.escape(n)}" data-txt="{html.escape(typo(t))}"><span class="tx-l">Voir la preuve</span><span class="tx-c">Preuve</span><span class="sr"> : {html.escape(m)}</span></button></li>' for m, q, i, n, t in DEALS)
 pola = ''.join(f'<div style="--x:{x}px;--y:{y}px;--r:{r}deg;--xm:{xm}px;--ym:{ym}px;--i:{i};z-index:{z}"><img src="/assets/v3/polaroid{n}-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="Photo d\'Abdé Chan"></div>' for i, (n, x, y, r, z, xm, ym) in enumerate(POLA))
 une = ''.join(f'<span><img src="/assets/v3/ig-une-{i+1}.webp" width="150" height="150" loading="lazy" decoding="async" alt=""><em>{n}</em></span>' for i, n in enumerate(UNE))
+from maquettes import TEL, CHAT, insta
 posts = ''.join(f'<img src="/assets/v3/ig-post-{i}.webp" width="360" height="480" loading="lazy" decoding="async" alt="">' for i in range(1, 10))
 VERIF = '<svg viewBox="0 0 24 24" aria-label="Compte vérifié" role="img"><path fill="#0095F6" d="M12 1l2.700 2.100 3.400-.3 1 3.300 2.900 1.800-1.200 3.200 1.200 3.200-2.900 1.800-1 3.300-3.400-.3L12 23l-2.700-2.100-3.400.3-1-3.300L2 14.300 3.200 11 2 7.900l2.900-1.800 1-3.300 3.400.3z"/><path fill="none" stroke="#fff" stroke-width="2.200" d="M7.800 12l2.900 2.900 5.600-5.800"/></svg>'
 projets = ''.join(f'<li><span>{n}</span><em>{e}</em></li>' for n, e in PROJETS)
@@ -61,7 +62,7 @@ IC = {'appel': '<path d="M15 10l5-3v10l-5-3M4 6h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H
 ic = lambda n: f'<svg viewBox="0 0 24 24" aria-hidden="true">{IC[n]}</svg>'
 def livrable(i, t, p, l, c):
     tete = f'<span class="k">{ic(i)}</span><h3>{t}</h3><p class="ss">{p}</p>{lst(l, OK)}'
-    corps = f'<div class="in4"><div>{tete}</div>{CHAT if "chat" in c else DOCS}</div>' if c[:2] == 'x4' else tete
+    corps = f'<div class="in4"><div>{tete}</div>{CHAT if "chat" in c else DOCS}</div>' if c[:2] in ('x4', 'x6') else tete
     return f'<div class="carte rv {c}">{corps}</div>'
 livr = ''.join(livrable(*x) for x in LIVRABLES)
 vs = ''.join(f'<div><p>{a}</p><p><span>{b}</span></p><p><span>{c}</span></p></div>' for a, b, c in VS)
@@ -81,7 +82,7 @@ N = [(240, 78, '1', 'On te connaît', 'middle', 0, -32), (394, 190, '2', 'Ils si
 CYCLE = '<svg viewBox="-70 20 620 430" style="width:100%;overflow:visible"><defs><path id="orb" d="M240,78 A162,162,0,0,1,240,402 A162,162,0,0,1,240,78"/><radialGradient id="cg"><stop stop-color="#6055FF" stop-opacity=".5"/><stop offset="1" stop-color="#3B2FE8" stop-opacity="0"/></radialGradient></defs><circle cx="240" cy="240" r="200" fill="url(#cg)"/><circle cx="240" cy="240" r="162" fill="none" stroke="#5A50E8" stroke-width="2"/><circle cx="240" cy="240" r="58" fill="#0A0A1C" stroke="#6055FF" stroke-width="1.500"/><text x="240" y="256" text-anchor="middle" font-size="46" fill="#C8C4FF">∞</text>' + ''.join(f'<circle cx="{x}" cy="{y}" r="22" fill="#14133A" stroke="#8F87FF" stroke-width="2"/><text x="{x}" y="{y+6}" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">{n}</text><text x="{x+dx}" y="{y+dy}" text-anchor="{an}" font-size="17" font-weight="600" fill="#ECEBF8">{t}</text>' for x, y, n, t, an, dx, dy in N) + '<circle r="6" fill="#C8C4FF"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orb"/></animateMotion></circle></svg>'
 
 src = (B/'src.html').read_text(encoding='utf-8')
-for k, v in {'__BANDEAU__': bandeau, '__CENT__': cent, '__ETAPES__': etapes, '__DEALS__': deals, '__POLA__': pola, '__UNE__': une, '__POSTS__': posts, '__VERIF__': VERIF, '__PROJETS__': projets, '__PATRONS__': patrons, '__DEBUTANTS__': debut, '__AUSSI__': aussi, '__TAF__': taf, '__INTEG__': integ, '__CHAINES__': chaines, '__PROB__': prob, '__SYSTEME__': module(SYSTEME, 'sys'), '__LIVRABLES__': livr, '__BOUCLIER__': ic('bouclier'), '__NON__': li(NON, KO), '__VS__': vs, '__PLAN__': plan, '__ITW__': itw, '__MUR__': mur, '__OUI__': li(LOUI, OK), '__PASOUI__': li(LNON, KO), '__APRES__': li(APRES, OK), '__FAQ__': faq, '__CYCLE__': CYCLE, '__PIED__': PIED, '__LOGO__': LOGO, '__PLAY__': PLAY, '__FLECHE__': FLECHE, '__IG__': IGS}.items():
+for k, v in {'__BANDEAU__': bandeau, '__CENT__': cent, '__ETAPES__': etapes, '__DEALS__': deals, '__POLA__': pola, '__TEL__': TEL, '__INSTA__': insta(une, posts, VERIF), '__PROJETS__': projets, '__PATRONS__': patrons, '__DEBUTANTS__': debut, '__AUSSI__': aussi, '__TAF__': taf, '__INTEG__': integ, '__CHAINES__': chaines, '__PROB__': prob, '__SYSTEME__': module(SYSTEME, 'sys'), '__LIVRABLES__': livr, '__BOUCLIER__': ic('bouclier'), '__NON__': li(NON, KO), '__VS__': vs, '__PLAN__': plan, '__ITW__': itw, '__MUR__': mur, '__OUI__': li(LOUI, OK), '__PASOUI__': li(LNON, KO), '__APRES__': li(APRES, OK), '__FAQ__': faq, '__CYCLE__': CYCLE, '__PIED__': PIED, '__LOGO__': LOGO, '__PLAY__': PLAY, '__FLECHE__': FLECHE, '__IG__': IGS}.items():
     src = src.replace(k, v)
 def typographie(s):
     out, i = [], 0

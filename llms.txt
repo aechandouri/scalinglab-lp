@@ -58,7 +58,7 @@ N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes client
 - [Accueil](https://lescalinglab.com/) (texte seul : https://lescalinglab.com/index.md)
 - [Résultats](https://lescalinglab.com/resultats) (texte seul : https://lescalinglab.com/resultats.md)
 - [Articles](https://lescalinglab.com/agences/)
-- [Guide gratuit : quoi vendre, à qui, à quel prix](https://scalinglab-guide-ia.vercel.app/)
+- [Guide gratuit : quoi vendre, à qui, à quel prix](https://lescalinglab.com/guide)
 
 ## Articles
 - [Comment automatiser la prospection de ton agence IA](https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/) : Ce qui s'automatise dans ta prospection (relances, suivi, prise de rendez-vous), ce qui se fait à la main, et les précautions par email.

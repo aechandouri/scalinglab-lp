@@ -96,7 +96,7 @@ if A:
         ss = [trouve(k) for k in ks]; assert all(ss), ks; restants -= set(ss)
         blocs += f'<section class="groupe"><h2>{n}</h2><ul>' + ''.join(f'<li><a href="/agences/{s}/"><b>{A[s]["h1"]}</b><span>{A[s]["desc"]}</span></a></li>' for s in ss) + '</ul></section>'
     assert not restants, restants
-    page('agences/', "Articles pour monter une agence IA | Scaling Lab'", "24 articles gratuits pour choisir un métier, construire une offre, trouver des clients, vendre et livrer avec une agence IA.", tete(fil(('Accueil', '/'), ('Articles', '')), '<span class="o">24 articles</span>, gratuits', f'Une question par article, dans l\'ordre où elles arrivent. Tu préfères tout lire d\'un coup ? <a class="lien" href="{GUIDE}articles">Prends le guide</a>.') + f'<div class="d corps">{blocs}</div>', {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Articles', '/agences/')), {"@type": "CollectionPage", "name": "Articles pour monter une agence IA", "url": "https://lescalinglab.com/agences/", "hasPart": [{"@type": "Article", "headline": A[s]['h1'], "url": f"https://lescalinglab.com/agences/{s}/"} for s in A]}]}, cls='index')
+    page('agences/', "Articles pour monter une agence IA | Scaling Lab'", "24 articles gratuits pour choisir un métier, construire une offre, trouver des clients, vendre et livrer avec une agence IA.", tete(fil(('Accueil', '/'), ('Articles', '')), '<span class="o">24 articles</span>, gratuits', f'Une question par article, dans l\'ordre où elles arrivent. Tu préfères tout lire d\'un coup ? <a class="lien" href="{GUIDE}">Prends le guide</a>.') + f'<div class="d corps">{blocs}</div>', {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Articles', '/agences/')), {"@type": "CollectionPage", "name": "Articles pour monter une agence IA", "url": "https://lescalinglab.com/agences/", "hasPart": [{"@type": "Article", "headline": A[s]['h1'], "url": f"https://lescalinglab.com/agences/{s}/"} for s in A]}]}, cls='index')
 
 # ---- sitemap, miroir d'accueil, llms.txt
 urls = [('', 'index.html')] + [('resultats', ''), ('agences/', '')] + [(f'agences/{s}/', '') for s in sorted(A)] + [('confidentialite', '')]
@@ -131,7 +131,7 @@ Ces résultats dépendent du travail et du marché de chacun et ne sont pas une 
 - [Accueil](https://lescalinglab.com/) (texte seul : https://lescalinglab.com/index.md)
 - [Résultats](https://lescalinglab.com/resultats) (texte seul : https://lescalinglab.com/resultats.md)
 - [Articles](https://lescalinglab.com/agences/)
-- [Guide gratuit : quoi vendre, à qui, à quel prix](https://scalinglab-guide-ia.vercel.app/)
+- [Guide gratuit : quoi vendre, à qui, à quel prix](https://lescalinglab.com/guide)
 
 ## Articles
 {arts}

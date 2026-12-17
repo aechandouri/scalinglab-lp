@@ -11,6 +11,121 @@
       ],
       "destination": "https://lescalinglab.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/agences/comment-automatiser-prospection-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-booker-appels-qualifies-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-closer-appels-vente-agence-ia{/}?",
+      "destination": "/agences/appel-de-vente-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-construire-credibilite-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-creer-contenu-b2b-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-creer-landing-page-agence-ia{/}?",
+      "destination": "/agences/appel-de-vente-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-creer-offre-agence-ia{/}?",
+      "destination": "/agences/offre-et-prix-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-creer-vsl-agence-ia{/}?",
+      "destination": "/agences/appel-de-vente-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-decrocher-premier-client-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-eviter-erreurs-agence-ia{/}?",
+      "destination": "/agences/agence-ia-saturee-ou-arnaque/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-facturer-plus-fort-agence-ia{/}?",
+      "destination": "/agences/offre-et-prix-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-garantir-resultats-clients-agence-ia{/}?",
+      "destination": "/agences/garder-ses-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-generer-trafic-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-gerer-objection-prix-agence-ia{/}?",
+      "destination": "/agences/offre-et-prix-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-livrer-clients-agence-ia{/}?",
+      "destination": "/agences/garder-ses-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-negocier-contrats-agence-ia{/}?",
+      "destination": "/agences/offre-et-prix-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-passer-smma-agence-ia{/}?",
+      "destination": "/agences/smma-ou-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-piloter-kpis-agence-ia{/}?",
+      "destination": "/agences/passer-de-10k-a-30k-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-prospecter-cold-outreach-agence-ia{/}?",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-reduire-churn-agence-ia{/}?",
+      "destination": "/agences/garder-ses-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-scaler-agence-ia-50k{/}?",
+      "destination": "/agences/passer-de-10k-a-30k-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-upsell-clients-agence-ia{/}?",
+      "destination": "/agences/garder-ses-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-utiliser-gohighlevel-agence-ia{/}?",
+      "destination": "/agences/passer-de-10k-a-30k-agence-ia/",
+      "permanent": true
     }
   ],
   "headers": [
@@ -88,6 +203,16 @@
           "value": "SAMEORIGIN"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/agences/:a{/}?",
+      "destination": "/api/parti"
+    },
+    {
+      "source": "/agences/:a/:b{/}?",
+      "destination": "/api/parti"
     }
   ]
 }

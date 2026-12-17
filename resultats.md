@@ -10,7 +10,7 @@ url: https://lescalinglab.com/resultats
 
 Les interviews en entier, et les messages que je reçois.
 
-## Rayane et Julien
+## Rayan et Julien
 
 Agence pour entreprises de rénovation · interview de 34:33
 
@@ -24,7 +24,7 @@ Après
 :   Ils n’ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois.
 
 > « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
-> Rayane, à 4:13
+> Rayan, à 4:13
 
 > « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »
 > Julien, à 28:42
@@ -122,7 +122,7 @@ Après
 
 **Anthony.** Son deuxième contrat signé. Il travaille avec des installateurs de panneaux solaires.
 
-**Rayane et Julien.** Deux clients signés, 7 000 € et 5 000 € payés d’avance, avec une garantie de 80 et 60 demandes de chantier.
+**Rayan et Julien.** Deux clients signés, 7 000 € et 5 000 € payés d’avance, avec une garantie de 80 et 60 demandes de chantier.
 
 **Max.** De 0 à 7 000 € par mois en 4 mois, dans son avis Trustpilot. « Vous allez devoir travailler. »
 
@@ -148,7 +148,7 @@ Après
 
 **Simon.** Parti de zéro. Son premier client à 3 000 €, après 5 semaines d’accompagnement.
 
-**Rayane et Julien.** Un client existant prend une offre à 30 000 € par an : 150 demandes de chantier et le système IA qui les trie.
+**Rayan et Julien.** Un client existant prend une offre à 30 000 € par an : 150 demandes de chantier et le système IA qui les trie.
 
 **Arnaud.** Deux clients validés le même jour, 680 € et 1 190 €, le second engagé sur 3 mois. Avant, il vendait des sites web.
 

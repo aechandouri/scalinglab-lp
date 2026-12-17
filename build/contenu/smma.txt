@@ -16,7 +16,8 @@ rel: agences/passer-de-10k-a-30k-agence-ia/
 rel: agences/agence-ia-saturee-ou-arnaque/
 ancien: comment-passer-smma-agence-ia
 ---
-## La différence, vue par le client
+## Quelle différence entre SMMA et agence IA ?
+Une agence SMMA livre des contacts. Une agence IA livre des rendez-vous.
 SMMA veut dire agence de marketing sur les réseaux sociaux. En pratique, tu lances des pubs et tu envoies une liste de noms au patron. Après, c'est son problème.
 Et c'est là que ça casse. Il rappelle le lendemain, ou le surlendemain. Les gens ont oublié, ou signé ailleurs. Il te dit que tes prospects sont nuls. Tu lui dis qu'il ne sait pas vendre. Il arrête.
 Une agence IA va une étape plus loin : le système répond à chaque demande en moins d'une minute, trie les gens et pose le rendez-vous. Le patron ne voit plus une liste, il voit quelqu'un assis en face de lui.
@@ -24,7 +25,7 @@ Une agence IA va une étape plus loin : le système répond à chaque demande en
 ## Les deux modèles côte à côte
 |  | SMMA | Agence IA |
 | Ce que tu livres | Des pubs, des posts, une liste de contacts | Des rendez-vous, des appels rattrapés, des heures gagnées |
-| Face à qui tu te bats | Des freelances qui font la même chose pour 300 à 400€ | Des gens qui vendent des chatbots sans savoir ce que ça rapporte |
+| Face à qui tu te bats | Des freelances qui font la même chose pour 300 à 400€ | [Des gens qui vendent des chatbots](/agences/agence-ia-saturee-ou-arnaque/) sans savoir ce que ça rapporte |
 | Ce que le client peut mesurer | Des vues et des clics | Des rendez-vous et des chantiers signés |
 | Ce qui te prend du temps | Créer et gérer des contenus tous les jours | Installer le système, puis le surveiller |
 | La marge | Elle fond à chaque personne que tu recrutes | Elle monte quand tu installes le même système partout |
@@ -32,7 +33,7 @@ Une agence IA va une étape plus loin : le système répond à chaque demande en
 
 ## Pourquoi j'ai arrêté de vendre seulement de la pub
 Au début, je vendais des pubs et des sites à des agents immobiliers américains : 3 à 5 rendez-vous par mois, pendant des mois, pour presque rien. Un de mes premiers clients était justement l'un d'eux. Très bon vendeur. Je lui envoyais des prospects, et il m'a quitté en me disant qu'ils n'étaient pas qualifiés. Il avait raison.
-Un autre client m'a laissé essayer autre chose : des questions automatiques, un tri, puis un rendez-vous posé directement dans son agenda. Il est resté plus de deux ans. Avant, je vendais de la gestion de pub à 300, 400 ou 500 $ par mois. Après, des systèmes complets entre 6 000 et 8 000 $.
+Un autre client m'a laissé essayer autre chose : des questions automatiques, un tri, puis un rendez-vous posé directement dans son agenda. Il est resté plus de deux ans. Avant, je vendais de la gestion de pub à 300, 400 ou 500 $ par mois. Après, des systèmes complets entre 6 000 et 8 000 $ ([comment je fixe mes prix](/agences/offre-et-prix-agence-ia/)).
 J'ai gardé tout ce que je savais de la pub. Elle est devenue le premier morceau d'un système au lieu d'être toute l'offre.
 
 ## Le piège de l'agence qui fait tout
@@ -41,9 +42,10 @@ Arnaud avait une agence depuis 7 ans : sites, maintenance, réseaux sociaux, ré
 Il s'est concentré sur l'habitat, avec un seul système en quatre étapes. Son agence est passée à environ 7 300€ par mois, puis a dépassé les 10 000. Il dit lui-même avoir perdu 4 ou 5 mois à se laisser déborder par ses anciens clients.
 !video 01uFZGnZreQ | Arnaud : 7 350€ par mois après 5 ans bloqué en SMMA | 38 min | l'interview entière
 
-## Passer de SMMA à agence IA sans repartir de zéro
+## Comment passer de SMMA à agence IA ?
+Sans tout arrêter : tu gardes tes clients, et tu ajoutes une étape à ce que tu leur vends déjà.
 # Garde tes clients actuels | Ils paient tes factures pendant que tu changes. Arrête juste d'en prendre de nouveaux sur l'ancienne offre.
-# Regarde où tu as déjà des résultats | Rayan et Julien avaient un restaurant, un escape game, un magasin et deux clients dans le bâtiment qui marchaient fort. Ils ont tout misé sur le bâtiment.
+# Regarde où tu as déjà des résultats | Rayan et Julien avaient un restaurant, un escape game, un magasin et deux clients dans le bâtiment qui marchaient fort. Ils ont tout misé sur le bâtiment ([comment choisir](/agences/comment-choisir-niche-agence-ia/)).
 # Ajoute la suite à un client que tu as déjà | La réponse dans la minute et la prise de rendez-vous, sur ses pubs existantes. Tu as tes preuves sans avoir à prospecter.
 # Change ta phrase | « Je gère tes pubs » devient « je remplis ton agenda de chantiers ». Même travail au départ, prix différent.
 # Monte les prix sur les nouveaux | Et laisse partir les anciens qui te prennent trop de temps, un par un.

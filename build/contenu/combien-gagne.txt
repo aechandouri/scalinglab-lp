@@ -15,7 +15,8 @@ rel: agences/offre-et-prix-agence-ia/
 rel: agences/premiers-clients-agence-ia/
 rel: resultats
 ---
-## Au bout de 6 mois : cinq cas réels, partis de zéro
+## Combien gagne une agence IA au bout de 6 mois ?
+Ça va de 1 700€ en tout à 15 000 $ sur un seul mois. Ce sont les cinq cas que je peux te montrer, tous partis de zéro.
 | Qui | Ce que ça a donné | En combien de temps |
 | Moi, tout seul, en 2021 | 1 700€ en tout | 6 mois |
 | Simon, sorti de son stage étudiant | Un premier client à 3 000€, puis un autre à 1 400€ | Le premier en 5 semaines |
@@ -24,6 +25,8 @@ rel: resultats
 | Abdou, ancien informaticien, au Canada (il a commencé par vendre de la pub) | 15 000 $ canadiens encaissés sur un mois | 6 mois |
 Les quatre derniers étaient accompagnés, le premier non. Et il manque dans ce tableau tous ceux qui ont arrêté au bout de trois semaines : ceux-là ne m'envoient pas de captures.
 Si quelqu'un te donne un « revenu moyen d'une agence IA en France » au chiffre près, demande-lui d'où il le sort.
+
+!img /assets/img/message-p024.webp | 739 | 432 | L'avis de Max sur Trustpilot, en février 2025.
 
 ## Ceux qui avaient déjà une agence
 | Qui | Avant | Après | Le délai |
@@ -48,16 +51,19 @@ Deux ans et demi avant que ça paie vraiment. J'ai fait presque toutes les erreu
 - **Gagné** : ce qui reste après les outils, la pub, les gens que tu paies, les cotisations et les impôts.
 Quand quelqu'un t'annonce un montant en story, demande lequel des trois. Chez moi, sur 100 $ encaissés, il en reste environ 86 une fois l'équipe et les outils payés. Quand j'étais entre 10 et 20 000 par mois, c'était plutôt 60 à 75.
 
-## Le calcul pour tes 6 premiers mois
+## Combien peux-tu viser sur tes 6 premiers mois ?
+Quatre clients et 6 000€ par mois, si tu contactes 22 à 23 patrons par jour pendant deux mois avec un message qui marche. Voilà d'où ça sort.
 Prenons un client à 1 500€ par mois, et un débutant qui écrit bien à des patrons qui ne le connaissent pas.
 # 975 patrons contactés | En deux mois, ça fait 22 à 23 par jour, du lundi au vendredi.
 # 39 rendez-vous pris | 4 pour 100 patrons contactés, avec un message qui marche. Au début tu seras plutôt à 2, donc compte le double de messages.
 # 27 rendez-vous qui ont lieu | 7 personnes sur 10 viennent, à condition de leur envoyer des rappels.
 # 4 clients signés | 15% des rendez-vous. Ça fait 6 000€ par mois.
 Maintenant, les mauvaises nouvelles. Les réponses arrivent 2 à 4 semaines après tes messages. Un client peut partir au bout de deux mois. Tes premiers rendez-vous seront mauvais, comme les miens. Et ce calcul ne vaut que si tu tiens le rythme tous les jours, ce que la plupart des gens ne font pas.
-Tu peux refaire le calcul avec tes propres chiffres dans [le guide gratuit](/guide), il y a un outil pour ça.
+### Refais le calcul avec tes chiffres
+!calc revenu
+C'est ce que tu factures. Enlève tes outils, tes cotisations et tes impôts. Et commence avec 2 rendez-vous pour 100 patrons : c'est plus proche de ton premier mois.
 
-## Comparé aux autres indépendants
+## Et les autres indépendants, ils gagnent combien ?
 En 2024, un micro-entrepreneur gagnait en moyenne 680€ par mois en France. Parmi ceux qui avaient un revenu, un sur deux était sous 330€, et un sur dix au-dessus de 1 790€. Les indépendants qui ont une entreprise classique étaient à 4 150€ en moyenne ([Insee Première n° 2114, juin 2026](https://www.insee.fr/fr/statistiques/9013403)).
 Beaucoup de micro-entrepreneurs ont un salaire à côté, donc ces chiffres ne disent pas que se lancer ne sert à rien. Ils disent que la majorité des gens qui démarrent n'en vivent pas. Une agence IA n'échappe pas à ça par magie.
 

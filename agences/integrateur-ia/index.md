@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/integrateur-ia/
 
 C’est le métier que je fais et que j’apprends à d’autres. Ce qu’on te demande vraiment, ce que ça paie, et par où commencer.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - À ton compte, aucun diplôme n’est exigé : la profession n’est pas réglementée. Pour un poste salarié, les écoles parlent plutôt d’un bac +5.
 - Ce qui te fait payer, c’est de comprendre où l’entreprise perd de l’argent. La partie technique s’apprend en quelques semaines.
 
-## Le métier, avec un exemple
+## Que fait un intégrateur IA ?
+
+Il trouve où une entreprise perd de l’argent, et il installe le système qui arrête la fuite.
 
 Un plombier est sous un évier. Son téléphone sonne dans la camionnette, il ne décroche pas, et la personne appelle le suivant sur Google. Ça arrive quatre fois dans la journée.
 
@@ -38,7 +41,9 @@ Le marché est là : 40% des TPE et PME françaises utilisent déjà l’IA, et
 
 Cette page parle de la deuxième colonne. Je ne connais pas la première.
 
-## Ce qu’il faut savoir faire
+## Que faut-il savoir faire ?
+
+Quatre choses, et trois d’entre elles n’ont rien de technique.
 
 1. ### Repérer le problème qui coûte le plus cher
 
@@ -55,13 +60,13 @@ Cette page parle de la deuxième colonne. Je ne connais pas la première.
 
 Des geeks de l’IA, il y en a partout. Ils t’expliquent la base de données vectorielle et n’ont aucune idée de ce que coûte un appel manqué. Des commerciaux qui voient le problème sans savoir quoi installer, il y en a plein aussi. **Le métier est entre les deux.**
 
-## Combien facturer
+## Combien facture un intégrateur IA ?
 
 À la journée, un profil IA facture 600€ en médiane en France selon [le baromètre TJMètre](https://tjmetre.fr/blog/ia-levier-tjm-freelance), contre 500€ pour un développeur.
 
 Je te conseille d’oublier la journée. Si ton système ramène 15 000€ de chantiers par mois à un couvreur, ton temps passé ne l’intéresse pas. Tu factures une installation puis un montant par mois, ou un prix par rendez-vous. Yannis a signé 2 000€ d’installation puis 150€ par rendez-vous. Le détail est dans [offre et prix](https://lescalinglab.com/agences/offre-et-prix-agence-ia/).
 
-## Par où commencer en partant de zéro
+## Comment commencer en partant de zéro ?
 
 1. ### Semaine 1 : choisis un métier
 
@@ -74,7 +79,7 @@ Je te conseille d’oublier la journée. Si ton système ramène 15 000€ de c
    Un formulaire, une réponse dans la minute, un rendez-vous posé. Claude Code la construit en quelques jours.
 4. ### Semaine 3 : écris à des patrons tous les jours
 
-   Compte 2 à 3 heures par jour entre les messages, les relances et les appels.
+   Compte 2 à 3 heures par jour entre les messages, les relances et les appels. [Quoi leur écrire](https://lescalinglab.com/agences/premiers-clients-agence-ia/).
 5. ### Ensuite : un premier client à prix d’ami
 
    Payé au résultat, en échange d’un témoignage en vidéo. Ta première preuve vaut plus que ta première facture.
@@ -91,23 +96,23 @@ Pour un ordre de grandeur : avec 4 rendez-vous pour 100 patrons contactés, 7 
 
 ## Questions
 
-Faut-il un diplôme pour devenir intégrateur IA ?
+### Faut-il un diplôme pour devenir intégrateur IA ?
 
 À ton compte, non. Pour un poste salarié, les écoles qui publient la fiche métier parlent d’un bac +5.
 
-Faut-il savoir coder ?
+### Faut-il savoir coder ?
 
 Non. J’ai séché mes cours de code. Il faut savoir décrire précisément ce que tu veux, tester, et corriger jusqu’à ce que ça marche.
 
-Intégrateur IA et agence IA, c’est pareil ?
+### Intégrateur IA et agence IA, c’est pareil ?
 
 C’est le même travail. On dit intégrateur quand on parle du métier, agence quand on parle de l’entreprise, même si tu es tout seul dedans.
 
-Est-ce que Claude va remplacer les intégrateurs ?
+### Est-ce que Claude va remplacer les intégrateurs ?
 
 Claude remplace ceux qui vendaient la partie technique. Le patron d’une entreprise de toiture ne va pas ouvrir un terminal après sa journée. Il veut quelqu’un qui connaît son métier et qui s’en occupe.
 
-Peut-on le faire à côté d’un boulot ?
+### Peut-on le faire à côté d’un boulot ?
 
 Oui, si tu tiens 2 à 3 heures par jour, du lundi au samedi. Au-dessous, ça n’avance pas assez pour que tu tiennes le moral.
 

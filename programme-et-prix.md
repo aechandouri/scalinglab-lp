@@ -10,7 +10,8 @@ url: https://lescalinglab.com/programme-et-prix
 
 Ce que tu paies, ce que tu reçois, ce qui reste à ta charge. Lis cette page avant de réserver un appel.
 
-Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
+Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,7 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 - Entre 4 000 et 7 000€ selon ta situation. Je te donne le montant exact pendant l’appel.
 - Si tu appliques le plan et que tu n’atteins pas l’objectif écrit dans ton contrat, je continue gratuitement. Il n’y a pas de remboursement.
 
-## Combien coûte le Scaling Lab’
+## Combien coûte le Scaling Lab’ ?
 
 Entre 4 000 et 7 000€ pour les 6 mois. La fourchette est aussi écrite dans le formulaire de réservation.
 
@@ -26,7 +27,7 @@ Le montant dépend de ton point de départ. Quelqu’un qui part de zéro et une
 
 Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste 4 mois te rapporte 6 000€. **Tant que tu ne l’as pas signé, par contre, c’est ton argent qui est dehors.** Si cette somme te met dans le rouge, ne postule pas. [Le guide](https://lescalinglab.com/guide) et mes vidéos sont gratuits.
 
-## Ce que tu reçois
+## Qu’est-ce que tu reçois ?
 
 | Ce que tu as | Le détail |
 | --- | --- |
@@ -44,7 +45,7 @@ Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste
 - **Tes outils** : ton abonnement Claude, les envois de SMS et d’emails, les appels.
 - **Ta pub**, si tu en fais. Rien ne t’y oblige au début.
 
-## Comment marche la garantie
+## Comment marche la garantie ?
 
 Ton contrat fixe un montant à ajouter à tes revenus. Si tu as appliqué le plan et que tu n’y es pas au bout des 6 mois, je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas.
 
@@ -59,7 +60,11 @@ Il n’y a pas de « satisfait ou remboursé ». Je le dis ici pour que ce soi
 | Tu peux bloquer 2 à 3 heures par jour, même à côté d’un boulot ou des cours | Tu cherches un groupe, une communauté ou des vidéos à regarder seul |
 | Tu préfères qu’on te dise cash ce qui ne va pas | Tu veux apprendre l’IA pour apprendre l’IA |
 
-## Comment ça se passe pour entrer
+Tu te reconnais dans la colonne de gauche ?
+
+[Réserver mon appel](https://lescalinglab.com/#apply)
+
+## Comment ça se passe pour entrer ?
 
 1. ### Tu réserves un appel
 
@@ -78,27 +83,27 @@ Je prends quatre personnes par mois au maximum : c’est moi qui fais tous les 
 
 ## Questions
 
-Combien de temps avant de signer un premier client ?
+### Combien de temps avant de signer un premier client ?
 
 Yannis a signé pendant son premier mois, Simon au bout de 5 semaines. Moi, j’avais mis 5 à 6 mois, tout seul. En moyenne il faut 100 jours pour que tout soit en place. Personne ne peut te garantir une date.
 
-J’ai vu d’autres prix ailleurs, c’est lesquels les bons ?
+### J’ai vu d’autres prix ailleurs, c’est lesquels les bons ?
 
 Ceux de cette page. Les prix au mois (52€, 79 $ ou 110 $) concernent une communauté Skool avec des ressources enregistrées, qui ne fait pas partie de l’accompagnement. Les estimations « entre 1 500 et 3 000€ » viennent d’un site tiers, ce ne sont pas mes prix.
 
-Pourquoi c’est aussi cher ?
+### Pourquoi c’est aussi cher ?
 
 Parce que c’est moi, jusqu’à 9 fois par mois, pendant 6 mois. Si tu veux moins cher, il y a des formations en vidéo et des groupes, et pour certains c’est suffisant. J’ai comparé les options [sur cette page](https://lescalinglab.com/choisir-son-accompagnement).
 
-Je pars de zéro. C’est pour moi ?
+### Je pars de zéro. C’est pour moi ?
 
 Oui, si tu as l’argent de côté et le temps. J’en prends peu, parce qu’il faut être têtu : les premières semaines, tu écris à des gens qui ne répondent pas.
 
-Je dois savoir coder ?
+### Je dois savoir coder ?
 
 Non, je ne sais pas coder non plus. Claude Code écrit le code à partir de ce que tu lui décris en français.
 
-Est-ce que les résultats des élèves sont garantis ?
+### Est-ce que les résultats des élèves sont garantis ?
 
 Non. Les chiffres que tu vois sur ce site sont ceux de ces personnes, avec leur travail et leur marché. Regarde aussi [combien gagne vraiment une agence IA](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/).
 

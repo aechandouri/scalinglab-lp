@@ -21,6 +21,8 @@ rel: choisir-son-accompagnement
 > tout ce dont j'avais besoin en tant que débutant pour faire mes premiers 10k | Avis du 26 février 2025
 > On prend de bonnes gifles mais la progression se fait vraiment rapidement | Avis du 8 août 2025
 
+!img /assets/img/message-p026.webp | 900 | 570 | L'avis d'Adam sur Trustpilot. Il partait de zéro.
+
 ## L'avis à 1 étoile
 Il date du 15 février 2025. La personne parle du « pire service d'accompagnement » qu'elle ait acheté, dit qu'une promesse de remboursement n'a pas été tenue, et que ses accès ont été coupés quand elle s'est plainte.
 J'ai répondu que je n'ai pas de garantie de remboursement et que je pensais à un concurrent. Cette personne dit que non et maintient sa version. Tu peux lire [l'échange entier sur Trustpilot](https://fr.trustpilot.com/review/lescalinglab.com).
@@ -36,13 +38,14 @@ Six vidéos, avec leurs chiffres de départ, ce qui a raté et ce qui a débloqu
 | Arthur et Matys, YouTube | Environ 1 000€ par mois | 9 800€ sur un mois | [30 min](https://www.youtube.com/watch?v=RnQPJ1ECUB4) |
 | Arnaud, habitat | Bloqué autour de 3 000€ pendant plus de 4 ans | Plus de 10 000€ par mois | [38 min](https://www.youtube.com/watch?v=01uFZGnZreQ) |
 Le détail de chaque parcours et les messages reçus sont sur [la page des résultats](/resultats).
+!cta Tu as lu le bon et le mauvais. Le reste, pose-moi la question. | Réserver mon appel | /#apply
 
 ## Ce que ces avis ne prouvent pas
-Les gens qui réussissent témoignent plus facilement que les autres. J'ai accompagné plus de 115 agences : 16 avis et six interviews, c'est une petite partie. Ces chiffres montrent que c'est possible. Ils ne te disent pas combien y arrivent.
+Les gens qui réussissent témoignent plus facilement que les autres. J'ai accompagné plus de 115 agences : 16 avis et six interviews, c'est une petite partie. Ces chiffres montrent que c'est possible. Ils ne te disent pas combien y arrivent ([ce que gagne vraiment une agence IA](/agences/combien-gagne-une-agence-ia/)).
 Les montants ne mesurent pas tous la même chose non plus : signé, encaissé et chiffre d'affaires, c'est trois choses différentes. Pour certains élèves, l'interview ne dit pas lequel.
 
 ## Arnaque ou fiable : comment vérifier, chez moi comme ailleurs
-Dans ce milieu, il y a des arnaques. Voilà ce que je regarderais avant de payer un accompagnement, le mien compris.
+Dans ce milieu, il y a des arnaques. Voilà ce que je regarderais avant de payer un accompagnement, le mien compris. J'ai aussi [comparé les principaux](/choisir-son-accompagnement).
 # Il fait encore ce qu'il enseigne | Demande à voir les encaissements de son agence sur les derniers mois, à l'écran. Les miens sont dans [cette vidéo](https://www.youtube.com/watch?v=zFNb7SLYqc4).
 # Ses élèves existent | Un prénom et une capture, ça se fabrique en deux minutes. Cherche des interviews longues, avec un visage, un métier et des moments ratés.
 # Tu sais qui va te parler | Demande si c'est lui ou un coach salarié, combien de fois par mois, et si c'est écrit.

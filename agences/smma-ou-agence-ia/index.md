@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/smma-ou-agence-ia/
 
 J’ai commencé avec des sites, du SEO et des pubs, comme tout le monde. Voilà ce qui a changé quand je suis passé à l’IA, et ce qui n’a pas changé du tout.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
+Mis à jour le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Si tu as déjà une agence de pub ou de réseaux sociaux, garde tes clients et ajoute ce qui se passe après la pub.
 - Dans les deux cas, le plus dur reste identique : trouver des clients.
 
-## La différence, vue par le client
+## Quelle différence entre SMMA et agence IA ?
+
+Une agence SMMA livre des contacts. Une agence IA livre des rendez-vous.
 
 SMMA veut dire agence de marketing sur les réseaux sociaux. En pratique, tu lances des pubs et tu envoies une liste de noms au patron. Après, c’est son problème.
 
@@ -31,7 +34,7 @@ Une agence IA va une étape plus loin : le système répond à chaque demande e
 |  | SMMA | Agence IA |
 | --- | --- | --- |
 | Ce que tu livres | Des pubs, des posts, une liste de contacts | Des rendez-vous, des appels rattrapés, des heures gagnées |
-| Face à qui tu te bats | Des freelances qui font la même chose pour 300 à 400€ | Des gens qui vendent des chatbots sans savoir ce que ça rapporte |
+| Face à qui tu te bats | Des freelances qui font la même chose pour 300 à 400€ | [Des gens qui vendent des chatbots](https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/) sans savoir ce que ça rapporte |
 | Ce que le client peut mesurer | Des vues et des clics | Des rendez-vous et des chantiers signés |
 | Ce qui te prend du temps | Créer et gérer des contenus tous les jours | Installer le système, puis le surveiller |
 | La marge | Elle fond à chaque personne que tu recrutes | Elle monte quand tu installes le même système partout |
@@ -41,7 +44,7 @@ Une agence IA va une étape plus loin : le système répond à chaque demande e
 
 Au début, je vendais des pubs et des sites à des agents immobiliers américains : 3 à 5 rendez-vous par mois, pendant des mois, pour presque rien. Un de mes premiers clients était justement l’un d’eux. Très bon vendeur. Je lui envoyais des prospects, et il m’a quitté en me disant qu’ils n’étaient pas qualifiés. Il avait raison.
 
-Un autre client m’a laissé essayer autre chose : des questions automatiques, un tri, puis un rendez-vous posé directement dans son agenda. Il est resté plus de deux ans. Avant, je vendais de la gestion de pub à 300, 400 ou 500 $ par mois. Après, des systèmes complets entre 6 000 et 8 000 $.
+Un autre client m’a laissé essayer autre chose : des questions automatiques, un tri, puis un rendez-vous posé directement dans son agenda. Il est resté plus de deux ans. Avant, je vendais de la gestion de pub à 300, 400 ou 500 $ par mois. Après, des systèmes complets entre 6 000 et 8 000 $ ([comment je fixe mes prix](https://lescalinglab.com/agences/offre-et-prix-agence-ia/)).
 
 J’ai gardé tout ce que je savais de la pub. Elle est devenue le premier morceau d’un système au lieu d’être toute l’offre.
 
@@ -57,14 +60,16 @@ Il s’est concentré sur l’habitat, avec un seul système en quatre étapes. 
 
 [**Arnaud : 7 350€ par mois après 5 ans bloqué en SMMA**38 min · l’interview entière](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
-## Passer de SMMA à agence IA sans repartir de zéro
+## Comment passer de SMMA à agence IA ?
+
+Sans tout arrêter : tu gardes tes clients, et tu ajoutes une étape à ce que tu leur vends déjà.
 
 1. ### Garde tes clients actuels
 
    Ils paient tes factures pendant que tu changes. Arrête juste d’en prendre de nouveaux sur l’ancienne offre.
 2. ### Regarde où tu as déjà des résultats
 
-   Rayan et Julien avaient un restaurant, un escape game, un magasin et deux clients dans le bâtiment qui marchaient fort. Ils ont tout misé sur le bâtiment.
+   Rayan et Julien avaient un restaurant, un escape game, un magasin et deux clients dans le bâtiment qui marchaient fort. Ils ont tout misé sur le bâtiment ([comment choisir](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/)).
 3. ### Ajoute la suite à un client que tu as déjà
 
    La réponse dans la minute et la prise de rendez-vous, sur ses pubs existantes. Tu as tes preuves sans avoir à prospecter.
@@ -83,19 +88,19 @@ Souvent, quand quelqu’un me dit que « le SMMA est mort », il n’avait pas
 
 ## Questions
 
-Le SMMA est-il mort en 2027 ?
+### Le SMMA est-il mort en 2027 ?
 
 Le SMMA à l’ancienne, oui ou presque : n’importe quel freelance vend des posts et des campagnes pour moins cher. Les agences de pub qui s’en sortent très bien ont un seul métier et promettent un résultat chiffré.
 
-Faut-il savoir faire de la pub pour lancer une agence IA ?
+### Faut-il savoir faire de la pub pour lancer une agence IA ?
 
 Pas au début. Commence par des entreprises qui reçoivent déjà des demandes et qui les traitent mal. La pub devient utile quand un client te demande d’en avoir plus.
 
-Combien de temps pour faire la transition ?
+### Combien de temps pour faire la transition ?
 
 Ça dépend surtout du temps que te prennent tes anciens clients. Arnaud a vu la différence sur ses chiffres au bout de 6 mois, et il dit lui-même en avoir perdu 4 ou 5.
 
-Peut-on faire les deux ?
+### Peut-on faire les deux ?
 
 Oui, et c’est même mieux : pub plus réponse automatique plus prise de rendez-vous. Vends l’ensemble avec un seul prix et un seul résultat.
 

@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/offre-et-prix-agence-ia/
 
 Ton prix se calcule avec les chiffres du client. Voilà le calcul, les façons de te faire payer quand tu n’as aucun résultat à montrer, et de vrais prix signés.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
+Mis à jour le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,9 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Sans résultats à montrer, fais-toi payer au rendez-vous, garantis le résultat, ou vends un essai de 15 à 45 jours.
 - Les premiers contrats que mes élèves m’ont montrés vont de 1 400 à 7 000€. J’ai moi-même vendu un seul système 15 000 $.
 
-## De vrais prix, signés
+## Quels prix une agence IA arrive vraiment à signer ?
+
+De 1 500 à 30 000€. Ce sont des contrats que j’ai signés, ou que mes élèves m’ont montrés.
 
 | Qui | Ce qui a été vendu | Le prix |
 | --- | --- | --- |
@@ -32,7 +35,11 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 
 Les captures sont sur [la page des résultats](https://lescalinglab.com/resultats). Ces prix marchent dans des métiers où un client rapporte gros. Le même système chez un coiffeur ne se vendrait pas le dixième.
 
-## Le calcul, avec un agent immobilier
+Le message de Dylan, quand il a changé d’offre.
+
+## Comment calculer ton prix ?
+
+Prends ce que ton système rapporte au client chaque mois, et divise par 5 ou 10. Avec un agent immobilier, ça donne ça.
 
 1. ### Ce qu’il perd
 
@@ -48,7 +55,24 @@ Deux choses comptent là-dedans. Les chiffres viennent de lui, donc il ne peut p
 
 Quand le calcul ne sort pas assez haut, c’est rarement ton prix qui pose problème. C’est [le métier que tu as choisi](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/).
 
-## Se faire payer quand on n’a rien à montrer
+### Fais le calcul avec ton métier
+
+Mets les chiffres de ton client. Ceux-là sont des exemples.
+
+Ce que vaut une vente pour ton client*€*Ce qui lui reste dessussa marge*%*Les rendez-vous que tu lui amènes*par mois*Les gens qui viennent vraiment*%*Les rendez-vous qu’il signe*%*
+
+Ton prix
+:   840 à 1 700€ par mois
+
+Ce que ça lui rapporte
+:   8 400€ par mois
+
+Soit, par rendez-vous tenu
+:   60 à 120€
+
+Avec cette fourchette, il récupère entre 5 et 10 fois ce qu’il te donne.
+
+## Comment te faire payer sans résultats à montrer ?
 
 Au début tu n’es personne (rien de personnel). Sans résultats, un patron ne te paiera pas cher sur ta bonne mine. Trois solutions :
 
@@ -76,7 +100,7 @@ Une phrase, avec un métier, un résultat chiffré et un délai. Zéro fois le m
 
 Pour trouver cette phrase, appelle dix patrons du métier et demande-leur quel type de chantier ils voudraient faire toute l’année. Le bon mot sort presque toujours de leur bouche.
 
-## Quand augmenter tes prix
+## Quand augmenter tes prix ?
 
 1. ### Après 3 à 5 résultats
 
@@ -98,7 +122,7 @@ Cherche d’abord d’où vient le blocage, parce qu’il y en a trois.
 - **Il n’a pas la trésorerie.** Découpe : la moitié au départ, l’autre 30 jours plus tard. Le total ne bouge pas, sinon il se dira que ton prix était bidon.
 - **Il n’a pas vu ce que ça rapporte.** Le problème est dans les vingt minutes d’avant. J’ai détaillé tout l’appel [ici](https://lescalinglab.com/agences/appel-de-vente-agence-ia/).
 
-## Ce que le contrat doit dire
+## Que mettre dans le contrat ?
 
 - Ce que tu livres, en nombre : rendez-vous, demandes, durée.
 - Ce qu’est un bon rendez-vous. Écris les critères avec lui avant de commencer, sinon vous vous disputerez au premier mois.
@@ -110,19 +134,19 @@ Fais relire ton modèle une fois par un avocat. Tu le réutiliseras des années.
 
 ## Questions
 
-Combien facturer une automatisation IA à une PME ?
+### Combien facturer une automatisation IA à une PME ?
 
 Pars de ce qu’elle rapporte. Si elle récupère 5 000€ par mois au client, 800 à 1 000€ par mois se défendent facilement. Si tu ne peux pas chiffrer ce qu’elle rapporte, elle se vendra mal à n’importe quel prix.
 
-Faut-il facturer à l’heure ou à la journée ?
+### Faut-il facturer à l’heure ou à la journée ?
 
 À la journée, un profil IA tourne autour de [600€ en médiane en France](https://tjmetre.fr/blog/ia-levier-tjm-freelance). Le souci, c’est que plus tu vas vite, moins tu gagnes. Avec Claude Code, tu vas très vite.
 
-Faut-il proposer un abonnement mensuel dès le début ?
+### Faut-il proposer un abonnement mensuel dès le début ?
 
 Pas au premier rendez-vous. Vends d’abord un résultat court, puis propose le mensuel à ceux pour qui ça a marché.
 
-Un pourcentage des ventes, bonne idée ?
+### Un pourcentage des ventes, bonne idée ?
 
 Oui si les ventes sont faciles à suivre et encaissées vite. Dans l’immobilier ou le bâtiment, l’argent arrive des mois plus tard : fais-toi payer au rendez-vous.
 

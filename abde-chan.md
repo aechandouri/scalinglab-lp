@@ -10,7 +10,8 @@ url: https://lescalinglab.com/abde-chan
 
 Mon parcours depuis 2021, ce que vend mon agence, et les endroits où tu peux vérifier ce que je raconte.
 
-Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
+Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -28,7 +29,7 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 | Mon accompagnement | [Le Scaling Lab’](https://lescalinglab.com/programme-et-prix) : 6 mois, en individuel |
 | Agences accompagnées | Plus de 115 |
 | Société | AC Scaling Ltd |
-| Comptes officiels | [YouTube @abdechan](https://www.youtube.com/@abdechan), [YouTube @itsabdechan](https://www.youtube.com/@itsabdechan), [Instagram @its.abdechan](https://www.instagram.com/its.abdechan/) |
+| Comptes officiels | [YouTube @abdechan](https://www.youtube.com/@abdechan), [YouTube @itsabdechan](https://www.youtube.com/@itsabdechan), [Instagram @its.abdechan](https://www.instagram.com/its.abdechan/), [LinkedIn](https://www.linkedin.com/in/abde-chan-3a91a4243) (en anglais, pour mon agence) |
 
 ## D’où je viens
 
@@ -81,19 +82,19 @@ Le [Scaling Lab’](https://lescalinglab.com/programme-et-prix), c’est ça, en
 
 ## Questions
 
-Abdé Chan a-t-il un Skool ?
+### Abdé Chan a-t-il un Skool ?
 
 Il y en a eu deux : une communauté gratuite, fermée aujourd’hui, et une payante avec des ressources enregistrées. Aucune des deux ne fait partie de l’accompagnement. Le Scaling Lab’ d’aujourd’hui, c’est uniquement de l’individuel, en visio et sur un Slack privé.
 
-Le Scaling Lab’ est-il lié à scalinglab.ai ou the-scalinglab.com ?
+### Le Scaling Lab’ est-il lié à scalinglab.ai ou the-scalinglab.com ?
 
 Non. Ce sont deux autres entreprises qui portent un nom proche. Le Scaling Lab’ d’Abdé Chan est francophone, et son site est lescalinglab.com.
 
-Est-ce qu’Abdé Chan a encore une agence ?
+### Est-ce qu’Abdé Chan a encore une agence ?
 
 Oui. Elle vend à des entreprises américaines, et c’est de là que vient la grande majorité de ce que je gagne.
 
-Comment contacter Abdé Chan ?
+### Comment contacter Abdé Chan ?
 
 Pour l’accompagnement, [la candidature](https://lescalinglab.com/#apply) se fait sur ce site. Pour le reste, écris-moi sur [Instagram](https://www.instagram.com/its.abdechan/).
 

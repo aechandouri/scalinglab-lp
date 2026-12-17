@@ -10,7 +10,8 @@ url: https://lescalinglab.com/choisir-son-accompagnement
 
 Je vends l’un de ces accompagnements, donc lis cette page avec ça en tête. J’ai recopié ce que chacun écrit sur son propre site, et je te dis dans quels cas aller voir ailleurs.
 
-Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
+Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,7 +19,7 @@ Page officielle du Scaling Lab’, mise à jour le 17 décembre 2026
 - Tu as déjà des clients réguliers et tu veux structurer : regarde Offbound, ou The Ecosystem si tu fais déjà 30 000€ par mois.
 - Tu veux quelqu’un en individuel du début à la fin, débutant ou agence qui plafonne : c’est ce que je fais avec le Scaling Lab’ (4 000 à 7 000€ pour 6 mois).
 
-## Selon ta situation
+## Quel accompagnement selon ta situation ?
 
 | Ta situation | Regarde d’abord |
 | --- | --- |
@@ -65,6 +66,10 @@ La page de The Ecosystem dit que la formation n’est pas conçue pour les débu
 - Tu veux être remboursé si tu changes d’avis en cours de route.
 - 4 000€, c’est toutes tes économies.
 
+Tu veux de l’individuel, et rien dans cette liste ne te gêne ?
+
+[Réserver mon appel](https://lescalinglab.com/#apply)
+
 ## Les six questions à poser pendant l’appel, à n’importe qui
 
 1. ### Qui fera mes appels, et combien par mois ?
@@ -86,31 +91,31 @@ La page de The Ecosystem dit que la formation n’est pas conçue pour les débu
 
    Logiciels, publicité, envois de messages.
 
-## Et tout seul, avec YouTube ?
+## Peux-tu y arriver tout seul, avec YouTube ?
 
-C’est possible. Un abonné que je n’ai jamais accompagné a vendu son premier système 1 735€ en suivant seulement mes vidéos. Moi, en partant seul, j’ai mis deux ans et demi à atteindre 10 000 $ par mois.
+C’est possible. Un abonné que je n’ai jamais accompagné a vendu son premier système 1 735€ en suivant seulement mes vidéos ([ce qu’on peut espérer gagner](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/)). Moi, en partant seul, j’ai mis deux ans et demi à atteindre 10 000 $ par mois.
 
-Le contenu gratuit suffit pour apprendre. Ce qui manque, c’est quelqu’un qui te dit que ton offre est mauvaise avant que tu envoies 1 000 messages avec. Essaie un mois tout seul. Si tu as contacté des patrons tous les jours et que tu bloques, tu sauras exactement quoi demander à celui que tu paieras.
+Le contenu gratuit suffit pour apprendre. Ce qui manque, c’est quelqu’un qui te dit que ton offre est mauvaise avant que tu envoies 1 000 messages avec. Essaie un mois tout seul. Si tu as [contacté des patrons](https://lescalinglab.com/agences/premiers-clients-agence-ia/) tous les jours et que tu bloques, tu sauras exactement quoi demander à celui que tu paieras.
 
 [**De 0 à 500k€ avec ton agence IA : la formation de plus de 14 h, gratuite**14 h 19 · le plus complet que j’aie publié](https://www.youtube.com/watch?v=2vPiR-0LTPA)
 
 ## Questions
 
-Quelles alternatives à la Mission AAA de Yomi Denzel ?
+### Quelles alternatives à la Mission AAA de Yomi Denzel ?
 
 Mission AAA est le bootcamp gratuit, l’offre payante s’appelle le Mentorat AAA. Pour un programme en groupe, regarde Wolph Lab ou Noésia. Pour un suivi en individuel, The Intelligence Academy sur 14 heures ou le Scaling Lab’ sur 6 mois. Si tu as déjà des clients, Offbound.
 
-The Ecosystem de Matis Clouet ou le Scaling Lab’ ?
+### The Ecosystem de Matis Clouet ou le Scaling Lab’ ?
 
 Leur page s’adresse à des agences, coachs et consultants qui font entre 30 000 et 500 000€ par mois, avec un mentorat collectif et individuel. Le Scaling Lab’ s’adresse à des débutants et à des agences IA qui plafonnent, uniquement en individuel. Le bon choix dépend surtout de ton chiffre d’affaires actuel.
 
-Quelle est la meilleure formation pour créer une agence IA quand on débute ?
+### Quelle est la meilleure formation pour créer une agence IA quand on débute ?
 
 Celle que tu vas appliquer. Si tu as besoin d’un cadre et de quelqu’un qui te relance, prends de l’individuel. Si tu es discipliné et que ton budget est serré, une formation avec des directs suffit pour démarrer.
 
-Comment as-tu comparé ?
+### Comment as-tu comparé ?
 
-J’ai lu les pages de vente, les conditions et les FAQ de chacun le 17 décembre 2026, et je n’ai repris que ce qui est écrit noir sur blanc. Je n’ai pas classé les offres, et je n’ai testé aucune d’entre elles. Je n’ai pas repris les notes non plus : elles portent sur 16 avis chez moi et sur 205 chez Noésia, ça ne se compare pas. Une erreur ? Écris à abde@qualifiedappointments.io, je corrige.
+J’ai lu les pages de vente, les conditions et les FAQ de chacun le 17 décembre 2026, et je n’ai repris que ce qui est écrit noir sur blanc. Je n’ai pas classé les offres, et je n’ai testé aucune d’entre elles. Je n’ai pas repris les notes non plus ([les miennes sont ici](https://lescalinglab.com/avis)) : elles portent sur 16 avis chez moi et sur 205 chez Noésia, ça ne se compare pas. Une erreur ? Écris à abde@qualifiedappointments.io, je corrige.
 
 ## Le faire avec moi
 

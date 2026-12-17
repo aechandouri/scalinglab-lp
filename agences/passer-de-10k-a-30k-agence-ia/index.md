@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/passer-de-10k-a-30k-agence-ia/
 
 Les trois paliers que j’ai traversés avec la mienne, ce qui coince à chacun, et ce qui m’a débloqué.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -18,11 +19,13 @@ Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décemb
 - Entre 10 et 20 000€, ce sont les clients qui partent. Même avec de bons résultats, un client mal informé finit par s’en aller.
 - Au-delà, j’ai monté mes prix et coupé les petites offres. Deux semaines plus tard, je faisais mon premier mois à 31 000 $, à trois.
 
-## Les trois paliers
+## Pourquoi une agence IA reste bloquée à 10 000€ par mois ?
+
+Parce que des clients partent et que tout passe par toi. Avant ça, c’est ton offre qui te freine. Après, ce sont tes prix.
 
 | Palier | Ce qui te bloque | Ce qui débloque |
 | --- | --- | --- |
-| 3 à 12k par mois | Ton offre ressemble aux autres et trop peu de patrons te voient | Un seul métier, un résultat chiffré, du volume tous les jours |
+| 3 à 12k par mois | Ton offre ressemble aux autres et trop peu de patrons te voient | [Un seul métier](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/), un résultat chiffré, du volume tous les jours |
 | 10 à 20k par mois | Tu signes, mais des clients partent et tout passe par toi | Un accueil client carré, des process écrits, un point régulier sur deux chiffres |
 | 20 à 35k par mois | Ta réponse à tout, c’est recruter | Des prix plus hauts, moins de clients, des recommandations |
 
@@ -52,7 +55,7 @@ Voilà ce que j’ai fait à la place.
 
 1. ### J’ai monté mes prix
 
-   Tu signes un peu moins de rendez-vous (5 à 10% de moins, c’est acceptable) et tu gagnes plus. En deux semaines, je suis passé de 15 à 18 000 $ par mois à mon premier mois à 31 000 $.
+   [Le calcul est ici](https://lescalinglab.com/agences/offre-et-prix-agence-ia/). Tu signes un peu moins de rendez-vous (5 à 10% de moins, c’est acceptable) et tu gagnes plus. En deux semaines, je suis passé de 15 à 18 000 $ par mois à mon premier mois à 31 000 $.
 2. ### J’ai supprimé les petites offres
 
    Plus d’agent à l’unité, plus de formule d’entrée. Des clients signés sur une petite offre sont montés d’eux-mêmes sur la grosse, parce qu’il n’y avait plus que celle-là.
@@ -65,7 +68,9 @@ Voilà ce que j’ai fait à la place.
 
 [**De 5k à 30k€ par mois avec mon agence IA**28:44 · les trois paliers, avec mes encaissements à l’écran](https://www.youtube.com/watch?v=zFNb7SLYqc4)
 
-## Qui recruter, et dans quel ordre
+## Qui recruter en premier ?
+
+Quelqu’un pour la livraison, vers 5 000€ par mois stables. Le vendeur arrive en dernier.
 
 Les gens recrutent souvent parce qu’ils détestent prospecter. Mauvaise raison : si tu ne sais pas remplir ton agenda, la personne que tu paies ne saura pas non plus.
 
@@ -84,36 +89,38 @@ Les gens recrutent souvent parce qu’ils détestent prospecter. Mauvaise raison
 
 Recrute quand tu es à 70% de ce que tu peux livrer. À 100%, tu prends la première personne disponible, et tu la formes mal.
 
-## Les chiffres à regarder chaque semaine
+## Quels chiffres regarder chaque semaine ?
 
 | Le chiffre | Le repère |
 | --- | --- |
-| Rendez-vous signés avec des inconnus | 15% au minimum, 30% c’est très bon |
+| [Rendez-vous signés](https://lescalinglab.com/agences/appel-de-vente-agence-ia/) avec des inconnus | 15% au minimum, 30% c’est très bon |
 | Rendez-vous où la personne vient | 7 à 8 sur 10 avec de bons rappels |
 | Ce que vaut un client sur sa durée, divisé par ce qu’il t’a coûté | Au-dessus de 4, continue de dépenser |
 | Marge | 60 à 75% au deuxième palier chez moi, plus de 85% aujourd’hui |
 
 Dépenser 5 000€ pour signer un client qui en rapportera 21 000, c’est un très bon deal. La plupart des agences s’arrêtent à la première moitié de la phrase.
 
-## Le logiciel sur lequel tout tient
+## Quel logiciel pour gérer une agence IA ?
 
 J’utilise GoHighLevel : le fichier clients, les relances, l’agenda, les pages et les automatisations au même endroit. Chaque client a son espace, et je copie le même système de l’un à l’autre. Je branche dessus un assistant qui prend les rendez-vous (j’utilise Appointwise) et ce que Claude Code me construit. Je ne touche rien sur ces outils.
 
+Felix, dans son avis Trustpilot : plus de 2 ans bloqué sous 10 000€, puis plus de 20 000€.
+
 ## Questions
 
-Combien de clients faut-il pour faire 30 000€ par mois ?
+### Combien de clients faut-il pour faire 30 000€ par mois ?
 
 Tout dépend du prix. À 1 500€ par mois il t’en faut 20, et tu ne dors plus. À 5 000€, il t’en faut 6. C’est pour ça que le prix se travaille avant l’équipe.
 
-Faut-il faire de la pub pour son agence ?
+### Faut-il faire de la pub pour son agence ?
 
 Quand tu as des résultats à montrer et 3 000 à 4 000€ que tu peux perdre sans trembler. Avant, prospecte.
 
-Faut-il recruter un vendeur ?
+### Faut-il recruter un vendeur ?
 
 Je n’en ai pas. Avec peu de rendez-vous et des gens qui viennent par recommandation, tu t’en sors très bien tout seul.
 
-Combien de temps pour arriver à 30k par mois ?
+### Combien de temps pour arriver à 30k par mois ?
 
 Moi, il m’a fallu deux ans et demi pour mes premiers 10 000 $ par mois, puis environ un an entre 10 et 20 000 avant de passer au-dessus. Personne de sérieux ne te donnera une date.
 

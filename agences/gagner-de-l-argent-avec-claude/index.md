@@ -10,7 +10,8 @@ url: https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/
 
 Je ne sais pas coder, et Claude Code construit une bonne partie de ce que je vends. Voilà ce qui rapporte, et ce qui te fait perdre ton année.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -30,7 +31,9 @@ Voilà ce qui ne se vend pas, ou une fois et jamais deux :
 
 Un patron paie pour deux raisons : gagner plus, ou récupérer du temps. Si ta phrase ne dit ni l’un ni l’autre, garde-la.
 
-## Ce que des entreprises paient vraiment
+## Qu’est-ce que des entreprises paient vraiment ?
+
+Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Claude Code sert à les construire.
 
 | Ce que tu installes | Pourquoi il paie | Ce que fait Claude Code |
 | --- | --- | --- |
@@ -59,7 +62,7 @@ Avant, chacun de ces outils demandait des semaines de développeur. Maintenant, 
 
 [**Claude Code + Nano Banana : des pubs en illimité**14 min · l’installation de A à Z](https://www.youtube.com/watch?v=lpCltK6XfU8)
 
-## Pour débuter avec Claude Code
+## Comment débuter avec Claude Code ?
 
 1. ### Prends l’abonnement Pro
 
@@ -87,31 +90,31 @@ Moi aussi, pendant des mois, j’ai construit des systèmes que personne ne m’
 
 Le scénario est toujours le même. Un an plus tard : zéro client, des centaines d’euros d’abonnements, des dizaines d’outils dans un dossier. C’est confortable de construire, parce qu’un ordinateur ne te dit jamais non.
 
-**Fais l’inverse.** Trouve un patron qui a un problème qui lui coûte cher, dis-lui ce que tu peux faire et à quel prix, et construis après son oui. Kaim, parti de zéro, a fait monter son premier système par un freelance pour 90 $. Il a récupéré 63 appels manqués en 2 jours pour un garage.
+**Fais l’inverse.** Trouve un patron qui a un problème qui lui coûte cher, dis-lui ce que tu peux faire et à quel prix, et construis après son oui. [Comment le trouver](https://lescalinglab.com/agences/premiers-clients-agence-ia/). Kaim, parti de zéro, a fait monter son premier système par un freelance pour 90 $. Il a récupéré 63 appels manqués en 2 jours pour un garage.
 
-## Combien tu peux espérer
+## Combien peux-tu espérer ?
 
 Ça dépend de ce que tu vends et du nombre de patrons que tu contactes, très peu de Claude. J’ai mis les chiffres de mes élèves, et ceux de l’Insee pour te remettre les pieds sur terre, dans [combien gagne une agence IA](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/).
 
 ## Questions
 
-Peut-on gagner de l’argent avec Claude sans savoir coder ?
+### Peut-on gagner de l’argent avec Claude sans savoir coder ?
 
 Oui, j’en suis la preuve : j’ai séché mes cours de code. Le blocage arrive ailleurs, quand il faut écrire tous les jours à des gens qui ne te connaissent pas.
 
-Claude ou ChatGPT pour en faire un business ?
+### Claude ou ChatGPT pour en faire un business ?
 
 J’utilise Claude pour presque tout : écrire, analyser mes chiffres, construire. Ton client, lui, ne te demandera jamais avec quoi c’est fait.
 
-Faut-il apprendre n8n ou Make ?
+### Faut-il apprendre n8n ou Make ?
 
 Si tu sais déjà t’en servir, garde-les. Si tu pars de zéro, commence par Claude Code et un logiciel comme GoHighLevel, tu auras moins de branchements à comprendre.
 
-Peut-on vendre des prompts ou des modèles tout faits ?
+### Peut-on vendre des prompts ou des modèles tout faits ?
 
 Tu peux, à quelques euros pièce, face à des milliers de gens qui les donnent. Une entreprise qui gagne 10 000€ par chantier te paiera beaucoup plus pour un seul problème réglé.
 
-Combien de temps avant le premier client ?
+### Combien de temps avant le premier client ?
 
 Yannis a signé pendant son premier mois d’accompagnement, Simon au bout de 5 semaines. Tout seul, j’ai mis 5 à 6 mois.
 

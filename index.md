@@ -1,6 +1,6 @@
 ---
 title: Scaling Lab' : lance ton agence IA avec Abdé Chan
-description: L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA, même en partant de zéro : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
+description: L'accompagnement 1-1 d'Abdé Chan pour monter ton agence IA en 6 mois, même en partant de zéro : niche, offre, système, clients, vente.
 url: https://lescalinglab.com/
 ---
 

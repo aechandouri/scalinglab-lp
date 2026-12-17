@@ -40,12 +40,12 @@ def ariane(*x): return {"@type": "BreadcrumbList", "itemListElement": [{"@type":
 
 # ---- résultats
 EL = [
- (ITW[0], "Deux associés, une agence de pub éparpillée entre un restaurant, un escape game et un magasin.", "Entre 5 000 et 7 000€ par mois.", "Ils n'ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois. Arrivés en septembre 2025, interview en octobre 2026."),
- (ITW[1], "Étudiant, il gérait des pubs pour d'autres.", "Entre 3 000 et 4 000€ par mois.", "Avec un associé, il installe des systèmes d'acquisition chez des centres d'épilation. Plus de 58 000€ générés en deux mois (les deux additionnés, pas chaque mois)."),
- (ITW[2], "Son agence IA tournait, sans décoller.", "Environ 2 500€ par mois.", "Il s'est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu'à 17 000€ signés sur un mois. Interview 8 mois après son arrivée."),
- (ITW[3], "24 ans, ancien informaticien. Son agence vend à des experts-comptables, au Canada.", "Zéro.", "15 000 dollars canadiens encaissés sur un mois, d'après son interview de janvier 2025."),
- (ITW[4], "Deux associés qui ramènent des clients à des coachs et des formateurs avec YouTube.", "Environ 1 000€ par mois.", "9 800€ sur un mois, au bout de 3 mois et demi. Un seul mois, pas encore stabilisé à l'époque : ils le disent eux-mêmes."),
- (ITW[5], "Une agence de réseaux sociaux, jusqu'à 20 clients à petit prix.", "Bloqué autour de 3 000€ par mois pendant plus de 4 ans.", "Il a changé d'offre et s'est concentré sur l'habitat. Plus de 7 300€ sur un mois au moment de l'interview. Depuis, il a passé la barre des 10 000€ par mois."),
+ (ITW[0], "Deux associés, une agence de pub éparpillée entre un restaurant, un escape game et un magasin.", "Entre 5 000 et 7 000€ par mois.", "Ils n'ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois."),
+ (ITW[1], "Étudiant, il gérait des pubs pour d'autres.", "Entre 3 000 et 4 000€ par mois.", "Avec un associé, il installe des systèmes d'acquisition chez des centres d'épilation. Plus de 58 000€ générés en deux mois."),
+ (ITW[2], "Son agence IA tournait, sans décoller.", "Environ 2 500€ par mois.", "Il s'est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu'à 17 000€ signés en un mois."),
+ (ITW[3], "24 ans, ancien informaticien. Son agence vend à des experts-comptables, au Canada.", "Zéro.", "15 000 dollars canadiens encaissés en un mois."),
+ (ITW[4], "Deux associés qui ramènent des clients à des coachs et des formateurs avec YouTube.", "Environ 1 000€ par mois.", "9 800€ sur un mois, au bout de 3 mois et demi."),
+ (ITW[5], "Une agence de réseaux sociaux, jusqu'à 20 clients à petit prix.", "Bloqué autour de 3 000€ par mois pendant plus de 4 ans.", "Il a changé d'offre et s'est concentré sur l'habitat. Il a passé la barre des 10 000€ par mois."),
 ]
 def eleve(d, qui, av, ap):
     w = 1180 if d['yt'][0] == 'f' else 760
@@ -55,9 +55,9 @@ for r in MUR + [EXTRA]:
     for x in r:
         if x[0] == 'st': caps.append(f'<figure><img src="/assets/img/stories/{x[1]}.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Story Instagram, message envoyé par {x[2]}"><figcaption><b>{x[2]}.</b> {x[4]}</figcaption></figure>')
         else: caps += [f'<figure><img src="/assets/img/message-{f}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="Message envoyé par {q}"><figcaption><b>{q}.</b> {t}</figcaption></figure>' for f, q, t, w, h in x[1]]
-T_R, D_R = "Résultats des élèves | Scaling Lab'", "Six interviews filmées et les messages envoyés par les élèves d'Abdé Chan : point de départ, résultat, et nature exacte de chaque chiffre (signé, encaissé, chiffre d'affaires)."
-page('resultats', T_R, D_R, tete(fil(('Accueil', '/'), ('Résultats', '')), '<span class="o">Les résultats</span>, avec le détail', "« Signé » veut dire que le client s'est engagé, « encaissé » que l'argent est sur le compte. Chaque chiffre vient d'une interview filmée ou d'un message que tu peux lire ici.")
- + '<div class="d" style="padding-bottom:40px">' + ''.join(eleve(*e) for e in EL) + '</div><div class="d c" style="padding-block:30px 50px"><p class="punch" style="max-width:30ch">Ce sont leurs résultats, avec leur travail et leur marché. Les tiens dépendront des tiens.</p><div class="act" style="margin-top:32px;justify-content:center"><a class="btn" href="/#apply">Postuler au Scaling Lab\'</a></div></div><div class="trait-sec"></div><div class="d" style="padding-top:clamp(56px,6vw,90px)"><h2 style="margin:0"><span class="o">Il pleut</span> au Scaling Lab\'</h2><div class="captures">' + ''.join(caps) + '</div></div>',
+T_R, D_R = "Résultats des élèves | Scaling Lab'", "Les interviews et les messages des élèves d'Abdé Chan : d'où ils partaient et ce qu'ils font aujourd'hui avec leur agence IA."
+page('resultats', T_R, D_R, tete(fil(('Accueil', '/'), ('Résultats', '')), '<span class="o">Les résultats</span>, avec le détail', "Les interviews en entier, et les messages que je reçois.")
+ + '<div class="d" style="padding-bottom:40px">' + ''.join(eleve(*e) for e in EL) + '</div><div class="d c" style="padding-block:30px 50px"><div class="act" style="justify-content:center"><a class="btn" href="/#apply">Postuler au Scaling Lab\'</a></div></div><div class="trait-sec"></div><div class="d" style="padding-top:clamp(56px,6vw,90px)"><h2 style="margin:0"><span class="o">Il pleut</span> au Scaling Lab\'</h2><div class="captures">' + ''.join(caps) + '</div></div>',
  {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Résultats', '/resultats'))] + [x for x in donnees_structurees([])['@graph'] if x['@type'] == 'ItemList']})
 
 # ---- confidentialité

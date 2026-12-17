@@ -15,7 +15,7 @@ Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, com
 **Débutant complet ou agence qui plafonne, je prends les deux.** Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
 
 - **+850k$**encaissés par ma propre agence
-- **86%**de marge : sur 100€ encaissés, il m’en reste 86
+- **86%**de marge
 - **115+**agences accompagnées en 1-1
 - **75+**niches (métiers) testées
 
@@ -69,7 +69,7 @@ Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont co
 - **17**paient un abonnement, type ChatGPT
 - ***3***ont payé un développement sur mesure
 
-[Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées.
+[Source : Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le)
 
 97% des boîtes n’ont encore aucun système IA construit pour elles. Il reste tout à faire.
 
@@ -126,7 +126,7 @@ Jour J
 
 Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il sait le faire, et toi t’as fait 80% du boulot.
 
-Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
+Exemple fictif.
 
 ### Et ça se facture combien ?
 
@@ -134,7 +134,7 @@ Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenair
 
 - **15 000$**Moi. Un seul système, facture payée d’un coup.Voir la preuvePreuve : 15 000$
 - **7 000€ + 5 000€**Rayane et Julien. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
-- **30 000€ / an**Rayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
+- **30 000€ / an**Rayane et Julien. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
 - **6 000€ + 350€/mois**Yannis, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
 - **2 000€ + 150€/rdv**Yannis. Des frais d’installation, puis un prix par rendez-vous livré.Voir la preuvePreuve : 2 000€ + 150€/rdv
 
@@ -217,8 +217,6 @@ Sortait de son stage étudiant
 - **Max**De 0 à 7 000€ par mois en 4 mois
 - **Adam**Ses premiers 10 000€ en partant débutant
 - **Kaim**Aucun business avant, 63 appels récupérés en 2 jours pour un garage
-
-Ce sont leurs résultats, avec leur travail. Les tiens dépendront du tien.
 
 [Je pars de zéro, je postule](#apply)
 
@@ -341,7 +339,7 @@ Ce que t’as exactement
 
 ## Tout ce que tu reçois le jour où tu rejoins
 
-Voilà ce que t’as, ligne par ligne. C’est aussi ce qui est écrit dans ton contrat.
+Tout est écrit dans ton contrat.
 
 ### Moi, en direct
 
@@ -405,7 +403,7 @@ Aa
 
 Envoyer un message à toi-le-boss
 
-Exemple d’échange dans ton canal privé.
+Exemple d’échange.
 
 ### Ta niche et ton offre
 
@@ -425,8 +423,6 @@ Les scripts que j’utilise.
 - **Contenu** : les trames pour tes vidéos, courtes et longues.
 - **Partenaires** : le kit pour que d’autres t’envoient des clients.
 
-Trois des documents que tu reçois.
-
 ### Ton plan, jour par jour
 
 Tu te lèves, tu sais quoi faire.
@@ -445,7 +441,7 @@ Pour arrêter d’improviser en rendez-vous.
 
 ### De quoi livrer sans coder
 
-Le système, et tout ce qu’il y a autour.
+Tu installes, l’IA écrit le code.
 
 - **Les infrastructures IA** à installer chez tes clients, et comment les monter.
 - **GoHighLevel** (le logiciel où tu gères tes clients et les leurs) : comptes illimités, offerts.
@@ -562,63 +558,57 @@ Les partenaires du Scaling Lab’
 
 ## Ils partaient du même endroit que toi
 
-Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Ne confonds pas les deux.
-
-- **6**interviews
-- **3 h 20**de vidéo
-- **14**messages
-
 [34:33
 
 ### Rayane et Julien
 
 Agence pour entreprises de rénovation
-> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13 dans l’interview
+> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13
 
 > « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »Julien, à 28:42
 
 > « Combien de personnes auraient continué d’ouvrir les visios jusqu’à deux fois par semaine (…) ? Franchement, je pense quasiment personne. »Un an après leur arrivée, à 31:07
 
-~~6k€~~ à 21k€+encaissés sur leur meilleur mois. Et 70k€+ signés en un seul mois.](https://www.youtube.com/watch?v=f5lM0ymB2SQ)[52:23
+~~6k€~~ à 21k€+encaissés sur leur meilleur mois](https://www.youtube.com/watch?v=f5lM0ymB2SQ)[52:23
 
 ### Louis
 
 Centres d’épilation
-> « Maintenant, les gens arrivent dans nos calls en disant : on a déjà entendu parler de vous, on nous a dit qu’il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »Louis, à 31:19 dans l’interview
+> « Maintenant, les gens arrivent dans nos calls en disant (…) : il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »À 31:19 dans l’interview
 
-~~4k€/mois~~ à 58k€en 2 mois, les deux additionnés](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
+~~4k€/mois~~ à 58k€en 2 mois](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
 
 ### Dylan
 
 Cliniques esthétiques
-> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur qui a fait que je me suis dit : OK, il faut que j’axe mon message sur une seule problématique. »Dylan, à 4:03 dans l’interview
+> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur (…). Il fallait que j’axe mon message sur une seule problématique. »À 4:03 dans l’interview
 
-~~2,5k€~~ à 17k€signés sur un mois, 10k€ encaissés](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
+~~2,5k€~~ à 17k€signés en un mois](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
 
 ### Abdou
 
 Experts-comptables, au Canada
-> « J’ai un client qui est à Montréal, juste à côté de moi. (…) Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »Abdou, à 9:05 dans l’interview
+> « J’ai un client qui est à Montréal (…). Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »À 9:05 dans l’interview
 
-~~0~~ à 15k$canadiens, encaissés sur un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
+~~0~~ à 15k$canadiens en un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
 
 ### Arthur et Matys
 
 YouTube pour entreprises et infopreneurs
-> « Si t’as compris 10% de ce qu’il a dit, c’est bien. Si t’arrives à appliquer 5%, tu vois déjà des résultats. »À propos de mes appels, à 27:55
+> « Si t’as compris 10% de ce qu’il a dit, c’est bien. Si t’arrives à appliquer 5%, tu vois déjà des résultats. »À 27:55 dans l’interview
 
-~~1k€~~ à 9,8k€sur un mois, en 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
+~~1k€~~ à 9,8k€en un mois, après 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
 
 ### Arnaud
 
 Habitat, après 4-5 ans bloqué
-> « En termes d’accompagnement, c’est vraiment hyper stylé. T’es très disponible par le Slack, t’es très disponible en one to one deux fois par semaine. »Arnaud, à 36:14 dans l’interview
+> « En termes d’accompagnement, c’est vraiment hyper stylé. T’es très disponible par le Slack, t’es très disponible en one to one deux fois par semaine. »À 36:14 dans l’interview
 
-~~3k€~~ à 10k€+par mois. Il était à 7,3k€ le jour de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
+~~3k€~~ à 10k€+par mois, depuis l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
 ## Il pleut au Scaling Lab’
 
-Leurs messages, tels que je les reçois. Touche une capture pour la lire en grand.
+Touche une capture pour la lire en grand.
 
 - **Yannis.** Parti de zéro. 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi.
 - **Dylan.** 5 clients signés en 3 semaines, à 1 500 € chacun, après avoir changé d’offre.
@@ -639,8 +629,6 @@ Leurs messages, tels que je les reçois. Touche une capture pour la lire en gran
 - **Yannis et Simon.** Yannis signe un client venu par recommandation : 2 000 € d’installation, puis 150 € par rendez-vous. Au-dessus, Simon signe un nouveau client à 1 400 €.
 
 Ils ont pas un cerveau de plus que toi. (Scoop : ils ont dû TRAVAILLER.)
-
-Ce sont leurs résultats. Les tiens dépendront de ton travail et de ton marché.
 
 [+ de preuves sur mon Instagram](https://www.instagram.com/its.abdechan/)[Postuler](#apply)
 

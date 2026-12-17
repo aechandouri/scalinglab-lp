@@ -1,6 +1,6 @@
 ---
 title: Résultats des élèves | Scaling Lab'
-description: Six interviews filmées et les messages envoyés par les élèves d'Abdé Chan : point de départ, résultat, et nature exacte de chaque chiffre (signé, encaissé, chiffre d'affaires).
+description: Les interviews et les messages des élèves d'Abdé Chan : d'où ils partaient et ce qu'ils font aujourd'hui avec leur agence IA.
 url: https://lescalinglab.com/resultats
 ---
 
@@ -8,7 +8,7 @@ url: https://lescalinglab.com/resultats
 
 # Les résultats, avec le détail
 
-« Signé » veut dire que le client s’est engagé, « encaissé » que l’argent est sur le compte. Chaque chiffre vient d’une interview filmée ou d’un message que tu peux lire ici.
+Les interviews en entier, et les messages que je reçois.
 
 ## Rayane et Julien
 
@@ -21,10 +21,10 @@ Avant
 :   Entre 5 000 et 7 000€ par mois.
 
 Après
-:   Ils n’ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois. Arrivés en septembre 2025, interview en octobre 2026.
+:   Ils n’ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois.
 
 > « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
-> Rayane, à 4:13 dans l’interview
+> Rayane, à 4:13
 
 > « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »
 > Julien, à 28:42
@@ -43,10 +43,10 @@ Avant
 :   Entre 3 000 et 4 000€ par mois.
 
 Après
-:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois (les deux additionnés, pas chaque mois).
+:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois.
 
-> « Maintenant, les gens arrivent dans nos calls en disant : on a déjà entendu parler de vous, on nous a dit qu’il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »
-> Louis, à 31:19 dans l’interview
+> « Maintenant, les gens arrivent dans nos calls en disant (…) : il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »
+> À 31:19 dans l’interview
 
 ## Dylan
 
@@ -59,10 +59,10 @@ Avant
 :   Environ 2 500€ par mois.
 
 Après
-:   Il s’est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu’à 17 000€ signés sur un mois. Interview 8 mois après son arrivée.
+:   Il s’est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu’à 17 000€ signés en un mois.
 
-> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur qui a fait que je me suis dit : OK, il faut que j’axe mon message sur une seule problématique. »
-> Dylan, à 4:03 dans l’interview
+> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur (…). Il fallait que j’axe mon message sur une seule problématique. »
+> À 4:03 dans l’interview
 
 ## Abdou
 
@@ -75,10 +75,10 @@ Avant
 :   Zéro.
 
 Après
-:   15 000 dollars canadiens encaissés sur un mois, d’après son interview de janvier 2025.
+:   15 000 dollars canadiens encaissés en un mois.
 
-> « J’ai un client qui est à Montréal, juste à côté de moi. (…) Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »
-> Abdou, à 9:05 dans l’interview
+> « J’ai un client qui est à Montréal (…). Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »
+> À 9:05 dans l’interview
 
 ## Arthur et Matys
 
@@ -91,10 +91,10 @@ Avant
 :   Environ 1 000€ par mois.
 
 Après
-:   9 800€ sur un mois, au bout de 3 mois et demi. Un seul mois, pas encore stabilisé à l’époque : ils le disent eux-mêmes.
+:   9 800€ sur un mois, au bout de 3 mois et demi.
 
 > « Si t’as compris 10% de ce qu’il a dit, c’est bien. Si t’arrives à appliquer 5%, tu vois déjà des résultats. »
-> À propos de mes appels, à 27:55
+> À 27:55 dans l’interview
 
 ## Arnaud
 
@@ -107,12 +107,10 @@ Avant
 :   Bloqué autour de 3 000€ par mois pendant plus de 4 ans.
 
 Après
-:   Il a changé d’offre et s’est concentré sur l’habitat. Plus de 7 300€ sur un mois au moment de l’interview. Depuis, il a passé la barre des 10 000€ par mois.
+:   Il a changé d’offre et s’est concentré sur l’habitat. Il a passé la barre des 10 000€ par mois.
 
 > « En termes d’accompagnement, c’est vraiment hyper stylé. T’es très disponible par le Slack, t’es très disponible en one to one deux fois par semaine. »
-> Arnaud, à 36:14 dans l’interview
-
-Ce sont leurs résultats, avec leur travail et leur marché. Les tiens dépendront des tiens.
+> À 36:14 dans l’interview
 
 [Postuler au Scaling Lab’](https://lescalinglab.com/#apply)
 

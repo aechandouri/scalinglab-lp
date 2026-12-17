@@ -63,6 +63,6 @@ Oui, sur le même principe. Si tu appliques le plan et que l’objectif fixé en
 
 ## Le faire avec moi
 
-Je dirige une agence IA et j’aide des francophones à monter la leur, en individuel, pendant 6 mois.
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
 [Postuler](https://lescalinglab.com/#apply)

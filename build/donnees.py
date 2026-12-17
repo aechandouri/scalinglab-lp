@@ -1,105 +1,101 @@
-TITRE = "Scaling Lab' : monte ton agence IA avec Abdé Chan"
-DESC = "Une agence IA installe chez des entreprises un assistant qui répond à leurs clients et remplit leur agenda. Abdé Chan, qui en dirige une aux États-Unis, t'aide à monter la tienne, en individuel, pendant 6 mois."
+TITRE = "Scaling Lab' : lance ton agence IA avec Abdé Chan"
+DESC = "L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente."
 
-JOURS = {'ma': 'mardi 3 mars', 'me': 'mercredi 4 mars', 'je': 'jeudi 5 mars', 've': 'vendredi 6 mars', 'sa': 'samedi 7 mars'}
-def scene(nom, init, contact, url, cli, pat, merci, pub, ferme, q1, r1, q2, r2, creneaux, choix, ok, rappel, fin, sans2, sans3, sans4, sans5, dernier, final, perdu, jf='Samedi', hf='10:00', d4=('cal', 'Rendez-vous', '', '')):
-    page = [url, f'Merci {cli}.', merci]
-    return {'nom': nom, 'i': init, 'c': contact, 'final': final, 'perdu': perdu,
-      'avec': [
-        {'j': 'Mardi', 'h': '21:14', 'v': 'page', 'p': page, 't': pub},
-        {'j': 'Mardi', 'h': '21:15', 'v': 'sms', 't': ferme, 'm': [['t', "Aujourd'hui 21:15"], ['a', q1]]},
-        {'j': 'Mardi', 'h': '21:18', 'v': 'sms', 't': f"L'assistant pose les questions que {pat} aurait posées.", 'm': [['c', r1], ['a', q2]]},
-        {'j': 'Mardi', 'h': '21:20', 'v': 'sms', 't': f"La demande est sérieuse. L'assistant propose deux créneaux de l'agenda de {pat}.", 'm': [['c', r2], ['a', creneaux]]},
-        {'j': 'Mardi', 'h': '21:22', 'v': 'sms', 't': f"Le rendez-vous est dans l'agenda de {pat}. {pat}, lui, est à table." if pat not in ('Claire',) else f"Le rendez-vous est dans l'agenda de {pat}. {pat}, elle, est à table.", 'm': [['c', choix], ['a', ok]]},
-        {'j': jf, 'h': hf, 'v': 'sms', 't': fin, 'm': [['t', rappel[0]], ['a', rappel[1]], ['c', 'Oui, à demain !']]},
-      ],
-      'sans': [
-        {'j': 'Mardi', 'h': '21:14', 'v': 'page', 'p': page, 't': pub},
-        {'j': 'Mardi', 'h': '21:15', 'v': 'verrou', 'd': JOURS['ma'], 't': dernier},
-        {'j': 'Mardi', 'h': '21:18', 'v': 'page', 'p': sans2[0], 't': sans2[1]},
-        {'j': 'Mercredi', 'h': '11:40', 'v': 'verrou', 'd': JOURS['me'], 'n': ['tel', 'Appel manqué', contact, 'maintenant'], 't': sans3},
-        {'j': 'Jeudi', 'h': '18:00', 'v': 'verrou', 'd': JOURS['je'], 'n': ['cal', sans4[0], sans4[1], 'maintenant', '5'], 't': sans4[2]},
-        {'j': jf, 'h': hf, 'v': 'verrou', 'd': JOURS['sa'] if jf == 'Samedi' else JOURS['ve'], 't': sans5},
-      ]}
+BANDEAU = [("Rayane et Julien", "70k€+ signés en un mois"), ("Louis", "58k€ en 2 mois"), ("Yannis", "0 → 17 540€ signés en 2,5 mois"), ("Dylan", "2,5k€ → 17k€ signés sur un mois"), ("Arthur et Matys", "1k€ → 9,8k€ en 3 mois et demi"), ("Simon", "premier client à 3k€ en 5 semaines"), ("Arnaud", "3k€ → 7,3k€ sur un mois")]
+CENT = [(40, "utilisent l'IA"), (17, "paient un abonnement, type ChatGPT"), (3, "ont payé un développement sur mesure")]
 
-DEMO = {
- 'cuisines': scene('Vendeur de cuisines', 'SC', 'Showroom Cuisines', 'showroom-cuisines', 'Julie', 'Marc',
-   "Votre demande de devis est envoyée. Le showroom est ouvert du mardi au samedi, de 10 h à 19 h.",
-   "Julie voit la pub d'un showroom depuis son canapé et demande un devis.",
-   "Le showroom est fermé. L'assistant IA répond quand même.",
-   "Bonjour Julie, ici l'assistant IA du showroom. Merci pour votre demande. Êtes-vous propriétaire ? Et c'est pour quand ?",
-   "Oui. Avril si possible", "Noté. Quel budget, électroménager compris ?", "15 000 max",
-   "Marc peut vous recevoir jeudi à 18 h ou samedi à 10 h. Vous préférez ?", "Samedi",
-   "C'est réservé : samedi à 10 h avec Marc. Je vous envoie un rappel vendredi.",
-   ('Vendredi 18:00', "Bonjour Julie, Marc vous attend demain à 10 h. Toujours bon pour vous ?"),
-   "Julie pousse la porte. Marc connaît déjà son budget et sa date.",
-   (['un-autre-showroom', 'Demande reçue.', "Merci Julie, un conseiller vous rappelle ce soir."], "Julie n'a rien reçu. Elle demande un deuxième devis, ailleurs."),
-   "Marc voit le mail, appelle, tombe sur la messagerie.",
-   ('Rendez-vous cuisine', "L'autre showroom, 18:00", "Julie a rendez-vous. Chez un concurrent."),
-   "Marc attend des clients. Il a payé la pub, un autre vend la cuisine.",
-   "Le showroom est fermé. Personne ne répond.",
-   "Marc te paie ce rendez-vous 150 €. S'il signe une cliente sur cinq, il t'a versé 750 € pour vendre une cuisine à 15 000 €. (Il ne t'a pas demandé quelle IA tu utilises.)",
-   "Marc a payé la pub qui a fait venir Julie. Un autre a encaissé les 15 000 €. (Et Marc pense que « la pub, ça ne marche pas ».)"),
- 'solaire': scene('Installateur solaire', 'IS', 'Installateur solaire', 'installateur-solaire', 'Nadia', 'Franck',
-   "Votre demande d'étude est envoyée. Nos bureaux ouvrent à 9 h.",
-   "Nadia reçoit sa facture d'électricité, voit la pub d'un installateur et demande une étude.",
-   "Les bureaux sont fermés. L'assistant IA répond quand même.",
-   "Bonjour Nadia, ici l'assistant IA de votre installateur. Merci pour votre demande. Vous êtes propriétaire de la maison ?",
-   "Oui depuis 2016", "Très bien. Votre facture d'électricité, c'est environ combien par an ?", "2 100 € à peu près",
-   "Merci. Franck peut passer voir votre toit jeudi à 17 h ou samedi à 10 h. Vous préférez ?", "Samedi 10 h",
-   "C'est noté : samedi à 10 h avec Franck. Je vous envoie un rappel vendredi.",
-   ('Vendredi 18:00', "Bonjour Nadia, Franck passe demain à 10 h. Toujours bon pour vous ?"),
-   "Franck monte sur le toit. Il sait que Nadia est propriétaire, et ce qu'elle paie.",
-   (['un-autre-installateur', 'Demande reçue.', "Merci Nadia, un technicien vous rappelle ce soir."], "Nadia n'a rien reçu. Elle demande une deuxième étude, ailleurs."),
-   "Franck voit le mail entre deux chantiers, appelle, tombe sur la messagerie.",
-   ('Visite panneaux solaires', "L'autre installateur, 18:00", "Nadia fait visiter son toit. À un concurrent."),
-   "Franck est libre. Il a payé la pub, un autre pose les panneaux.",
-   "Les bureaux sont fermés. Personne ne répond.",
-   "Franck te paie cette visite 150 €. S'il signe une visite sur cinq, il t'a versé 750 € pour vendre une installation à 12 000 €. (Il ne t'a pas demandé quelle IA tu utilises.)",
-   "Franck a payé la pub qui a fait venir Nadia. Un autre a encaissé les 12 000 €. (Et Franck pense que « la pub, ça ne marche pas ».)"),
- 'immobilier': scene('Agence immobilière', 'AI', 'Agence immobilière', 'agence-immobiliere', 'Thomas', 'Claire',
-   "Votre demande d'estimation est envoyée. L'agence ouvre à 9 h 30.",
-   "Thomas se demande combien vaut son appartement et remplit une demande d'estimation.",
-   "L'agence est fermée. L'assistant IA répond quand même.",
-   "Bonjour Thomas, ici l'assistant IA de l'agence. Merci pour votre demande. Vous vendez d'ici 3 mois, ou vous vous renseignez ?",
-   "On veut vendre avant l'été", "D'accord. C'est un appartement de combien de pièces, et dans quelle ville ?", "T3 à Villeurbanne",
-   "Merci. Claire peut venir l'estimer jeudi à 18 h 30 ou samedi à 10 h. Vous préférez ?", "Samedi",
-   "C'est réservé : samedi à 10 h avec Claire. Je vous envoie un rappel vendredi.",
-   ('Vendredi 18:00', "Bonjour Thomas, Claire passe demain à 10 h. Toujours bon pour vous ?"),
-   "Claire sonne chez un vrai vendeur, qui veut signer avant l'été.",
-   (['une-autre-agence', 'Demande reçue.', "Merci Thomas, une conseillère vous rappelle ce soir."], "Thomas n'a rien reçu. Il demande une deuxième estimation, ailleurs."),
-   "Claire voit le mail entre deux visites, appelle, tombe sur la messagerie.",
-   ('Estimation appartement', "L'autre agence, 18:00", "Thomas fait estimer son appartement. Par l'autre agence."),
-   "Claire cherche des biens à vendre. Celui de Thomas est déjà en vitrine ailleurs.",
-   "L'agence est fermée. Personne ne répond.",
-   "Claire te paie cette estimation 150 €. Si une sur cinq finit en vente, elle t'a versé 750 € pour gagner une commission de 8 000 €. (Elle ne t'a pas demandé quelle IA tu utilises.)",
-   "Claire a payé la pub qui a fait venir Thomas. Une autre agence a encaissé la commission. (Et Claire pense que « la pub, ça ne marche pas ».)"),
- 'comptable': scene('Cabinet comptable', 'CC', 'Cabinet comptable', 'cabinet-comptable', 'Sarah', 'Olivier',
-   "Votre demande est envoyée. Le cabinet ouvre à 9 h.",
-   "Sarah vient de créer sa société. Elle cherche un comptable, le soir, après sa journée.",
-   "Le cabinet est fermé. L'assistant IA répond quand même.",
-   "Bonjour Sarah, ici l'assistant IA du cabinet. Merci pour votre message. Votre société est déjà créée ?",
-   "Oui, une SASU depuis 2 semaines", "Félicitations. Vous pensez faire combien de factures par mois ?", "Une dizaine",
-   "Merci. Olivier peut vous recevoir jeudi à 9 h ou vendredi à 14 h. Vous préférez ?", "Vendredi",
-   "C'est réservé : vendredi à 14 h avec Olivier. Je vous envoie un rappel jeudi.",
-   ('Jeudi 18:00', "Bonjour Sarah, Olivier vous attend demain à 14 h. Toujours bon pour vous ?"),
-   "Sarah s'assoit. Olivier a déjà préparé un prix pour dix factures par mois.",
-   (['un-autre-cabinet', 'Demande reçue.', "Merci Sarah, le cabinet vous rappelle ce soir."], "Sarah n'a rien reçu. Elle écrit à un deuxième cabinet."),
-   "Olivier voit le mail entre deux bilans, appelle, tombe sur la messagerie.",
-   ('Rendez-vous comptable', "L'autre cabinet, 18:00", "Sarah a rendez-vous. Chez un concurrent."),
-   "Olivier avait de la place. Sarah a signé ailleurs, et elle n'en changera pas de sitôt.",
-   "Le cabinet est fermé. Personne ne répond.",
-   "Olivier te paie ce rendez-vous 150 €. S'il signe une société sur cinq, il t'a versé 750 € pour un client qui lui rapporte 2 400 € par an. (Il ne t'a pas demandé quelle IA tu utilises.)",
-   "Olivier a payé la pub qui a fait venir Sarah. Un autre cabinet facture 2 400 € par an. (Et Olivier pense que « la pub, ça ne marche pas ».)", jf='Vendredi', hf='14:00'),
-}
-
-ITW = [
- {'n': 'Louis', 'm': "Agence pour centres d'épilation", 'r': "De 3 000 à 4 000 € par mois à gérer des publicités, à plus de 58 000 € en deux mois.", 'yt': 'R5c1iT4V_Ts', 't': 2200, 'min': 52, 'c': "« On a énormément travaillé, on n'a pas compté nos heures. »", 'q': 'Louis, à 36:42', 'img': 'louis-864.webp', 'w': 864, 'h': 1080},
- {'n': 'Rayane et Julien', 'm': 'Agence pour entreprises de rénovation', 'r': "De 5 000 à 7 000 € par mois, éparpillés sur plusieurs métiers, à plus de 70 000 € de contrats signés en un seul mois. Meilleur mois encaissé : 21 000 €.", 'yt': 'f5lM0ymB2SQ', 't': 253, 'min': 34, 'c': "« C'est presque plus des calls [appels] de vente, c'est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »", 'q': 'Rayane, à 4:13', 'img': 'rayane-julien-930.webp', 'w': 930, 'h': 645},
- {'n': 'Dylan', 'm': 'Agence pour cliniques esthétiques', 'r': "De 2 500 € à environ 10 000 € encaissés par mois, et jusqu'à 17 000 € de contrats signés sur un mois.", 'yt': '7G31z3wOkSY', 't': 758, 'min': 25, 'c': "« J'ai des clients tous les mois et j'ai plus cette charge mentale de me dire : le mois prochain, comment ça va se passer ? »", 'q': 'Dylan, à 12:40', 'img': 'dylan-864.webp', 'w': 864, 'h': 1080},
- {'n': 'Arthur et Matys', 'm': 'Agence YouTube pour coachs et formateurs', 'r': "D'environ 1 000 € à 9 800 € sur un mois, en 3 mois et demi.", 'yt': 'RnQPJ1ECUB4', 't': 1338, 'min': 30, 'c': "« C'est dur déjà de tout mettre en place, ça prend du temps. »", 'q': 'Arthur et Matys, à 22:21', 'img': 'arthur-matys-1080.webp', 'w': 1080, 'h': 624},
- {'n': 'Arnaud', 'm': "Agence pour l'habitat", 'r': "Plafonné à 3 000 € par mois pendant plus de 4 ans, avec jusqu'à 20 clients. Plus de 7 300 € sur un mois au moment de l'interview, presque 10 000 € depuis, toute son agence comprise.", 'yt': '01uFZGnZreQ', 't': 2178, 'min': 38, 'c': "« Tu es très disponible par le Slack, tu es très disponible en one to one deux fois par semaine. »", 'q': 'Arnaud, à 36:21', 'img': 'arnaud-864.webp', 'w': 864, 'h': 1080},
+ETAPES = [
+ ("14:01", "Attirer", "Julie voit la pub d'un vendeur de cuisines et demande un devis. La pub est faite avec l'IA, en s'inspirant de celles qui marchent déjà dans le métier."),
+ ("14:02", "Rappeler", "En moins d'une minute, un assistant IA lui écrit, pose les questions que le patron aurait posées et cale le rendez-vous dans son agenda. Sans ça, le patron rappelle le lendemain. Julie est déjà chez un concurrent."),
+ ("La veille", "Chauffer", "Un rappel, l'histoire d'un client satisfait, une réponse au « c'est trop cher ». Résultat : 7 prospects sur 10 se présentent, parfois 8."),
+ ("Jour J", "Encaisser", "Le patron se retrouve face à quelqu'un de déjà convaincu. Il signe comme il sait le faire, et toi t'as fait 80% du boulot."),
 ]
+DEALS = [
+ ("15 000$", "Moi. Un seul système, facture payée d'un coup.", "/assets/v3/facture-15000-844.webp", "15 000$ pour un seul système", "Ma première vente à 15 000$ payée d'un coup, pour un unique système IA. Nom du client masqué."),
+ ("7 000€ + 5 000€", "Rayane et Julien, élèves. Deux clients dans la rénovation, payés d'avance.", "/assets/img/stories/r11-06.webp", "Rayane et Julien", "Deux clients signés, 7 000€ et 5 000€ payés d'avance, avec une garantie de 80 et 60 demandes de chantier."),
+ ("30 000€ / an", "Rayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.", "/assets/img/stories/r11-05.webp", "Rayane et Julien", "Un client existant prend une offre à 30 000€ par an : 150 demandes de chantier et le système IA qui les trie."),
+ ("6 000€ + 350€/mois", "Yannis, élève, parti de zéro. Signé pendant son premier mois.", "/assets/img/stories/r11-08.webp", "Yannis", "Un devis signé à 6 000€ + 350€ par mois, en moins d'un mois d'accompagnement."),
+ ("2 000€ + 150€/rdv", "Yannis. Des frais d'installation, puis un prix par rendez-vous livré.", "/assets/img/stories/r12-06.webp", "Yannis et Simon", "Yannis signe un client venu par recommandation : 2 000€ d'installation, puis 150€ par rendez-vous. Au-dessus, Simon signe un nouveau client à 1 400€."),
+]
+POLA = [(1, -118, -148, -7, 6, -74, -100), (2, 112, -140, 9, 5, 68, -96), (3, -128, 16, -13, 4, -78, 10), (4, 122, 22, 8, 3, 72, 14), (5, -74, 166, 12, 2, -44, 112), (6, 82, 160, -9, 1, 48, 108)]
+UNE = [("START HERE", "18087171866095949", "/assets/v3/polaroid5-480.webp"), ("Résultats 12", "17886876819687614", "/assets/img/stories/r12-02-s.webp"), ("Résultats 11", "18036787787749693", "/assets/img/stories/r11-06-s.webp"), ("Résultats 10", "18097917187732849", "/assets/img/stories/r10-07-s.webp"), ("Valeur 6", "18103419902642586", "/assets/v3/presentation-720.webp"), ("Valeur 5", "18049179398479393", "/assets/v3/video-chiffres-760.webp"), ("Valeur 4", "18191542855319952", "/assets/v3/polaroid4-480.webp"), ("Life 3", "18128041135858720", "/assets/v3/polaroid3-480.webp")]
+
+PROB = [
+ ("Tu vends la même chose que tout le monde", "Un site, du SEO, des pubs, un chatbot. Ton prospect compare 15 devis et prend le moins cher. (et le moins cher, ce ne sera pas toi.)", "On choisit un métier qui vend cher, et tu vends un résultat chiffré : <b>« 15 demandes de devis par mois »</b>. Zéro fois le mot IA."),
+ ("Personne ne te connaît", "Tu as un problème de <em class=\"u\">TRAFIC</em>. Je répète. Personne, je dis bien PERSONNE, ne te connaît dans ta niche. Si tu résous ça, ton calendrier ne sera plus jamais vide.", "On installe <b>deux sources de clients</b>, l'une après l'autre : prospection, contenu, publicité ou partenariats. Les scripts sont déjà écrits."),
+ ("Tes prospects s'évaporent", "Il trouve ça « intéressant ». Il va « réfléchir ». Onze jours plus tard il réfléchit toujours. (il a surtout signé avec celui qui a répondu en 4 minutes.)", "Des relances qui partent toutes seules, et une <b>prévente</b> : avant l'appel, il sait déjà qui tu es, qui tu aides, comment, et qui t'as déjà aidé."),
+ ("90% de tes clients viennent du bouche-à-oreille", "Alors j'ai une mauvaise nouvelle pour toi : tu n'as pas un business mais une <em class=\"u\">organisation caritative</em>. Le jour où tes potes n'ont plus personne à t'envoyer, t'as plus rien.", "Une machine prévisible. Tu mets 1€ dedans et tu <b>SAIS</b> qu'il en ressort 3, 4 ou 10."),
+]
+
+OUI, BOF, NAN = '<td class="oui">Oui</td>', '<td class="bof">Moyen</td>', '<td class="nan">Non</td>'
+SYSTEME = [
+ ("0", "Ta niche et ton offre", "Une niche, c'est le métier précis à qui tu vends. On en prend une où un seul client rapporte gros, puis on écrit une offre qu'un patron comprend en une phrase.",
+  '<h4>Comment on trie une niche</h4><table class="tab"><thead><tr><th scope="col">Métier</th><th scope="col">Gros panier</th><th scope="col">Bonnes marges</th><th scope="col">Assez de boîtes</th><th scope="col">Verdict</th></tr></thead><tbody><tr><td>Rénovation haut de gamme</td>'+OUI+OUI+OUI+'<td class="oui">Fonce</td></tr><tr><td>Installateurs solaires</td>'+OUI+OUI+OUI+'<td class="oui">Fonce</td></tr><tr><td>Experts-comptables</td>'+BOF+OUI+OUI+'<td class="oui">Fonce</td></tr><tr><td>Restaurant de quartier</td>'+NAN+NAN+OUI+'<td class="nan">Laisse tomber</td></tr></tbody></table><p class="note" style="margin-top:16px">Travaille avec les riches d\'une niche qui vend un produit CHER.</p>'),
+ ("1", "Ton système à vendre", "Tu ne pars pas d'une page blanche. Je te donne les infrastructures IA que je vends dans mon agence, on les adapte à ton métier.",
+  ["<b>La réponse immédiate</b> : un assistant IA rappelle chaque demande en moins d'une minute, par SMS, WhatsApp ou téléphone, et cale le rendez-vous.", "<b>Les appels manqués</b> : une IA vocale décroche quand le patron est sur un chantier. Chez Kaim, élève : 63 appels récupérés en 2 jours pour un garage.", "<b>Les anciens clients</b> : le système recontacte la base du client et récolte des avis Google. Chez Dylan : plus de 100 avis 5 étoiles en moins de 3 jours.", "<b>Le clone du patron</b> : son visage et sa voix en IA, qui publient des vidéos sans qu'il filme quoi que ce soit."], "Ce que tu installes chez tes clients"),
+ ("2", "Tes clients à toi", "L'offre, c'est que la moitié du travail. Le reste, c'est que des patrons te voient, te fassent confiance et prennent rendez-vous.",
+  '<h4>Le chemin d\'un inconnu jusqu\'à ton agenda</h4><ul class="etg"><li><b>Il te découvre</b>Messages LinkedIn, emails, appels, vidéos, publicité, partenaires.</li><li><b>Il te fait confiance</b>Un guide gratuit, des vidéos, des emails avec tes résultats.</li><li><b>Il prend rendez-vous</b>4 questions trient les touristes : son chiffre d\'affaires, son problème, s\'il a déjà payé pour le régler, ce qui se passe s\'il ne fait rien.</li></ul><p class="note" style="margin-top:16px">On lance une source de clients, puis une deuxième au mois 3. Si l\'une s\'arrête, t\'es pas mort.</p>'),
+ ("3", "Ta vente et ton organisation", "Le closing (faire signer), c'est surcoté quand la prévente est bien faite. On réécoute tes appels, on voit où t'as perdu le prospect, on corrige.",
+  ["<b>Avant</b> : il a vu qui tu es, qui tu aides et un résultat client.", "<b>Pendant</b> : un script de vente étape par étape, et une réponse prête pour chaque objection.", "<b>Après</b> : le contrat, l'accueil du client, le suivi. Tout est déjà écrit.", "<b>Les repères</b> : avec des inconnus, signer 15% des rendez-vous c'est le minimum viable. 30%, c'est très bon. (celui qui te dit 80% vend à ses potes.)"], "Ta vente, dans l'ordre"),
+]
+LIVRABLES = [
+ ("appel", "Moi, en direct", "Pas un coach que j'ai sous-payé. Moi.", ["<b>Jusqu'à 9 appels par mois</b> en visio, de 45 minutes à 1 h 30.", "<b>Un Slack privé</b> : tu m'envoies ton offre, ta pub, l'enregistrement de ton rendez-vous, je te réponds dessus.", "<b>Un suivi de tes chiffres.</b> Si tu traînes, je te tire les oreilles."], 'x4 chat'),
+ ("cible", "Ta niche et ton offre", "Ce que tu vends, à qui, à quel prix.", ["<b>Un atelier</b> pour choisir ta niche avec moi.", "<b>Ton offre écrite ensemble</b> : la promesse, le délai, la garantie.", "<b>Les modèles</b> : promesse, livrables, prix, conditions. T'as plus qu'à remplir."], ''),
+ ("plan", "Ton plan, jour par jour", "Tu te lèves, tu sais quoi faire.", ["<b>La feuille de route de 120 jours</b>, découpée en petites tâches quotidiennes.", "<b>Les tableaux de suivi</b> : messages, rendez-vous, signatures, cash.", "<b>Les guides pour déléguer</b> : qui recruter, dans quel ordre, quoi lui donner."], ''),
+ ("message", "De quoi trouver des clients", "Les scripts que j'utilise.", ["<b>LinkedIn</b> : les messages et toutes les relances.", "<b>Email et téléphone</b> : les emails qui ont marché, leurs relances, le script d'appel.", "<b>Publicité</b> : la méthode complète, les ciblages, une bibliothèque d'exemples.", "<b>Contenu</b> : les trames pour tes vidéos, courtes et longues.", "<b>Partenaires</b> : le kit pour que d'autres t'envoient des clients."], 'x4'),
+ ("signer", "De quoi signer", "Pour arrêter d'improviser en rendez-vous.", ["<b>Le script de vente</b>, étape par étape.", "<b>Une réponse pour chaque objection</b> : trop cher, pas le moment, je dois réfléchir.", "<b>Le jour où tu recrutes un vendeur</b> : fiche de poste, grille de notes, formation."], 'x3'),
+ ("systeme", "De quoi livrer sans coder", "Le système, et tout ce qu'il y a autour.", ["<b>Les infrastructures IA</b> à installer chez tes clients, et comment les monter.", "<b>GoHighLevel</b> (le logiciel où tu gères tes clients et les leurs) : comptes illimités, offerts.", "<b>Le parcours client</b> : l'accueil, les rapports, les points réguliers, comment leur vendre la suite."], 'x3'),
+]
+CHAT = '<div class="canal"><div class="ch"><img src="/assets/v3/avatar-160.webp" width="160" height="159" loading="lazy" decoding="async" alt=""><div><b>Canal privé · Abdé</b><span>Exemple d\'échange sur Slack</span></div></div><p class="toi">J\'ai du mal à signer en rendez-vous, je sais pas ce qui bloque.</p><p class="lui">Envoie-moi l\'enregistrement de ton dernier rendez-vous. Je te dis exactement où tu perds le prospect et on règle ça.</p><p class="lui">Et l\'objection principale, c\'est le prix, le timing ou la confiance ?</p><p class="toi">La confiance je crois. Je t\'envoie ça.</p></div>'
+DOCS = '<div><div class="docs" aria-hidden="true"><img src="/assets/v3/sop-script.webp" width="460" height="595" loading="lazy" decoding="async" alt="" style="--x:-78px;--r:-9deg"><img src="/assets/v3/sop-acquisition.webp" width="460" height="595" loading="lazy" decoding="async" alt="" style="--x:80px;--r:8deg"><img src="/assets/v3/sop-enquete.webp" width="460" height="595" loading="lazy" decoding="async" alt="" style="--x:0px;--r:-1deg"></div><p class="note" style="margin-top:11px">Trois des documents que tu reçois.</p></div>'
+NON = ["Je ne fais pas le travail à ta place. On le fait ensemble, c'est toi qui envoies les messages et qui tiens les rendez-vous.", "Tes outils et ta pub restent à ta charge : ton abonnement Claude, les coûts d'envoi des SMS et des appels, et le reste selon ce que tu choisis."]
+VS = [
+ ("Le format", "Un groupe avec 300 personnes aussi perdues que toi.", "Du 1-1, du premier au dernier jour. <span class='u'>Jamais de groupe.</span>"),
+ ("Ton interlocuteur", "Un coach payé à l'heure qui découvre ton business à chaque appel.", "Moi. Je connais ton offre, tes chiffres et tes excuses."),
+ ("Le contenu", "40 heures de vidéos à regarder seul après le boulot.", "Un plan de 120 jours qu'on ajuste à ta situation."),
+ ("L'expérience", "Il a arrêté de faire de l'agence depuis des années. Ou il n'a jamais commencé.", "J'ai toujours mon agence, sur le marché américain."),
+ ("Trouver des clients", "Un seul canal, celui qui marchait pour lui en 2021.", "Deux, choisis selon ton métier et ton budget."),
+ ("Si ça marche pas", "« T'as pas assez cru en toi. »", "Je continue gratuitement jusqu'à ce que t'y sois. C'est dans le contrat."),
+]
+PLAN = [
+ ("Mois 1", "Les fondations", ["Ta niche et ton offre de départ", "Ton système IA, prêt à montrer", "Tes profils et tes scripts", "Tes premiers messages envoyés"], "T'as une offre, un prix et une démo. Tu parles déjà à des patrons."),
+ ("Mois 2", "Les rendez-vous", ["Tes appels réécoutés et corrigés", "Ton premier guide gratuit", "Tes relances automatiques", "Objectif : ton premier client signé"], "Tu sais quoi dire en rendez-vous, et pourquoi on te dit non."),
+ ("Mois 3", "L'accélération", ["Une deuxième source de clients", "Les mêmes systèmes, livrés plus vite", "Tes premiers résultats clients à montrer", "Tes prix qui montent"], "T'es plus à la merci d'un seul canal."),
+ ("Mois 4", "Grossir", ["Ce qui se répète est automatisé", "Ta première délégation", "La pub, avec des preuves derrière", "Tes chiffres suivis chaque semaine"], "Tu sais ce que te coûte un client, et ce qu'il te rapporte."),
+]
+FL = '<svg viewBox="0 0 24 12" fill="none" aria-hidden="true"><path d="M1 6h21M16.500 1.500L22 6l-5.500 4.500" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> à </span>'
+ITW = [
+ {'n': 'Rayane et Julien', 'm': 'Agence pour entreprises de rénovation', 'de': '6k€', 'a': '21k€+', 'p': "encaissés sur leur meilleur mois. Et 70k€+ signés en un seul mois.", 'yt': 'f5lM0ymB2SQ', 'd': '34:33', 'cite': "C'est presque plus des calls de vente, c'est plus des formalités administratives. Les gars veulent déjà bosser avec toi.", 'qui': "Rayane, à 4:13 dans l'interview"},
+ {'n': 'Louis', 'm': "Centres d'épilation", 'de': '4k€/mois', 'a': '58k€', 'p': 'en 2 mois, les deux additionnés', 'yt': 'R5c1iT4V_Ts', 'd': '52:23'},
+ {'n': 'Dylan', 'm': 'Cliniques esthétiques', 'de': '2,5k€', 'a': '17k€', 'p': 'signés sur un mois, 10k€ encaissés', 'yt': '7G31z3wOkSY', 'd': '25:02'},
+ {'n': 'Abdou', 'm': 'Experts-comptables, au Canada', 'de': '0', 'a': '15k$', 'p': 'canadiens, encaissés sur un mois', 'yt': 'E4vwqmR9ooo', 'd': '20:50'},
+ {'n': 'Arthur et Matys', 'm': 'YouTube pour entreprises et infopreneurs', 'de': '1k€', 'a': '9,8k€', 'p': 'sur un mois, en 3 mois et demi', 'yt': 'RnQPJ1ECUB4', 'd': '29:59'},
+ {'n': 'Arnaud', 'm': 'Habitat, après 4-5 ans bloqué', 'de': '3k€', 'a': '7,3k€', 'p': 'sur un mois, au moment de l\'interview', 'yt': '01uFZGnZreQ', 'd': '38:04'},
+]
+LOUI = ["Tu pars de zéro et t'as la dalle.", "T'as une agence (sites, pubs, réseaux sociaux) et tu plafonnes.", "Tu peux bloquer 2 heures par jour, du lundi au samedi.", "T'es prêt à écrire à des patrons qui ne te connaissent pas. Tous les jours.", "Tu préfères qu'on te dise cash ce qui va pas."]
+LNON = ["T'as besoin que ça paie ton loyer le mois prochain.", "Payer l'accompagnement te met dans le rouge.", "Tu cherches un bouton magique ou le dernier outil à la mode.", "Tu veux apprendre l'IA pour apprendre l'IA. YouTube, c'est gratuit.", "Tu vas disparaître au bout de 3 semaines."]
+APRES = ["<b>Tu choisis un créneau</b> et tu réponds à quelques questions. La fourchette de prix est écrite dans le formulaire.", "<b>On se parle 30 minutes.</b> Viens avec ta situation et tes chiffres si t'en as.", "<b>Si je peux pas t'aider, je te le dis</b> et on s'arrête là. J'ai aucun intérêt à prendre la mauvaise personne.", "<b>Si on bosse ensemble</b> : tu signes ton contrat, t'as accès au Slack (notre messagerie) et aux documents, et on commence par choisir ta niche."]
+
+GUIDE = 'https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content='
+FAQ = [
+ ("Je pars de zéro et je ne sais pas coder. C'est possible ?", ["Oui. Yannis n'avait jamais vendu de services à des entreprises, Simon sortait de son stage étudiant, Kaim n'avait aucun business avant. Moi-même je ne sais pas coder.", "Claude Code, une IA, écrit le code à partir de ce que tu lui décris en français. Le plus dur est ailleurs : savoir qui aider, quoi leur promettre, et trouver les clients. C'est là-dessus qu'on passe le plus de temps."]),
+ ("C'est quoi exactement une agence IA ?", ["Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d'autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d'une minute et cale le rendez-vous.", "Tu ne vends pas de l'IA. Tu vends des clients en plus ou des heures en moins."]),
+ ("Pourquoi un patron me paierait, moi, qui débute ?", ["Parce qu'au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n'es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie.", "Une fois que t'as des résultats, tu passes aux frais d'installation plus un montant par mois. C'est ce qu'a fait Yannis : 2 000€ d'installation, puis 150€ par rendez-vous."]),
+ ("Combien ça coûte ?", ["Plusieurs milliers d'euros. La fourchette est écrite dans le formulaire, avant que tu confirmes ton créneau. Le montant exact, je te le donne en appel, quand je connais ta situation.", f"Si ça te met dans le rouge, ne postule pas. <a class=\"lien\" href=\"{GUIDE}faq-prix\">Le guide est gratuit</a>, mes vidéos aussi."]),
+ ("C'est quoi la garantie ?", ["Ton contrat fixe un montant à ajouter à tes revenus. Si t'as appliqué le plan et que t'y es pas à la fin, je continue à t'accompagner gratuitement jusqu'à ce que ce soit le cas. Pas de « satisfait ou remboursé » : ça attire le pire type de client."]),
+ ("Ça prend combien de temps par semaine ?", ["2 heures par jour, du lundi au samedi, c'est le minimum. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats."]),
+ ("Quand est-ce que je signe mon premier client ?", ["Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j'ai mis 5-6 mois. Un message que t'envoies aujourd'hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d'une semaine."]),
+ ("Le marché est pas déjà saturé ?", ["De gens qui « font de l'IA », oui. Chaque mois une avalanche de nouveaux experts débarque avec la même offre.", "De gens qui disent à un installateur solaire « je te ramène 15 demandes de devis par mois, tu paies au résultat » ? Beaucoup moins. C'est pour ça qu'on commence par la niche et l'offre."]),
+ ("C'est quoi la différence avec une formation ?", ["Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence ensemble : on choisit, on écrit, on envoie, on réécoute, on corrige."]),
+ ("J'ai déjà une agence. Qu'est-ce que ça change ?", ["On garde tes clients. On change ce que tu vends et ta façon d'en trouver. Rayane et Julien vendaient à un restaurant, un escape game et un magasin. Ils n'ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois."]),
+ ("Je peux le faire depuis quel pays ?", ["N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes clients peuvent être en France, en Belgique, en Suisse, au Canada, au Maroc, ou aux États-Unis si tu parles anglais."]),
+]
+
+PIED = f'''<footer class="pied"><div class="d"><div class="co"><div><a class="logo" href="/" aria-label="Scaling Lab', accueil">{LOGO}</a><p class="note" style="margin-top:14px">par Abdé Chan</p></div>
+<div><h3>Scaling Lab'</h3><ul><li><a href="/#vendre">Ce que tu vends</a></li><li><a href="/#why">Ce que t'as exactement</a></li><li><a href="/resultats">Résultats des élèves</a></li><li><a href="/#apply">Postuler</a></li></ul></div>
+<div><h3>Gratuit</h3><ul><li><a href="{GUIDE}pied">Le guide IA</a></li><li><a href="/agences/">24 articles</a></li><li><a href="https://www.youtube.com/@abdechan" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+<div><h3>Me suivre</h3><ul><li><a href="https://www.instagram.com/its.abdechan/" target="_blank" rel="noopener">@its.abdechan</a></li><li><a href="/confidentialite">Confidentialité</a></li></ul></div></div>
+<div class="bas"><p class="note">Les résultats cités sont ceux de ces personnes, à un moment donné. Ils dépendent de leur travail et de leur marché, et ne sont pas une promesse de revenu.</p><p class="note">© 2026 Scaling Lab', édité par AC Scaling Ltd</p></div></div></footer>'''
 
 M = lambda f, qui, txt, w, h: (f, qui, txt, w, h)
 MUR = [[
@@ -119,41 +115,11 @@ MUR = [[
 ]]
 EXTRA = [('st', 'r11-08', 'Yannis', '', "Un devis signé à 6 000 € + 350 € par mois, en moins d'un mois d'accompagnement."), ('st', 'r12-01', 'Simon', '', "Parti de zéro. Son premier client à 3 000 €, après 5 semaines d'accompagnement."), ('st', 'r11-05', 'Rayane et Julien', '', "Un client existant prend une offre à 30 000 € par an : 150 demandes de chantier et le système IA qui les trie."), ('st', 'r10-07', 'Arnaud', '', "Deux clients validés le même jour, 680 € et 1 190 €, le second engagé sur 3 mois. Avant, il vendait des sites web."), ('st', 'r12-04', 'Thomas', '', "900 000 vues en 10 jours sur des vidéos pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale).")]
 
-RAIL = [
- ('mouton', 960, 1280, "Abdé accroupi dans un pré, la main sur la tête d'un mouton", "Un mouton. Il écoute très bien."),
- ('avion', 960, 1280, "Abdé dans un avion de ligne, coussin de voyage autour du cou", "Le jet privé. (Avec 300 autres personnes.)"),
- ('soir', 960, 1275, "Abdé travaille le soir, seul à une grande table", "Le bureau, la plupart des jours."),
- ('islande', 960, 1280, "Abdé au téléphone, traversant un ruisseau sur une passerelle en bois", "Le bureau, les autres jours."),
- ('cabane', 960, 1280, "Abdé travaille dans une cabane en bois, une prairie derrière la fenêtre", "Open space."),
- ('nuit', 960, 1440, "Abdé en visio le soir, le visage éclairé par l'écran", "Mes clients sont aux États-Unis. Mes soirées aussi."),
- ('salon', 960, 1437, "Abdé penché sur son ordinateur, dans un fauteuil, devant une cheminée", "Trois personnes dans l'agence. Voilà la première."),
-]
-
-GUIDE = 'https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content='
-FAQ = [
- ("Combien ça coûte ?", ["Plusieurs milliers d'euros. La fourchette est écrite dans le formulaire de réservation, avant que tu confirmes. Le montant exact dépend de ta situation, je te le donne pendant l'appel.", f"Si ça te met dans le rouge, ne postule pas. <a class=\"lien\" href=\"{GUIDE}faq-prix\">Le guide est gratuit</a> et toutes mes vidéos aussi."]),
- ("Et si ça ne marche pas ?", ["Il y a ton travail, ton marché et tes heures là-dedans : rien n'est automatique. Ma garantie porte sur mon travail à moi. Si tu appliques le plan et que l'objectif écrit dans ton contrat n'est pas atteint à la fin, je continue à t'accompagner gratuitement.", "Lis les conditions avant de signer, et pose-moi la question en appel."]),
- ("Il y a d'autres frais ?", ["Oui : ton abonnement Claude, parce que Claude Code en a besoin, et un ou deux outils selon ta façon de trouver des clients. Le logiciel de suivi est inclus. La publicité de ton client, c'est ton client qui la paie."]),
- ("Il faut savoir coder ?", ["Non. Claude Code, une IA, écrit le programme à partir de ce que tu lui décris en français, et tu pars des systèmes déjà construits pour mon agence. Kaim, un élève qui n'avait aucun business avant, a fait monter son premier système par un freelance pour 90 $."]),
- ("Combien de temps avant un premier client ?", ["Yannis a signé en moins d'un mois, Simon après 5 semaines. Moi, il m'a fallu près de 3 mois. Aux taux de débutant, compte environ 240 messages par client signé. Et un message rapporte souvent 2 à 4 semaines après être parti."]),
- ("Tout le monde fait de l'IA. Le marché n'est pas déjà plein ?", ["De gens qui « font de l'IA », oui. Ils vendent presque tous un outil.", "Côté patrons, 7 petites entreprises sur 100 ont vraiment organisé l'IA dans leur activité. C'est pour ça qu'on choisit un métier précis et un résultat chiffré : « 15 demandes de devis par mois pour les poseurs de bornes de recharge », un patron comprend tout de suite. « Je fais de l'IA », non."]),
- ("Quels métiers viser ?", ["Ceux où un seul client rapporte beaucoup, avec de bonnes marges : rénovation haut de gamme, panneaux solaires, cuisines, paysagistes, immobilier, experts-comptables, industriels. On évite les commerces qui n'ont pas de quoi te payer."]),
- ("C'est quoi la différence avec une formation ?", ["Mes formations sont déjà gratuites sur ma chaîne YouTube. Ici, on construit ton agence ensemble : on choisit ton métier, on écrit ton offre, on monte ton système, on réécoute tes rendez-vous. Et c'est moi au bout du fil."]),
- ("Je peux le faire seul, à côté de mes études ou de mon travail ?", ["Oui. Tu peux démarrer seul, et Louis était encore étudiant quand il a commencé. Il te faut 2 heures par jour, du lundi au samedi. Si tu as un salaire, garde-le tant que ton agence ne le remplace pas."]),
- ("Ça marche depuis quel pays ?", ["Tout se fait en visio et par messages. Il te faut une bonne connexion et des clients que tu peux appeler : France, Belgique, Suisse, Luxembourg, Canada, Maroc, ou les États-Unis si tu parles anglais."]),
-]
-
-PIED = f'''<footer class="pied f-encre"><div class="dans"><div class="cols">
-<div><a class="logo" href="/" aria-label="Scaling Lab', accueil">{LOGO}</a></div>
-<div><h3>Le Scaling Lab'</h3><ul><li><a href="/#opportunite">L'opportunité</a></li><li><a href="/#accompagnement">L'accompagnement</a></li><li><a href="/resultats">Résultats des élèves</a></li><li><a href="/#apply">Postuler</a></li></ul></div>
-<div><h3>Gratuit</h3><ul><li><a href="{GUIDE}pied">Guide : quoi vendre, à qui</a></li><li><a href="/agences/">24 articles pour agences IA</a></li><li><a href="https://www.youtube.com/@abdechan" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/its.abdechan/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
-<div><h3>À savoir</h3><ul><li><a href="/confidentialite">Confidentialité</a></li></ul></div></div>
-<div class="fine"><p class="note">Les résultats cités sont ceux de ces personnes, à un moment donné. Ils dépendent de leur travail, de leur marché et de leur point de départ, et ne sont pas une promesse de revenu.</p><p class="note">© 2026 Scaling Lab', Abdé Chan</p></div></div></footer>'''
-
 def donnees_structurees(faq):
     S = 'https://lescalinglab.com/'; P = S + '#abdechan'; O = S + '#organization'
     vids = [("YzsNBmc2vDE", "La présentation du Scaling Lab'", "Abdé Chan présente son accompagnement individuel pour agences IA.", "2026-03-20", "PT13M52S"),
      ("f5lM0ymB2SQ", "Interview de Rayane et Julien", "Leur agence pour entreprises de rénovation : plus de 70 000 € de contrats signés en un mois.", "2026-10-15", "PT34M33S"),
+     ("E4vwqmR9ooo", "Interview d'Abdou", "Son agence pour experts-comptables au Canada.", "2025-01-23", "PT20M50S"),
      ("R5c1iT4V_Ts", "Interview de Louis", "Son agence pour centres d'épilation : plus de 58 000 € en deux mois.", "2025-03-02", "PT52M23S"),
      ("7G31z3wOkSY", "Interview de Dylan", "Son agence pour cliniques esthétiques : environ 10 000 € encaissés par mois.", "2025-08-31", "PT25M2S"),
      ("RnQPJ1ECUB4", "Interview d'Arthur et Matys", "Leur agence YouTube : d'environ 1 000 € à 9 800 € sur un mois, en 3 mois et demi.", "2025-05-18", "PT29M59S"),
@@ -162,6 +128,6 @@ def donnees_structurees(faq):
      {"@type": "WebSite", "@id": S+"#website", "url": S, "name": "Scaling Lab'", "alternateName": ["Le Scaling Lab", "Scaling Lab"], "inLanguage": "fr", "publisher": {"@id": O}},
      {"@type": "Person", "@id": P, "name": "Abdé Chan", "url": S, "jobTitle": "Fondateur du Scaling Lab', dirigeant d'une agence IA", "image": S+"assets/img/partage.jpg", "sameAs": ["https://www.instagram.com/its.abdechan/", "https://www.youtube.com/@abdechan"], "worksFor": {"@id": O}},
      {"@type": "Organization", "@id": O, "name": "Scaling Lab'", "url": S, "logo": S+"apple-touch-icon.png", "founder": {"@id": P}},
-     {"@type": "Service", "@id": S+"#service", "name": "Accompagnement individuel pour monter une agence IA", "serviceType": "Accompagnement d'entrepreneurs", "provider": {"@id": O}, "description": DESC, "audience": {"@type": "Audience", "audienceType": "Débutants, salariés, freelances et patrons de petites agences francophones"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": S+"#apply"}},
+     {"@type": "Service", "@id": S+"#service", "name": "Scaling Lab', accompagnement 1-1 pour monter une agence IA", "serviceType": "Accompagnement d'entrepreneurs", "provider": {"@id": O}, "description": DESC, "audience": {"@type": "Audience", "audienceType": "Débutants, salariés, freelances et patrons de petites agences francophones"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": S+"#apply"}},
      {"@type": "FAQPage", "@id": S+"#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]},
      {"@type": "ItemList", "name": "Vidéos du Scaling Lab'", "itemListElement": [{"@type": "ListItem", "position": i+1, "item": {"@type": "VideoObject", "name": n, "description": d, "uploadDate": u, "duration": t, "thumbnailUrl": f"https://i.ytimg.com/vi/{v}/maxresdefault.jpg", "contentUrl": f"https://www.youtube.com/watch?v={v}", "embedUrl": f"https://www.youtube.com/embed/{v}"}} for i, (v, n, d, u, t) in enumerate(vids)]}]}

@@ -1,115 +1,454 @@
 ---
-title: Scaling Lab' : monte ton agence IA avec Abdé Chan
-description: Une agence IA installe chez des entreprises un assistant qui répond à leurs clients et remplit leur agenda. Abdé Chan, qui en dirige une aux États-Unis, t'aide à monter la tienne, en individuel, pendant 6 mois.
+title: Scaling Lab' : lance ton agence IA avec Abdé Chan
+description: L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
 url: https://lescalinglab.com/
 ---
 
-# Monte ton agence IA avec quelqu’un qui en dirige une.
+Accompagnement 1-1 · 6 mois · 4 places par mois
 
-Une agence IA installe chez des entreprises un assistant qui répond à leurs clients et remplit leur agenda. Je t’aide à monter la tienne, en individuel, pendant 6 mois.
+# Lance et scale ton agence IAavec un mec qui a la sienneà 300k€/an et +80% de marges
 
-[Postuler](#apply)[Voir la présentation (14 min)](https://www.youtube.com/watch?v=YzsNBmc2vDE)
+Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
 
-Yannis partait de zéro. Son premier mois avec moi : un devis signé à 6 000 €.
+[Postuler au Scaling Lab’](#apply)[Regarder la présentation](#vsl)
 
-## Plus d’une petite entreprise sur deux a l’outil. Il lui manque le système.
+Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
 
-- Organisée : 7
-- Usage limité : 51
-- Pas d’IA : 42
+- **+723k$**encaissés par ma propre agence
+- **86%**de marge : sur 100€ encaissés, il m’en reste 86
+- **115+**agences accompagnées en 1-1
+- **75+**niches (métiers) testées
 
-**58**
+[Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ 7,3k€ sur un mois**Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ 7,3k€ sur un mois**](#proof)
 
-petites entreprises françaises sur 100 utilisent déjà l’IA.
+Présentation
 
-Souvent, ça donne un onglet ChatGPT ouvert et un mail écrit un peu plus vite.
+## Regarde avant de postuler
 
-**7**
+14 minutes. Je t’explique ce qu’on va construire ensemble, dans quel ordre, et pour qui ce n’est pas fait.
 
-l’ont vraiment organisée dans leur activité.
+[Poser ma candidature](#apply)
 
-Un outil attend qu’on l’ouvre. Prends un plombier : ChatGPT est ouvert au bureau, lui est sous un évier, avec 4 appels manqués. ChatGPT n’en a rappelé aucun. (Personne ne l’a prévenu.)
+Pourquoi maintenant
 
-Ce qui freine les patrons, c’est de trouver à quoi l’IA peut leur servir.
+## La ruée vers l’or de l’IA est entrée dans sa deuxième phase
 
-ont du mal à voir à quoi ça leur servirait
-:   54 %
+Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont compris que ça pouvait leur rapporter. Elles essaient seules, avec un abonnement à 20€ par mois. Et elles bricolent.
 
-disent manquer d’argent
-:   10 %
+**Chez un plombier : 4 appels manqués.** ChatGPT est ouvert sur l’ordinateur et n’en a rappelé aucun.
 
-Quelqu’un doit trouver la réponse, puis l’installer chez eux. C’est le métier d’une agence IA.
+### Sur 100 TPE-PME françaises
 
-Chiffres : [baromètre Bpifrance Le Lab et Rexecode](https://lelab.bpifrance.fr/storage/sites/31/2026/05/2026-05-19-Barometre-TPE-PME-Bpifrance_Rexecode-T2-2026.pdf), avril 2026, 1 128 entreprises de 1 à 249 salariés.
+- **40**utilisent l’IA
+- **17**paient un abonnement, type ChatGPT
+- ***3***ont payé un développement sur mesure
 
-Voilà ton client.
+[Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées.
 
-Il a l’outil. Et rien qui travaille pour lui une fois le magasin fermé.
+Trois ont payé pour un truc construit pour eux. Les 97 autres n’ont encore rien payé de tel. Toi, tu vises ceux qui ont de quoi payer.
 
-## Une demande de devis arrive à 21 h 14. Qui répond ?
+Concrètement, tu vends quoi ?
 
-C’est ça que tu vends : un système qui répond, trie et pose le rendez-vous à la place du patron. Choisis un métier et compare.
+## Personne n’achète de *l’IA*. Ils achètent du temps et de l’argent.
 
-Métier du clientVendeur de cuisinesInstallateur solaireAgence immobilièreCabinet comptable
-ComparerSans systèmeAvec ton système
+Un vendeur de cuisines s’en fout de ton agent vocal (une IA qui répond au téléphone). Il paie pour avoir des rendez-vous dans son agenda, avec des gens prêts à acheter. Voilà le système avec lequel mon agence a fait ses premiers 30 000€ par mois, en le vendant à des agents immobiliers.
 
-Mardi21:22
+14:01
 
-Le rendez-vous est dans l’agenda de Marc. Marc, lui, est à table.
+### Attirer
 
-Avancer dans la soirée
+Julie voit la pub d’un vendeur de cuisines et demande un devis. La pub est faite avec l’IA, en s’inspirant de celles qui marchent déjà dans le métier.
 
-Rejouer la scèneExemple, avec des prénoms fictifs
+14:02
 
-Marc te paie ce rendez-vous 150 €. S’il signe une cliente sur cinq, il t’a versé 750 € pour vendre une cuisine à 15 000 €. (Il ne t’a pas demandé quelle IA tu utilises.)
+### Rappeler
 
-Un de mes élèves facture 150 € par rendez-vous, plus 2 000 € d’installation au départ. La pub est à la charge du patron. Une signature sur cinq est une hypothèse : chaque patron connaît son vrai chiffre, et c’est la première chose que tu lui demandes.
+En moins d’une minute, un assistant IA lui écrit, pose les questions que le patron aurait posées et cale le rendez-vous dans son agenda. Sans ça, le patron rappelle le lendemain. Julie est déjà chez un concurrent.
 
-## Je ne sais pas coder.
+La veille
 
-Je m’appelle Abdé Chan. Mon agence vend exactement ces systèmes à des entreprises américaines, et j’ai séché mes cours de code.
+### Chauffer
 
-Aujourd’hui, une IA (Claude Code) écrit le programme à partir de ce que je lui décris en français. Ce qui demandait des semaines à une équipe prend quelques jours. Le plus dur est ailleurs : choisir à qui tu vends, quoi lui promettre, et aller lui parler.
+Un rappel, l’histoire d’un client satisfait, une réponse au « c’est trop cher ». Résultat : 7 prospects sur 10 se présentent, parfois 8.
 
-J’ai commencé en 2021. Les six premiers mois, j’ai gagné 1 700 € en tout, et j’ai mis 2 000 € de mes stages dans un service qui devait me trouver des clients. Zéro résultat : mon offre était éclatée. En 2026, l’agence a encaissé jusqu’à 35 000 $ par mois, à trois personnes, avec environ 85 % de marge. [Je montre les chiffres dans cette vidéo.](https://www.youtube.com/watch?v=zFNb7SLYqc4)
+Jour J
 
-Regarder la présentation (14 min)
+### Encaisser
 
-### Zéro Lamborghini de location.
+Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il sait le faire, et toi t’as fait 80% du boulot.
 
-Un mouton. Il écoute très bien.
+Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
 
-Le jet privé. (Avec 300 autres personnes.)
+### Et ça se facture combien ? Des vrais contrats, pas des exemples.
 
-Le bureau, la plupart des jours.
+- **15 000$**Moi. Un seul système, facture payée d’un coup.Voir la preuvePreuve : 15 000$
+- **7 000€ + 5 000€**Rayane et Julien, élèves. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
+- **30 000€ / an**Rayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
+- **6 000€ + 350€/mois**Yannis, élève, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
+- **2 000€ + 150€/rdv**Yannis. Des frais d’installation, puis un prix par rendez-vous livré.Voir la preuvePreuve : 2 000€ + 150€/rdv
 
-Le bureau, les autres jours.
+[Je veux vendre ça](#apply)
 
-Open space.
+Le fondateur
 
-Mes clients sont aux États-Unis. Mes soirées aussi.
+## Je m’appelle Abdé Chan.
 
-Trois personnes dans l’agence. Voilà la première.
+J’ai ma propre agence IA sur le marché américain : 723k$ encaissés, 86% de marge, une équipe de trois.
 
-## Ils en parlent mieux que moi.
+J’ai commencé en 2021, étudiant fauché. 1 700€ gagnés en 6 mois. J’ai même claqué 2 000€, sur les 2 500€ de mes stages, dans un service qui devait me trouver des clients. Zéro résultat : mon offre était éclatée.
 
-Cinq interviews filmées, trois heures en tout. « Signé » veut dire que le client s’est engagé, « encaissé » que l’argent est sur le compte.
+Et je ne sais pas coder. J’ai séché mes cours de code. Aujourd’hui, Claude Code (une IA qui code à ta place) construit en quelques jours ce qui prenait des semaines à une équipe.
 
-- **Louis**Agence pour centres d’épilationDe 3 000 à 4 000 € par mois à gérer des publicités, à plus de 58 000 € en deux mois.
-- **Rayane et Julien**Agence pour entreprises de rénovationDe 5 000 à 7 000 € par mois, éparpillés sur plusieurs métiers, à plus de 70 000 € de contrats signés en un seul mois. Meilleur mois encaissé : 21 000 €.
-- **Dylan**Agence pour cliniques esthétiquesDe 2 500 € à environ 10 000 € encaissés par mois, et jusqu’à 17 000 € de contrats signés sur un mois.
-- **Arthur et Matys**Agence YouTube pour coachs et formateursD’environ 1 000 € à 9 800 € sur un mois, en 3 mois et demi.
-- **Arnaud**Agence pour l’habitatPlafonné à 3 000 € par mois pendant plus de 4 ans, avec jusqu’à 20 clients. Plus de 7 300 € sur un mois au moment de l’interview, presque 10 000 € depuis, toute son agence comprise.
+Contrairement à mes concurrents, je fais la grande majorité de mon argent avec le business que je t’apprends.
 
-[*Voir l’interview (52 min)*](https://www.youtube.com/watch?v=R5c1iT4V_Ts)
+[200+ vidéos gratuites](https://www.youtube.com/@abdechan)
 
-> « On a énormément travaillé, on n’a pas compté nos heures. »
+its.abdechan
 
-Louis, à 36:42
+30 000+ abonnés
 
-### Ce qu’ils m’envoient, et que je mets en story.
+[Voir mon Instagram](https://www.instagram.com/its.abdechan/)
 
-Messages Slack et WhatsApp, stories, avis Trustpilot. Touche une capture pour la lire en grand, avec le contexte. Noms de famille et dates masqués.
+« J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers. »
+
+[START HERE](https://www.instagram.com/stories/highlights/18087171866095949/)[Résultats 12](https://www.instagram.com/stories/highlights/17886876819687614/)[Résultats 11](https://www.instagram.com/stories/highlights/18036787787749693/)[Résultats 10](https://www.instagram.com/stories/highlights/18097917187732849/)[Valeur 6](https://www.instagram.com/stories/highlights/18103419902642586/)[Valeur 5](https://www.instagram.com/stories/highlights/18049179398479393/)[Valeur 4](https://www.instagram.com/stories/highlights/18191542855319952/)[Life 3](https://www.instagram.com/stories/highlights/18128041135858720/)
+
+**34 000$ en un mois**Avril 2026. Je montre les chiffres de l’agence à l’écran dans cette vidéo.
+
+**3,2M de vues en 30 jours**Sur Instagram, dont 3,2% seulement grâce à la pub.
+
+Le diagnostic
+
+## Les 4 choses qui tuent ton agence
+
+T’en as au moins une. Et si t’as pas encore commencé, t’es en train de préparer la tienne.
+
+Problème 1
+
+### Tu vends la même chose que tout le monde
+
+Un site, du SEO, des pubs, un chatbot. Ton prospect compare 15 devis et prend le moins cher. (et le moins cher, ce ne sera pas toi.)
+
+*Ce qu’on fait au Scaling Lab’*On choisit un métier qui vend cher, et tu vends un résultat chiffré : **« 15 demandes de devis par mois »**. Zéro fois le mot IA.
+
+Problème 2
+
+### Personne ne te connaît
+
+Tu as un problème de *TRAFIC*. Je répète. Personne, je dis bien PERSONNE, ne te connaît dans ta niche. Si tu résous ça, ton calendrier ne sera plus jamais vide.
+
+*Ce qu’on fait au Scaling Lab’*On installe **deux sources de clients**, l’une après l’autre : prospection, contenu, publicité ou partenariats. Les scripts sont déjà écrits.
+
+Problème 3
+
+### Tes prospects s’évaporent
+
+Il trouve ça « intéressant ». Il va « réfléchir ». Onze jours plus tard il réfléchit toujours. (il a surtout signé avec celui qui a répondu en 4 minutes.)
+
+*Ce qu’on fait au Scaling Lab’*Des relances qui partent toutes seules, et une **prévente** : avant l’appel, il sait déjà qui tu es, qui tu aides, comment, et qui t’as déjà aidé.
+
+Problème 4
+
+### 90% de tes clients viennent du bouche-à-oreille
+
+Alors j’ai une mauvaise nouvelle pour toi : tu n’as pas un business mais une *organisation caritative*. Le jour où tes potes n’ont plus personne à t’envoyer, t’as plus rien.
+
+*Ce qu’on fait au Scaling Lab’*Une machine prévisible. Tu mets 1€ dedans et tu **SAIS** qu’il en ressort 3, 4 ou 10.
+
+Le système
+
+## Le Scaling Lab’ est conçu pour régler ces 4 problèmes
+
+L’ordre compte. Si tu prospectes avec une offre éclatée, tu vas juste te faire ignorer plus vite.
+
+0
+
+### Ta niche et ton offre
+
+Une niche, c’est le métier précis à qui tu vends. On en prend une où un seul client rapporte gros, puis on écrit une offre qu’un patron comprend en une phrase.
+
+1
+
+### Ton système à vendre
+
+Tu ne pars pas d’une page blanche. Je te donne les infrastructures IA que je vends dans mon agence, on les adapte à ton métier.
+
+2
+
+### Tes clients à toi
+
+L’offre, c’est que la moitié du travail. Le reste, c’est que des patrons te voient, te fassent confiance et prennent rendez-vous.
+
+3
+
+### Ta vente et ton organisation
+
+Le closing (faire signer), c’est surcoté quand la prévente est bien faite. On réécoute tes appels, on voit où t’as perdu le prospect, on corrige.
+
+#### Comment on trie une niche
+
+| Métier | Gros panier | Bonnes marges | Assez de boîtes | Verdict |
+| --- | --- | --- | --- | --- |
+| Rénovation haut de gamme | Oui | Oui | Oui | Fonce |
+| Installateurs solaires | Oui | Oui | Oui | Fonce |
+| Experts-comptables | Moyen | Oui | Oui | Fonce |
+| Restaurant de quartier | Non | Non | Oui | Laisse tomber |
+
+Travaille avec les riches d’une niche qui vend un produit CHER.
+
+#### Ce que tu installes chez tes clients
+
+- **La réponse immédiate** : un assistant IA rappelle chaque demande en moins d’une minute, par SMS, WhatsApp ou téléphone, et cale le rendez-vous.
+- **Les appels manqués** : une IA vocale décroche quand le patron est sur un chantier. Chez Kaim, élève : 63 appels récupérés en 2 jours pour un garage.
+- **Les anciens clients** : le système recontacte la base du client et récolte des avis Google. Chez Dylan : plus de 100 avis 5 étoiles en moins de 3 jours.
+- **Le clone du patron** : son visage et sa voix en IA, qui publient des vidéos sans qu’il filme quoi que ce soit.
+
+#### Le chemin d’un inconnu jusqu’à ton agenda
+
+- **Il te découvre**Messages LinkedIn, emails, appels, vidéos, publicité, partenaires.
+- **Il te fait confiance**Un guide gratuit, des vidéos, des emails avec tes résultats.
+- **Il prend rendez-vous**4 questions trient les touristes : son chiffre d’affaires, son problème, s’il a déjà payé pour le régler, ce qui se passe s’il ne fait rien.
+
+On lance une source de clients, puis une deuxième au mois 3. Si l’une s’arrête, t’es pas mort.
+
+#### Ta vente, dans l’ordre
+
+- **Avant** : il a vu qui tu es, qui tu aides et un résultat client.
+- **Pendant** : un script de vente étape par étape, et une réponse prête pour chaque objection.
+- **Après** : le contrat, l’accueil du client, le suivi. Tout est déjà écrit.
+- **Les repères** : avec des inconnus, signer 15% des rendez-vous c’est le minimum viable. 30%, c’est très bon. (celui qui te dit 80% vend à ses potes.)
+
+L’effet boule de neige
+
+## Le cycle infini une fois que c’est lancé
+
+Au début, tu pousses. C’est chiant, ça prend du temps. Et puis les résultats de tes premiers clients vendent à ta place.
+
+1. *1***Plus de gens te connaissent** dans ton métier cible.
+2. *2***Plus de clients signent**, et tu arrêtes ceux qui te bouffent ton temps.
+3. *3***Tu montes tes prix**, parce que t’as des résultats à montrer.
+4. *4***Tu délègues** ce qui te bouffe tes journées.
+5. *5***Tu reviens au 1**, avec plus de temps et plus de preuves.
+
+[Déclencher le cycle](#apply)
+
+Ce que t’as exactement
+
+## Tout ce que tu reçois le jour où tu rejoins
+
+Voilà ce que t’as, ligne par ligne. C’est aussi ce qui est écrit dans ton contrat.
+
+### Moi, en direct
+
+Pas un coach que j’ai sous-payé. Moi.
+
+- **Jusqu’à 9 appels par mois** en visio, de 45 minutes à 1 h 30.
+- **Un Slack privé** : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
+- **Un suivi de tes chiffres.** Si tu traînes, je te tire les oreilles.
+
+**Canal privé · Abdé**Exemple d’échange sur Slack
+
+J’ai du mal à signer en rendez-vous, je sais pas ce qui bloque.
+
+Envoie-moi l’enregistrement de ton dernier rendez-vous. Je te dis exactement où tu perds le prospect et on règle ça.
+
+Et l’objection principale, c’est le prix, le timing ou la confiance ?
+
+La confiance je crois. Je t’envoie ça.
+
+### Ta niche et ton offre
+
+Ce que tu vends, à qui, à quel prix.
+
+- **Un atelier** pour choisir ta niche avec moi.
+- **Ton offre écrite ensemble** : la promesse, le délai, la garantie.
+- **Les modèles** : promesse, livrables, prix, conditions. T’as plus qu’à remplir.
+
+### Ton plan, jour par jour
+
+Tu te lèves, tu sais quoi faire.
+
+- **La feuille de route de 120 jours**, découpée en petites tâches quotidiennes.
+- **Les tableaux de suivi** : messages, rendez-vous, signatures, cash.
+- **Les guides pour déléguer** : qui recruter, dans quel ordre, quoi lui donner.
+
+### De quoi trouver des clients
+
+Les scripts que j’utilise.
+
+- **LinkedIn** : les messages et toutes les relances.
+- **Email et téléphone** : les emails qui ont marché, leurs relances, le script d’appel.
+- **Publicité** : la méthode complète, les ciblages, une bibliothèque d’exemples.
+- **Contenu** : les trames pour tes vidéos, courtes et longues.
+- **Partenaires** : le kit pour que d’autres t’envoient des clients.
+
+Trois des documents que tu reçois.
+
+### De quoi signer
+
+Pour arrêter d’improviser en rendez-vous.
+
+- **Le script de vente**, étape par étape.
+- **Une réponse pour chaque objection** : trop cher, pas le moment, je dois réfléchir.
+- **Le jour où tu recrutes un vendeur** : fiche de poste, grille de notes, formation.
+
+### De quoi livrer sans coder
+
+Le système, et tout ce qu’il y a autour.
+
+- **Les infrastructures IA** à installer chez tes clients, et comment les monter.
+- **GoHighLevel** (le logiciel où tu gères tes clients et les leurs) : comptes illimités, offerts.
+- **Le parcours client** : l’accueil, les rapports, les points réguliers, comment leur vendre la suite.
+
+### La garantie, écrite
+
+Ton contrat fixe un montant à AJOUTER à tes revenus. T’as appliqué le plan et t’y es pas ? Je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas.
+
+### Ce qui n’est pas inclus
+
+- Je ne fais pas le travail à ta place. On le fait ensemble, c’est toi qui envoies les messages et qui tiens les rendez-vous.
+- Tes outils et ta pub restent à ta charge : ton abonnement Claude, les coûts d’envoi des SMS et des appels, et le reste selon ce que tu choisis.
+
+[Postuler au Scaling Lab’](#apply)
+
+La comparaison
+
+## Le Scaling Lab’ contre les autres accompagnements
+
+Les autres
+
+Scaling Lab’
+
+Le format
+
+Un groupe avec 300 personnes aussi perdues que toi.
+
+Du 1-1, du premier au dernier jour. Jamais de groupe.
+
+Ton interlocuteur
+
+Un coach payé à l’heure qui découvre ton business à chaque appel.
+
+Moi. Je connais ton offre, tes chiffres et tes excuses.
+
+Le contenu
+
+40 heures de vidéos à regarder seul après le boulot.
+
+Un plan de 120 jours qu’on ajuste à ta situation.
+
+L’expérience
+
+Il a arrêté de faire de l’agence depuis des années. Ou il n’a jamais commencé.
+
+J’ai toujours mon agence, sur le marché américain.
+
+Trouver des clients
+
+Un seul canal, celui qui marchait pour lui en 2021.
+
+Deux, choisis selon ton métier et ton budget.
+
+Si ça marche pas
+
+« T’as pas assez cru en toi. »
+
+Je continue gratuitement jusqu’à ce que t’y sois. C’est dans le contrat.
+
+Le plan d’action
+
+## 120 jours. De A à Z.
+
+Découpés en petites tâches, jour par jour. En moyenne il faut 100 jours pour que tout soit en place. Le record est à 39.
+
+Mois 1
+
+### Les fondations
+
+- Ta niche et ton offre de départ
+- Ton système IA, prêt à montrer
+- Tes profils et tes scripts
+- Tes premiers messages envoyés
+
+T’as une offre, un prix et une démo. Tu parles déjà à des patrons.
+
+Mois 2
+
+### Les rendez-vous
+
+- Tes appels réécoutés et corrigés
+- Ton premier guide gratuit
+- Tes relances automatiques
+- Objectif : ton premier client signé
+
+Tu sais quoi dire en rendez-vous, et pourquoi on te dit non.
+
+Mois 3
+
+### L’accélération
+
+- Une deuxième source de clients
+- Les mêmes systèmes, livrés plus vite
+- Tes premiers résultats clients à montrer
+- Tes prix qui montent
+
+T’es plus à la merci d’un seul canal.
+
+Mois 4
+
+### Grossir
+
+- Ce qui se répète est automatisé
+- Ta première délégation
+- La pub, avec des preuves derrière
+- Tes chiffres suivis chaque semaine
+
+Tu sais ce que te coûte un client, et ce qu’il te rapporte.
+
+Et les 2 derniers mois, on corrige ce qui coince et on pousse ce qui marche.
+
+Résultats des élèves
+
+## Ils partaient du même endroit que toi
+
+Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Je précise à chaque fois.
+
+- **6**interviews
+- **3 h 20**de vidéo
+- **14**messages
+
+[34:33
+
+### Rayane et Julien
+
+Agence pour entreprises de rénovation
+> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13 dans l’interview
+
+~~6k€~~ à 21k€+encaissés sur leur meilleur mois. Et 70k€+ signés en un seul mois.](https://www.youtube.com/watch?v=f5lM0ymB2SQ)[52:23
+
+### Louis
+
+Centres d’épilation~~4k€/mois~~ à 58k€en 2 mois, les deux additionnés](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
+
+### Dylan
+
+Cliniques esthétiques~~2,5k€~~ à 17k€signés sur un mois, 10k€ encaissés](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
+
+### Abdou
+
+Experts-comptables, au Canada~~0~~ à 15k$canadiens, encaissés sur un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
+
+### Arthur et Matys
+
+YouTube pour entreprises et infopreneurs~~1k€~~ à 9,8k€sur un mois, en 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
+
+### Arnaud
+
+Habitat, après 4-5 ans bloqué~~3k€~~ à 7,3k€sur un mois, au moment de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
+
+## Il pleut au Scaling Lab’
+
+Leurs messages, tels que je les reçois. Touche une capture pour la lire en grand.
 
 - **Yannis.** Parti de zéro. 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi.
 - **Dylan.** 5 clients signés en 3 semaines, à 1 500 € chacun, après avoir changé d’offre.
@@ -129,179 +468,110 @@ Messages Slack et WhatsApp, stories, avis Trustpilot. Touche une capture pour la
 - **Arnaud.** Presque 10 000 € sur le mois, en comptant toute son agence.
 - **Yannis et Simon.** Yannis signe un client venu par recommandation : 2 000 € d’installation, puis 150 € par rendez-vous. Au-dessus, Simon signe un nouveau client à 1 400 €.
 
-Ce sont leurs résultats, avec leur travail et leur marché. Les tiens dépendront des tiens.
+Ils ont pas un cerveau de plus que toi. (Scoop : ils ont dû TRAVAILLER.)
 
-[Voir comment on travaille](#accompagnement)[Lire chaque résultat en détail](https://lescalinglab.com/resultats)
+Ce sont leurs résultats. Les tiens dépendront de ton travail et de ton marché.
 
-## Tu pars d’où ?
+[+ de preuves sur mon Instagram](https://www.instagram.com/its.abdechan/)[Postuler](#apply)
 
-Le point de départ change les 30 premiers jours. Choisis le tien.
+Avant de postuler
 
-Ton point de départ
-Je pars de zéro.
-Je suis salarié ou freelance.
-J’ai déjà une agence.
+## C’est pour toi ? Sois honnête.
 
-On commence par un métier dont les patrons ont de quoi te payer, et une promesse qu’ils comprennent en une phrase. La technique vient après.
+### Le boulot que ça demande, en vrai
 
-1. **Semaine 1**On choisit le métier que tu vises. Tu appelles dix patrons pour leur demander ce qui les bloque.
-2. **Semaine 2**Ton offre, ton prix, et une démonstration du système montée avec Claude Code.
-3. **Semaine 3**Tu écris à 20 à 30 patrons par jour. On corrige tes messages ensemble.
-4. **Semaine 4**Tes premiers rendez-vous de vente. On les réécoute, même les ratés.
+Objectif 5 000€ par mois. Un client te paie 1 500€ par mois, il t’en faut 4. Sur 2 mois, avec des taux de débutant :
 
-Simon sortait de son stage étudiant. Premier client à 3 000 €, après 5 semaines.
+- **975**messages envoyés, soit 23 par jour du lundi au vendredi
+- **39**rendez-vous pris
+- **27**rendez-vous où le patron vient
+- **4**clients signés
 
-Il te faut 2 heures par jour, du lundi au samedi, avant ou après le travail. Si tu ne les as pas, attends de les avoir.
+Des taux de départ, pas des promesses. La pub et les vidéos prennent le relais ensuite.
 
-1. **Semaine 1**On part de ce que tu connais déjà. Ton métier actuel est souvent le meilleur à viser : tu connais ses problèmes de l’intérieur.
-2. **Semaine 2**Ton offre, ton prix, ta démonstration. Le soir, en petites tâches.
-3. **Semaine 3**Tes messages partent avant ta journée de travail. Tu lis les réponses à midi.
-4. **Semaine 4**Tes premiers rendez-vous de vente, calés hors de tes heures de travail. Tu ne démissionnes pas.
+### Postule si
 
-Louis était étudiant. À côté de ses cours, il gérait des publicités pour 3 000 à 4 000 € par mois. Il a monté, avec un associé, une agence pour centres d’épilation.
+- Tu pars de zéro et t’as la dalle.
+- T’as une agence (sites, pubs, réseaux sociaux) et tu plafonnes.
+- Tu peux bloquer 2 heures par jour, du lundi au samedi.
+- T’es prêt à écrire à des patrons qui ne te connaissent pas. Tous les jours.
+- Tu préfères qu’on te dise cash ce qui va pas.
 
-On part de tes clients actuels. On change ce que tu vends et ta façon d’en trouver, pour que le bouche-à-oreille ne décide plus de ton mois.
+### Ne postule pas si
 
-1. **Semaine 1**On trie : quel métier te rapporte le plus, lequel te mange tes soirées.
-2. **Semaine 2**Une seule offre, un résultat chiffré, un prix qui ne dépend plus de tes heures.
-3. **Semaine 3**On la propose d’abord à tes clients actuels. Ils te connaissent déjà.
-4. **Semaine 4**Prospection, vidéos ou publicité : on lance la source de clients qui te manque.
+- T’as besoin que ça paie ton loyer le mois prochain.
+- Payer l’accompagnement te met dans le rouge.
+- Tu cherches un bouton magique ou le dernier outil à la mode.
+- Tu veux apprendre l’IA pour apprendre l’IA. YouTube, c’est gratuit.
+- Tu vas disparaître au bout de 3 semaines.
 
-Rayane et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation. Ici, un client existant passe à 30 000 € par an.
+FAQ
 
-## Six mois avec moi. Ta semaine type.
+## Questions fréquentes
 
-C’est individuel, du début à la fin. Je n’ai pas de coach remplaçant, et il n’y a pas de groupe où tu attends ton tour pour poser ta question.
+Je pars de zéro et je ne sais pas coder. C’est possible ?
 
-**Ton travail, 2 h par jour**Du lundi au vendredi, 25 messages à des patrons (LinkedIn, email, note vocale). Et une chose en plus chaque jour :
+Oui. Yannis n’avait jamais vendu de services à des entreprises, Simon sortait de son stage étudiant, Kaim n’avait aucun business avant. Moi-même je ne sais pas coder.
 
-- **Lundi**
+Claude Code, une IA, écrit le code à partir de ce que tu lui décris en français. Le plus dur est ailleurs : savoir qui aider, quoi leur promettre, et trouver les clients. C’est là-dessus qu’on passe le plus de temps.
 
-  Tu choisis les 125 patrons de la semaine.
-- **Mardi**
+C’est quoi exactement une agence IA ?
 
-  Tu relances ceux de la semaine dernière.
+Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous.
 
-  **Appel avec Abdé**On réécoute ton dernier rendez-vous et on trouve où tu as perdu le client.
-- **Mercredi**
+Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins.
 
-  Tu corriges ce qu’on a vu la veille. Une question ? Tu m’écris.
-- **Jeudi**
+Pourquoi un patron me paierait, moi, qui débute ?
 
-  Tu filmes une réponse à une question qu’un patron t’a posée.
-- **Vendredi**
+Parce qu’au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n’es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie.
 
-  Deux rendez-vous de vente.
-
-  **Appel avec Abdé**On corrige ton offre avec ce que tu viens d’entendre.
-- **Samedi**
-
-  Tu améliores ta démonstration avec Claude Code.
-
-Semaine d’exemple. Les appels durent de 45 minutes à 1 h 30, jusqu’à deux par semaine. 2 heures par jour, c’est le minimum : certains font plus, week-ends compris.
-
-Tu essaies, on corrige, tu recommences. Toute la méthode tient sur ce tableau.
-
-### Le plan tient en 120 jours. Les deux derniers mois servent à corriger et à accélérer.
-
-1. #### Fin du mois 1
-
-   Tu as choisi ton métier, ton offre, ton prix et un système prêt à montrer. Les premiers messages sont partis.
-2. #### Fin du mois 2
-
-   Tu sais quoi dire en rendez-vous, parce qu’on a corrigé tes enregistrements. Tes relances partent toutes seules.
-3. #### Fin du mois 3
-
-   Tu as une deuxième façon de trouver des clients : des vidéos ou de la publicité. Tu installes plus vite, parce que c’est toujours le même système.
-4. #### Fin du mois 4
-
-   Tu ne fais plus tout toi-même. Ce qui se répète est automatisé, et tu sais qui recruter en premier.
-
-### Ce que tu reçois
-
-- **Moi, en direct**Jusqu’à deux appels par semaine et une messagerie privée (Slack) où tu m’écris.
-- **Des systèmes déjà construits**Ceux que je vends dans mon agence. On les adapte à ton métier, tu ne pars pas d’une page blanche.
-- **Un logiciel de suivi clients**Déjà réglé, inclus. Tu y vois qui t’a répondu, qui relancer, qui a signé.
-- **Ton plan, jour par jour**Écrit pour ta situation et découpé en petites tâches.
-- **Une garantie écrite**Tu appliques le plan et l’objectif fixé ensemble n’est pas atteint ? Je continue avec toi gratuitement. L’objectif et les conditions sont écrits dans le contrat.
-
-[Postuler](#apply)
-
-## Ce que ça demande, en vrai.
-
-Tu veux facturer **5 000 €** par mois. Un client te paie **1 500 €** par mois. Il t’en faut **4**. Donc :23 messagespar jour, du lundi au vendredi, pendant **2 mois**
-
-Taux de débutant, pas des promesses : 4 rendez-vous pour 100 messages, 7 patrons sur 10 qui viennent, 15 % qui signent. Pour 4 clients, ça fait 975 messages et 39 rendez-vous pris. Montants facturés, avant impôts, cotisations et logiciels.
-
-### Ne postule pas si…
-
-- tu as besoin que ça paie ton loyer le mois prochain ;
-- payer l’accompagnement te met dans le rouge ;
-- tu ne peux pas bloquer 2 heures par jour, du lundi au samedi ;
-- tu cherches l’outil magique. (Il n’y en a pas, j’ai testé.)
-
-### Postule si…
-
-- tu peux écrire à des patrons tous les jours, même quand tu n’en as pas envie ;
-- tu préfères qu’on te dise ce qui ne va pas ;
-- c’est ta priorité des 6 prochains mois.
-
-[Ça me va, je postule](#apply)
-
-## Questions
-
-Pas prêt à postuler ? [Lis le guide gratuit](https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content=faq) : quoi vendre, à qui, à quel prix. 12 minutes, 6 outils.
+Une fois que t’as des résultats, tu passes aux frais d’installation plus un montant par mois. C’est ce qu’a fait Yannis : 2 000€ d’installation, puis 150€ par rendez-vous.
 
 Combien ça coûte ?
 
-Plusieurs milliers d’euros. La fourchette est écrite dans le formulaire de réservation, avant que tu confirmes. Le montant exact dépend de ta situation, je te le donne pendant l’appel.
+Plusieurs milliers d’euros. La fourchette est écrite dans le formulaire, avant que tu confirmes ton créneau. Le montant exact, je te le donne en appel, quand je connais ta situation.
 
-Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content=faq-prix) et toutes mes vidéos aussi.
+Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content=faq-prix), mes vidéos aussi.
 
-Et si ça ne marche pas ?
+C’est quoi la garantie ?
 
-Il y a ton travail, ton marché et tes heures là-dedans : rien n’est automatique. Ma garantie porte sur mon travail à moi. Si tu appliques le plan et que l’objectif écrit dans ton contrat n’est pas atteint à la fin, je continue à t’accompagner gratuitement.
+Ton contrat fixe un montant à ajouter à tes revenus. Si t’as appliqué le plan et que t’y es pas à la fin, je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas. Pas de « satisfait ou remboursé » : ça attire le pire type de client.
 
-Lis les conditions avant de signer, et pose-moi la question en appel.
+Ça prend combien de temps par semaine ?
 
-Il y a d’autres frais ?
+2 heures par jour, du lundi au samedi, c’est le minimum. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
 
-Oui : ton abonnement Claude, parce que Claude Code en a besoin, et un ou deux outils selon ta façon de trouver des clients. Le logiciel de suivi est inclus. La publicité de ton client, c’est ton client qui la paie.
+Quand est-ce que je signe mon premier client ?
 
-Il faut savoir coder ?
+Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j’ai mis 5-6 mois. Un message que t’envoies aujourd’hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d’une semaine.
 
-Non. Claude Code, une IA, écrit le programme à partir de ce que tu lui décris en français, et tu pars des systèmes déjà construits pour mon agence. Kaim, un élève qui n’avait aucun business avant, a fait monter son premier système par un freelance pour 90 $.
+Le marché est pas déjà saturé ?
 
-Combien de temps avant un premier client ?
+De gens qui « font de l’IA », oui. Chaque mois une avalanche de nouveaux experts débarque avec la même offre.
 
-Yannis a signé en moins d’un mois, Simon après 5 semaines. Moi, il m’a fallu près de 3 mois. Aux taux de débutant, compte environ 240 messages par client signé. Et un message rapporte souvent 2 à 4 semaines après être parti.
-
-Tout le monde fait de l’IA. Le marché n’est pas déjà plein ?
-
-De gens qui « font de l’IA », oui. Ils vendent presque tous un outil.
-
-Côté patrons, 7 petites entreprises sur 100 ont vraiment organisé l’IA dans leur activité. C’est pour ça qu’on choisit un métier précis et un résultat chiffré : « 15 demandes de devis par mois pour les poseurs de bornes de recharge », un patron comprend tout de suite. « Je fais de l’IA », non.
-
-Quels métiers viser ?
-
-Ceux où un seul client rapporte beaucoup, avec de bonnes marges : rénovation haut de gamme, panneaux solaires, cuisines, paysagistes, immobilier, experts-comptables, industriels. On évite les commerces qui n’ont pas de quoi te payer.
+De gens qui disent à un installateur solaire « je te ramène 15 demandes de devis par mois, tu paies au résultat » ? Beaucoup moins. C’est pour ça qu’on commence par la niche et l’offre.
 
 C’est quoi la différence avec une formation ?
 
-Mes formations sont déjà gratuites sur ma chaîne YouTube. Ici, on construit ton agence ensemble : on choisit ton métier, on écrit ton offre, on monte ton système, on réécoute tes rendez-vous. Et c’est moi au bout du fil.
+Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence ensemble : on choisit, on écrit, on envoie, on réécoute, on corrige.
 
-Je peux le faire seul, à côté de mes études ou de mon travail ?
+J’ai déjà une agence. Qu’est-ce que ça change ?
 
-Oui. Tu peux démarrer seul, et Louis était encore étudiant quand il a commencé. Il te faut 2 heures par jour, du lundi au samedi. Si tu as un salaire, garde-le tant que ton agence ne le remplace pas.
+On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayane et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
 
-Ça marche depuis quel pays ?
+Je peux le faire depuis quel pays ?
 
-Tout se fait en visio et par messages. Il te faut une bonne connexion et des clients que tu peux appeler : France, Belgique, Suisse, Luxembourg, Canada, Maroc, ou les États-Unis si tu parles anglais.
+N’importe quel pays francophone. Tout se passe en visio et sur Slack. Tes clients peuvent être en France, en Belgique, en Suisse, au Canada, au Maroc, ou aux États-Unis si tu parles anglais.
 
-## 30 minutes, toi et moi.
+Appel de 30 minutes
 
-1. *1***Tu choisis un créneau** et tu réponds à quelques questions, dont ton budget. La fourchette de prix est écrite dans le formulaire.
-2. *2***Je lis tes réponses.** Viens avec ta situation, tes chiffres si tu en as, et ce que tu as déjà essayé.
-3. *3***On se parle en visio.** Si je ne peux pas t’aider, je te le dis et on s’arrête là.
+## Prends ta part du gâteau
 
-Je prends quatre personnes par mois au maximum, parce que c’est moi qui les suis.
+30 minutes en visio, toi et moi. Je regarde où t’en es, je te dis ce que je ferais à ta place, et on voit si ça vaut le coup de bosser ensemble.
+
+- **Tu choisis un créneau** et tu réponds à quelques questions. La fourchette de prix est écrite dans le formulaire.
+- **On se parle 30 minutes.** Viens avec ta situation et tes chiffres si t’en as.
+- **Si je peux pas t’aider, je te le dis** et on s’arrête là. J’ai aucun intérêt à prendre la mauvaise personne.
+- **Si on bosse ensemble** : tu signes ton contrat, t’as accès au Slack (notre messagerie) et aux documents, et on commence par choisir ta niche.
+
+[@its.abdechan](https://www.instagram.com/its.abdechan/)

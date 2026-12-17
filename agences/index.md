@@ -6,7 +6,7 @@ url: https://lescalinglab.com/agences/
 
 [Accueil](https://lescalinglab.com/) / Articles
 
-# 24 articles, gratuits.
+# 24 articles, gratuits
 
 Une question par article, dans l’ordre où elles arrivent. Tu préfères tout lire d’un coup ? [Prends le guide](https://scalinglab-guide-ia.vercel.app/?utm_source=lescalinglab&utm_medium=site&utm_content=articles).
 

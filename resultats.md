@@ -1,110 +1,101 @@
 ---
 title: Résultats des élèves | Scaling Lab'
-description: Cinq interviews filmées et les messages envoyés par les élèves d'Abdé Chan : point de départ, résultat, et nature exacte de chaque chiffre (signé, encaissé, chiffre d'affaires).
+description: Six interviews filmées et les messages envoyés par les élèves d'Abdé Chan : point de départ, résultat, et nature exacte de chaque chiffre (signé, encaissé, chiffre d'affaires).
 url: https://lescalinglab.com/resultats
 ---
 
 [Accueil](https://lescalinglab.com/) / Résultats
 
-# Les résultats, avec le détail.
+# Les résultats, avec le détail
 
 « Signé » veut dire que le client s’est engagé, « encaissé » que l’argent est sur le compte. Chaque chiffre vient d’une interview filmée ou d’un message que tu peux lire ici.
 
 ## Rayane et Julien
 
-Agence pour entreprises de rénovation
+Agence pour entreprises de rénovation · interview de 34:33
 
 Qui
-:   Deux associés, une agence de publicité éparpillée entre un restaurant, un escape game et un magasin.
+:   Deux associés, une agence de pub éparpillée entre un restaurant, un escape game et un magasin.
 
 Avant
-:   Entre 5 000 et 7 000 € par mois.
+:   Entre 5 000 et 7 000€ par mois.
 
 Après
-:   Ils ne gardent que la rénovation et vendent un seul système. Plus de 70 000 € de contrats signés en un mois, et plus de 21 000 € encaissés sur leur meilleur mois. Entrés en septembre 2025, interview en octobre 2026.
+:   Ils n’ont gardé que la rénovation et vendent un seul système. Plus de 70 000€ de contrats signés en un mois, plus de 21 000€ encaissés sur leur meilleur mois. Arrivés en septembre 2025, interview en octobre 2026.
 
-> « C’est presque plus des calls [appels] de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
-> Rayane, à 4:13
-
-[Voir l’interview (34 min)](https://www.youtube.com/watch?v=f5lM0ymB2SQ)
+> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
+> Rayane, à 4:13 dans l’interview
 
 ## Louis
 
-Agence pour centres d’épilation
+Centres d’épilation · interview de 52:23
 
 Qui
-:   Étudiant, il gérait des campagnes de publicité pour d’autres.
+:   Étudiant, il gérait des pubs pour d’autres.
 
 Avant
-:   Entre 3 000 et 4 000 € par mois.
+:   Entre 3 000 et 4 000€ par mois.
 
 Après
-:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000 € générés en deux mois (les deux mois additionnés, pas chaque mois).
-
-> « On a énormément travaillé, on n’a pas compté nos heures. »
-> Louis, à 36:42
-
-[Voir l’interview (52 min)](https://www.youtube.com/watch?v=R5c1iT4V_Ts)
+:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois (les deux additionnés, pas chaque mois).
 
 ## Dylan
 
-Agence pour cliniques esthétiques
+Cliniques esthétiques · interview de 25:02
 
 Qui
 :   Son agence IA tournait, sans décoller.
 
 Avant
-:   Environ 2 500 € par mois.
+:   Environ 2 500€ par mois.
 
 Après
-:   Il se concentre sur les cliniques esthétiques. Environ 10 000 € encaissés par mois, et jusqu’à 17 000 € de contrats signés sur un mois. Interview 8 mois après son arrivée.
+:   Il s’est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu’à 17 000€ signés sur un mois. Interview 8 mois après son arrivée.
 
-> « J’ai des clients tous les mois et j’ai plus cette charge mentale de me dire : le mois prochain, comment ça va se passer ? »
-> Dylan, à 12:40
+## Abdou
 
-[Voir l’interview (25 min)](https://www.youtube.com/watch?v=7G31z3wOkSY)
+Experts-comptables, au Canada · interview de 20:50
+
+Qui
+:   24 ans, ancien informaticien. Son agence vend à des experts-comptables, au Canada.
+
+Avant
+:   Zéro.
+
+Après
+:   15 000 dollars canadiens encaissés sur un mois, d’après son interview de janvier 2025.
 
 ## Arthur et Matys
 
-Agence YouTube pour coachs et formateurs
+YouTube pour entreprises et infopreneurs · interview de 29:59
 
 Qui
-:   Deux associés qui aident des coachs et des formateurs à trouver des clients avec YouTube.
+:   Deux associés qui ramènent des clients à des coachs et des formateurs avec YouTube.
 
 Avant
-:   Environ 1 000 € par mois.
+:   Environ 1 000€ par mois.
 
 Après
-:   9 800 € sur un mois, au bout de 3 mois et demi. Un seul mois, pas encore stabilisé au moment de l’interview : ils le disent eux-mêmes.
-
-> « C’est dur déjà de tout mettre en place, ça prend du temps. »
-> Arthur et Matys, à 22:21
-
-[Voir l’interview (30 min)](https://www.youtube.com/watch?v=RnQPJ1ECUB4)
+:   9 800€ sur un mois, au bout de 3 mois et demi. Un seul mois, pas encore stabilisé à l’époque : ils le disent eux-mêmes.
 
 ## Arnaud
 
-Agence pour l’habitat
+Habitat, après 4-5 ans bloqué · interview de 38:04
 
 Qui
 :   Une agence de réseaux sociaux, jusqu’à 20 clients à petit prix.
 
 Avant
-:   Bloqué autour de 3 000 € par mois pendant plus de 4 ans.
+:   Bloqué autour de 3 000€ par mois pendant plus de 4 ans.
 
 Après
-:   Il change d’offre et se concentre sur l’habitat. Plus de 7 300 € sur un mois au moment de l’interview, presque 10 000 € depuis, toute son agence comprise.
-
-> « Tu es très disponible par le Slack, tu es très disponible en one to one deux fois par semaine. »
-> Arnaud, à 36:21
-
-[Voir l’interview (38 min)](https://www.youtube.com/watch?v=01uFZGnZreQ)
+:   Il a changé d’offre et s’est concentré sur l’habitat. Plus de 7 300€ sur un mois au moment de l’interview, presque 10 000€ depuis, toute son agence comprise.
 
 Ce sont leurs résultats, avec leur travail et leur marché. Les tiens dépendront des tiens.
 
-[Postuler](https://lescalinglab.com/#apply)
+[Postuler au Scaling Lab’](https://lescalinglab.com/#apply)
 
-## Leurs messages, en entier.
+## Il pleut au Scaling Lab’
 
 **Yannis.** Parti de zéro. 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi.
 

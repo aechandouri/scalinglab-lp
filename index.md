@@ -575,27 +575,46 @@ Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. 
 Agence pour entreprises de rénovation
 > « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13 dans l’interview
 
+> « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »Julien, à 28:42
+
+> « Combien de personnes auraient continué d’ouvrir les visios jusqu’à deux fois par semaine (…) ? Franchement, je pense quasiment personne. »Un an après leur arrivée, à 31:07
+
 ~~6k€~~ à 21k€+encaissés sur leur meilleur mois. Et 70k€+ signés en un seul mois.](https://www.youtube.com/watch?v=f5lM0ymB2SQ)[52:23
 
 ### Louis
 
-Centres d’épilation~~4k€/mois~~ à 58k€en 2 mois, les deux additionnés](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
+Centres d’épilation
+> « Maintenant, les gens arrivent dans nos calls en disant : on a déjà entendu parler de vous, on nous a dit qu’il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »Louis, à 31:19 dans l’interview
+
+~~4k€/mois~~ à 58k€en 2 mois, les deux additionnés](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
 
 ### Dylan
 
-Cliniques esthétiques~~2,5k€~~ à 17k€signés sur un mois, 10k€ encaissés](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
+Cliniques esthétiques
+> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur qui a fait que je me suis dit : OK, il faut que j’axe mon message sur une seule problématique. »Dylan, à 4:03 dans l’interview
+
+~~2,5k€~~ à 17k€signés sur un mois, 10k€ encaissés](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
 
 ### Abdou
 
-Experts-comptables, au Canada~~0~~ à 15k$canadiens, encaissés sur un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
+Experts-comptables, au Canada
+> « J’ai un client qui est à Montréal, juste à côté de moi. (…) Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »Abdou, à 9:05 dans l’interview
+
+~~0~~ à 15k$canadiens, encaissés sur un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
 
 ### Arthur et Matys
 
-YouTube pour entreprises et infopreneurs~~1k€~~ à 9,8k€sur un mois, en 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
+YouTube pour entreprises et infopreneurs
+> « Si t’as compris 10% de ce qu’il a dit, c’est bien. Si t’arrives à appliquer 5%, tu vois déjà des résultats. »À propos de mes appels, à 27:55
+
+~~1k€~~ à 9,8k€sur un mois, en 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
 
 ### Arnaud
 
-Habitat, après 4-5 ans bloqué~~3k€~~ à 10k€+par mois. Il était à 7,3k€ le jour de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
+Habitat, après 4-5 ans bloqué
+> « En termes d’accompagnement, c’est vraiment hyper stylé. T’es très disponible par le Slack, t’es très disponible en one to one deux fois par semaine. »Arnaud, à 36:14 dans l’interview
+
+~~3k€~~ à 10k€+par mois. Il était à 7,3k€ le jour de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
 ## Il pleut au Scaling Lab’
 

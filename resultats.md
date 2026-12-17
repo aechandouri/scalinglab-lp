@@ -26,6 +26,12 @@ Après
 > « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
 > Rayane, à 4:13 dans l’interview
 
+> « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »
+> Julien, à 28:42
+
+> « Combien de personnes auraient continué d’ouvrir les visios jusqu’à deux fois par semaine (…) ? Franchement, je pense quasiment personne. »
+> Un an après leur arrivée, à 31:07
+
 ## Louis
 
 Centres d’épilation · interview de 52:23
@@ -38,6 +44,9 @@ Avant
 
 Après
 :   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois (les deux additionnés, pas chaque mois).
+
+> « Maintenant, les gens arrivent dans nos calls en disant : on a déjà entendu parler de vous, on nous a dit qu’il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »
+> Louis, à 31:19 dans l’interview
 
 ## Dylan
 
@@ -52,6 +61,9 @@ Avant
 Après
 :   Il s’est concentré sur les cliniques esthétiques. Environ 10 000€ encaissés par mois, et jusqu’à 17 000€ signés sur un mois. Interview 8 mois après son arrivée.
 
+> « Quand on s’est rencontrés, ça a été un peu l’élément déclencheur qui a fait que je me suis dit : OK, il faut que j’axe mon message sur une seule problématique. »
+> Dylan, à 4:03 dans l’interview
+
 ## Abdou
 
 Experts-comptables, au Canada · interview de 20:50
@@ -64,6 +76,9 @@ Avant
 
 Après
 :   15 000 dollars canadiens encaissés sur un mois, d’après son interview de janvier 2025.
+
+> « J’ai un client qui est à Montréal, juste à côté de moi. (…) Il est passé d’un rendez-vous par semaine à 9, donc ça marche très bien. »
+> Abdou, à 9:05 dans l’interview
 
 ## Arthur et Matys
 
@@ -78,6 +93,9 @@ Avant
 Après
 :   9 800€ sur un mois, au bout de 3 mois et demi. Un seul mois, pas encore stabilisé à l’époque : ils le disent eux-mêmes.
 
+> « Si t’as compris 10% de ce qu’il a dit, c’est bien. Si t’arrives à appliquer 5%, tu vois déjà des résultats. »
+> À propos de mes appels, à 27:55
+
 ## Arnaud
 
 Habitat, après 4-5 ans bloqué · interview de 38:04
@@ -89,7 +107,10 @@ Avant
 :   Bloqué autour de 3 000€ par mois pendant plus de 4 ans.
 
 Après
-:   Il a changé d’offre et s’est concentré sur l’habitat. Plus de 7 300€ sur un mois au moment de l’interview, presque 10 000€ depuis, toute son agence comprise.
+:   Il a changé d’offre et s’est concentré sur l’habitat. Plus de 7 300€ sur un mois au moment de l’interview. Depuis, il a passé la barre des 10 000€ par mois.
+
+> « En termes d’accompagnement, c’est vraiment hyper stylé. T’es très disponible par le Slack, t’es très disponible en one to one deux fois par semaine. »
+> Arnaud, à 36:14 dans l’interview
 
 Ce sont leurs résultats, avec leur travail et leur marché. Les tiens dépendront des tiens.
 

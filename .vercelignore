@@ -86,3 +86,4 @@ build
 /fonts
 /indexnow_*.json
 /title-desktop.png
+!/apple-touch-icon.png

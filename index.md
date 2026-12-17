@@ -411,7 +411,7 @@ Résultats des élèves
 
 ## Ils partaient du même endroit que toi
 
-Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Je précise à chaque fois.
+Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Ne confonds pas les deux.
 
 - **6**interviews
 - **3 h 20**de vidéo

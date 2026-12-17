@@ -54,7 +54,7 @@ def livrable(i, t, p, l, c):
     corps = f'<div class="in4"><div>{tete}</div>{CHAT if "chat" in c else DOCS}</div>' if c[:2] == 'x4' else tete
     return f'<div class="carte rv {c}">{corps}</div>'
 livr = ''.join(livrable(*x) for x in LIVRABLES)
-vs = ''.join(f'<div><p>{a}</p><p>{b}</p><p>{c}</p></div>' for a, b, c in VS)
+vs = ''.join(f'<div><p>{a}</p><p><span>{b}</span></p><p><span>{c}</span></p></div>' for a, b, c in VS)
 plan = ''.join(f'<article class="carte rv"><span class="n">{m}</span><h3>{t}</h3>{lst(l, OK)}<p class="fin">{f}</p></article>' for m, t, l, f in PLAN)
 def interview(i, d):
     gd = i == 0; w = 1180 if gd else 760

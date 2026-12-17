@@ -19,7 +19,7 @@ Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, com
 - **115+**agences accompagnées en 1-1
 - **75+**niches (métiers) testées
 
-[Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**](#proof)
+[Rayan et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**Rayan et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**](#proof)
 
 Présentation
 
@@ -133,8 +133,8 @@ Exemple fictif.
 Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenaires du Scaling Lab’.
 
 - **15 000$**Moi. Un seul système, facture payée d’un coup.Voir la preuvePreuve : 15 000$
-- **7 000€ + 5 000€**Rayane et Julien. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
-- **30 000€ / an**Rayane et Julien. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
+- **7 000€ + 5 000€**Rayan et Julien. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
+- **30 000€ / an**Rayan et Julien. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
 - **6 000€ + 350€/mois**Yannis, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
 - **2 000€ + 150€/rdv**Yannis. Des frais d’installation, puis un prix par rendez-vous livré.Voir la preuvePreuve : 2 000€ + 150€/rdv
 
@@ -560,10 +560,10 @@ Les partenaires du Scaling Lab’
 
 [34:33
 
-### Rayane et Julien
+### Rayan et Julien
 
 Agence pour entreprises de rénovation
-> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13
+> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayan, à 4:13
 
 > « Ça m’a vraiment ouvert les yeux, et ça m’a fait gagner beaucoup de temps. »Julien, à 28:42
 
@@ -614,7 +614,7 @@ Touche une capture pour la lire en grand.
 - **Dylan.** 5 clients signés en 3 semaines, à 1 500 € chacun, après avoir changé d’offre.
 
   **Anthony.** Son deuxième contrat signé. Il travaille avec des installateurs de panneaux solaires.
-- **Rayane et Julien.** Deux clients signés, 7 000 € et 5 000 € payés d’avance, avec une garantie de 80 et 60 demandes de chantier.
+- **Rayan et Julien.** Deux clients signés, 7 000 € et 5 000 € payés d’avance, avec une garantie de 80 et 60 demandes de chantier.
 - **Max.** De 0 à 7 000 € par mois en 4 mois, dans son avis Trustpilot. « Vous allez devoir travailler. »
 - **Fodé.** Un premier paiement de 1 000 € reçu et un deuxième client signé à 2 000 € la veille, trouvés avec LinkedIn.
 - **Felix.** Son agence est passée au-dessus de 20 000 €, après plus de 2 ans bloquée sous 10 000 €, dans son avis Trustpilot.
@@ -687,7 +687,7 @@ Une fois que t’as des résultats, tu passes aux frais d’installation plus un
 
 Combien ça coûte ?
 
-Plusieurs milliers d’euros. La fourchette est écrite dans le formulaire, avant que tu confirmes ton créneau. Le montant exact, je te le donne en appel, quand je connais ta situation.
+Entre 4 000 et 7 000€ pour les 6 mois. Le montant exact, je te le donne en appel, quand je connais ta situation. [Ce que ça comprend, et ce qui reste à ta charge](https://lescalinglab.com/programme-et-prix).
 
 Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://lescalinglab.com/guide), mes vidéos aussi.
 
@@ -701,13 +701,13 @@ Ton contrat fixe un montant à ajouter à tes revenus. Si t’as appliqué le pl
 
 Quand est-ce que je signe mon premier client ?
 
-Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j’ai mis 5-6 mois. Un message que t’envoies aujourd’hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d’une semaine.
+Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j’ai mis 5-6 mois. Un message que t’envoies aujourd’hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d’une semaine. [Combien gagne vraiment une agence IA](/agences/combien-gagne-une-agence-ia/).
 
 Le marché est pas déjà saturé ?
 
 De gens qui « font de l’IA », oui. Chaque mois une avalanche de nouveaux experts débarque avec la même offre.
 
-De gens qui disent à un installateur solaire « je te ramène 15 demandes de devis par mois, tu paies au résultat » ? Beaucoup moins. C’est pour ça qu’on commence par la niche et l’offre.
+De gens qui disent à un installateur solaire « je te ramène 15 demandes de devis par mois, tu paies au résultat » ? Beaucoup moins. C’est pour ça qu’on commence par la niche et l’offre. [Ce que j’en pense en détail](/agences/agence-ia-saturee-ou-arnaque/).
 
 C’est quoi la différence avec une formation ?
 
@@ -715,7 +715,7 @@ Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence en
 
 J’ai déjà une agence. Qu’est-ce que ça change ?
 
-On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayane et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
+On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
 
 Je peux le faire depuis quel pays ?
 

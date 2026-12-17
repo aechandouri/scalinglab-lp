@@ -4,7 +4,7 @@ from pathlib import Path
 sys.argv = [sys.argv[0]] + sys.argv[1:]
 R = Path(__file__).resolve().parent.parent; B = R/'build'
 src = (B/'build.py').read_text(encoding='utf-8'); exec(src[src.index('NB, NNB'):src.index('lst = lambda')], globals())
-CSS_NOM = 'pages-v3.css'
+CSS_NOM = 'pages-v4.css'
 css = re.sub(r'/\*.*?\*/', '', (B/'style.css').read_text(encoding='utf-8')+(B/'pages.css').read_text(encoding='utf-8'), flags=re.S); (R/'assets'/CSS_NOM).write_text(re.sub(r'\n+', '', css), encoding='utf-8')
 FLECHE = PLAY
 def typographie(s):
@@ -12,8 +12,9 @@ def typographie(s):
     for m in re.finditer(r'<svg\b.*?</svg>|<[^>]+>', s, flags=re.S):
         out.append(typo(s[i:m.start()])); out.append(m[0]); i = m.end()
     out.append(typo(s[i:])); return ''.join(out)
-ENT = f'''<a class="saut" href="#contenu">Aller au contenu</a><div class="grille-fond" aria-hidden="true"></div><header class="nav"><div class="d"><a class="logo" href="/" aria-label="Scaling Lab', accueil">{LOGO}</a><nav aria-label="Navigation principale"><a href="/#vendre">Ce que tu vends</a><a href="/#fondateur">Qui je suis</a><a href="/#why">Ce que t'as</a><a href="/resultats">Résultats</a><a href="/agences/">Articles</a></nav><div class="dr"><a class="btn" href="/#apply">Postuler</a></div></div></header>'''
+ENT = f'''<a class="saut" href="#contenu">Aller au contenu</a><div class="grille-fond" aria-hidden="true"></div><header class="nav"><div class="d"><a class="logo" href="/" aria-label="Scaling Lab', accueil">{LOGO}</a><nav aria-label="Navigation principale"><a href="/abde-chan">Qui je suis</a><a href="/programme-et-prix">Programme et prix</a><a href="/avis">Avis</a><a href="/resultats">Résultats</a><a href="/agences/">Guides</a></nav><div class="dr"><a class="btn" href="/#apply">Postuler</a></div></div></header>'''
 UTM = "<script>(()=>{const q=new URLSearchParams(location.search),c=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];try{const o=JSON.parse(sessionStorage.getItem('utm')||'{}');let n=0;c.forEach(k=>{if(q.get(k)){o[k]=q.get(k).slice(0,120);n=1}});n&&sessionStorage.setItem('utm',JSON.stringify(o))}catch(e){}})()</script>"
+LIRE_V = "<script>document.addEventListener('click',e=>{const a=e.target.closest('a.vid');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&rel=0&hl=fr';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;f.className='vid-l';a.querySelector('.im').replaceWith(f);a.classList.add('lu');a.removeAttribute('data-v');a.addEventListener('click',x=>x.preventDefault())})</script>"
 def page(chemin, titre, desc, corps, ld=None, cls='', robots='index,follow,max-image-preview:large', md=True):
     url = 'https://lescalinglab.com/' + chemin
     t = typographie(f'{ENT}<main id="contenu">{corps}</main>{PIED}')
@@ -24,7 +25,7 @@ def page(chemin, titre, desc, corps, ld=None, cls='', robots='index,follow,max-i
 <meta property="og:type" content="{'article' if 'comment-' in chemin else 'website'}"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Scaling Lab'"><meta property="og:title" content="{html.escape(titre)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="https://lescalinglab.com/assets/v3/partage.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/assets/fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/{CSS_NOM}">
 {'<script type="application/ld+json">'+json.dumps(ld, ensure_ascii=False, separators=(",", ":"))+'</script>' if ld else ''}</head>
-<body class="page {cls}">{t}{UTM}</body></html>
+<body class="page {cls}">{t}{UTM}{LIRE_V if "data-v=" in corps else ""}</body></html>
 '''
     f = R/(chemin + ('index.html' if chemin.endswith('/') else '.html')); f.parent.mkdir(parents=True, exist_ok=True); f.write_text(h, encoding='utf-8')
     if md: miroir(f.with_suffix('.md'), titre, desc, url, corps)
@@ -69,44 +70,62 @@ page('confidentialite', "Confidentialité | Scaling Lab'", "Ce qui arrive à tes
 <h2>Tes droits</h2><p>Tu peux demander à voir, corriger ou effacer ce que j'ai sur toi, ou t'opposer à son utilisation : écris à <a class="lien" href="mailto:abde@qualifiedappointments.io">abde@qualifiedappointments.io</a>. Si ma réponse ne te convient pas, tu peux saisir l'autorité de protection des données de ton pays (la CNIL en France).</p></div></div>''', md=False)
 
 # ---- 404
-page('404', "Page introuvable | Scaling Lab'", "Cette page n'existe pas.", '<div class="lueur-g"><div class="d perdu"><h1>Rien ici.</h1><p class="chapo" style="margin-top:22px">La page a été déplacée ou n\'a jamais existé.</p><div class="act"><a class="btn" href="/">Aller à l\'accueil</a><a class="lien" href="/agences/">Lire les articles</a></div></div></div>', robots='noindex', md=False)
+page('404', "Page introuvable | Scaling Lab'", "Cette page n'existe pas.", '<div class="lueur-g"><div class="d perdu"><h1>Rien ici.</h1><p class="chapo" style="margin-top:22px">La page a été déplacée ou n\'a jamais existé.</p><div class="act"><a class="btn" href="/">Aller à l\'accueil</a><a class="lien" href="/agences/">Lire les guides</a></div></div></div>', robots='noindex', md=False)
 
-# ---- articles
-if len(sys.argv) > 1:
-    A = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); (B/'articles.json').write_text(json.dumps(A, ensure_ascii=False, indent=1), encoding='utf-8')
-else: A = json.loads((B/'articles.json').read_text(encoding='utf-8')) if (B/'articles.json').exists() else {}
-G = [("Commencer", ['decrocher-premier-client', 'choisir-niche', 'creer-offre', 'eviter-erreurs', 'passer-smma', 'construire-credibilite']),
-     ("Trouver des clients", ['generer-trafic', 'prospecter-cold-outreach', 'automatiser-prospection', 'booker-appels-qualifies', 'creer-contenu-b2b', 'creer-landing-page', 'creer-vsl']),
-     ("Vendre", ['closer-appels-vente', 'gerer-objection-prix', 'facturer-plus-fort', 'negocier-contrats', 'garantir-resultats-clients']),
-     ("Livrer et grandir", ['livrer-clients', 'utiliser-gohighlevel', 'reduire-churn', 'upsell-clients', 'piloter-kpis', 'scaler-agence-ia-50k'])]
-trouve = lambda k: next((s for s in A if s.startswith('comment-'+k)), None)
-for s, a in A.items():
-    rel = ''.join(f'<li><a href="/agences/{r}/">{A[r]["h1"]}</a></li>' for r in a['rel'] if r in A and r != s)
-    corps = tete(fil(('Accueil', '/'), ('Articles', '/agences/')), a['h1'], a['intro']) + f'''<div class="d corps"><div class="texte">
-<p class="dit">{a["prob"][0]}</p><ul class="puces">{"".join(f"<li>{x}</li>" for x in a["prob"][1:])}</ul>
-<h2>{a["h2"]}</h2><ol class="etapes">{"".join(f"<li><div><h3>{t}</h3><p>{x}</p></div></li>" for t, x in a["steps"])}</ol>''' + (f'''<h2>En vidéo</h2><div class="videos">{"".join(f'<a href="{u}" target="_blank" rel="noopener">{PLAY}<span>{t}</span></a>' for u, t in a["videos"])}</div>''' if a['videos'] else '') + f'''
-<h2>Questions</h2><div class="faq">{"".join(f"<details class='carte'><summary>{q}{PLUS}</summary><div><p>{r}</p></div></details>" for q, r in a["faq"])}</div></div>
-<aside class="cote"><div class="carte bloc"><h2>Le faire avec moi</h2><p>J'ai ma propre agence IA aux États-Unis et j'aide des francophones à monter la leur, en 1-1, pendant 6 mois.</p><a class="btn" href="/#apply">Postuler</a></div><nav aria-label="À lire ensuite"><h2>À lire ensuite</h2><ul style="margin-top:14px">{rel}</ul></nav></aside></div>'''
-    u = f'/agences/{s}/'
-    page(u[1:], a['title'], a['desc'], corps, {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Articles', '/agences/'), (a['h1'], u)), {"@type": "Article", "headline": a['h1'], "description": a['desc'], "inLanguage": "fr", "dateModified": "2026-12-17", "author": {"@id": "https://lescalinglab.com/#abdechan", "@type": "Person", "name": "Abdé Chan"}, "publisher": {"@type": "Organization", "name": "Scaling Lab'", "url": "https://lescalinglab.com/"}, "mainEntityOfPage": "https://lescalinglab.com"+u}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in a['faq']]}]}, cls='art')
-if A:
-    restants = set(A)
-    blocs = ''
-    for n, ks in G:
-        ss = [trouve(k) for k in ks]; assert all(ss), ks; restants -= set(ss)
-        blocs += f'<section class="groupe"><h2>{n}</h2><ul>' + ''.join(f'<li><a href="/agences/{s}/"><b>{A[s]["h1"]}</b><span>{A[s]["desc"]}</span></a></li>' for s in ss) + '</ul></section>'
-    assert not restants, restants
-    page('agences/', "Articles pour monter une agence IA | Scaling Lab'", "24 articles gratuits pour choisir un métier, construire une offre, trouver des clients, vendre et livrer avec une agence IA.", tete(fil(('Accueil', '/'), ('Articles', '')), '<span class="o">24 articles</span>, gratuits', f'Une question par article, dans l\'ordre où elles arrivent. Tu préfères tout lire d\'un coup ? <a class="lien" href="{GUIDE}">Prends le guide</a>.') + f'<div class="d corps">{blocs}</div>', {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Articles', '/agences/')), {"@type": "CollectionPage", "name": "Articles pour monter une agence IA", "url": "https://lescalinglab.com/agences/", "hasPart": [{"@type": "Article", "headline": A[s]['h1'], "url": f"https://lescalinglab.com/agences/{s}/"} for s in A]}]}, cls='index')
+# ---- pages officielles et dossiers (build/contenu/*.txt)
+sys.path.insert(0, str(B)); import dossiers as D, shutil
+C = {}
+for f in sorted((B/'contenu').glob('*.txt')):
+    d = D.lire(f); assert d['url'] not in C, f; C[d['url']] = d
+ORDRE = ["agences/comment-choisir-niche-agence-ia/", "agences/vendre-ia-artisans/", "agences/offre-et-prix-agence-ia/", "agences/premiers-clients-agence-ia/", "agences/appel-de-vente-agence-ia/", "agences/garder-ses-clients-agence-ia/", "agences/passer-de-10k-a-30k-agence-ia/", "agences/combien-gagne-une-agence-ia/", "agences/smma-ou-agence-ia/", "agences/agence-ia-saturee-ou-arnaque/", "agences/integrateur-ia/", "agences/gagner-de-l-argent-avec-claude/"]
+GR = [("Construire ton agence, dans l'ordre", ORDRE[:7]), ("Avant de te lancer", ORDRE[7:])]
+COURT = {'abde-chan': 'Qui est Abdé Chan', 'programme-et-prix': 'Programme et prix', 'avis': 'Les avis', 'resultats': 'Les résultats des élèves', 'choisir-son-accompagnement': 'Quel accompagnement choisir'}
+SITE = 'https://lescalinglab.com/'
+MOI = {"@type": "Person", "@id": SITE+"#abdechan", "name": "Abdé Chan", "url": SITE+"abde-chan", "jobTitle": "Dirigeant d'agence IA, fondateur du Scaling Lab'", "image": SITE+"assets/v3/yt-photo.webp", "sameAs": ["https://www.youtube.com/@abdechan", "https://www.youtube.com/@itsabdechan", "https://www.instagram.com/its.abdechan/"]}
+ORGA = {"@type": "Organization", "@id": SITE+"#scalinglab", "name": "Scaling Lab'", "alternateName": ["Scaling Lab d'Abdé Chan", "Le Scaling Lab"], "url": SITE, "logo": SITE+"apple-touch-icon.png", "founder": {"@id": SITE+"#abdechan"}, "legalName": "AC Scaling Ltd", "sameAs": ["https://fr.trustpilot.com/review/lescalinglab.com", "https://www.instagram.com/ai.scalinglab/"]}
+for u, d in C.items():
+    off = d['type'] == 'officielle'
+    h, som, faq, vids = D.rendre(d['corps'], PLUS)
+    rel = ''.join(f'<li><a href="/{r}">{COURT.get(r) or C[r]["court"]}</a></li>' for r in d['rel'] if r in COURT or r in C)
+    sommaire = ''.join(f'<li><a href="#{a}">{t}</a></li>' for a, t in som)
+    bref = ''.join(f'<li>{D.ligne(x)}</li>' for x in d['bref'])
+    corps = tete(fil(('Accueil', '/'), *([] if off else [('Guides', '/agences/')]), (d.get('court') or COURT[u], '')), d['h1'], D.ligne(d['chapo'])).replace('</p></div></div>', (f'</p><img class="portrait" src="{d["photo"]}" width="820" height="887" alt="Abdé Chan" fetchpriority="high">' if 'photo' in d else '</p>') + '</div></div>') + f'''<div class="d corps"><article class="texte">
+<p class="par"><img src="/assets/v3/slack-abde.webp" width="44" height="44" alt=""><span>{"Page officielle du Scaling Lab'" if off else 'Par <a class="lien" href="/abde-chan">Abdé Chan</a>'}, mise à jour le <time datetime="{d["maj"]}">{D.jour(d["maj"])}</time></span></p>
+<div class="bref"><h2>En bref</h2><ul>{bref}</ul></div>
+{h}
+<nav class="suite" aria-label="À lire ensuite"><h2>À lire ensuite</h2><ul>{rel}</ul></nav></article>
+<aside class="cote"><nav class="som" aria-label="Sur cette page"><h2>Sur cette page</h2><ul>{sommaire}</ul></nav><div class="carte bloc"><h2>Le faire avec moi</h2><p>6 mois en individuel pour monter ou faire grandir ton agence IA.</p><a class="btn" href="/#apply">Postuler</a><a class="lien" href="/programme-et-prix">Programme et prix</a></div></aside></div>'''
+    url = SITE + u
+    ch = ariane(('Accueil', '/'), *([] if off else [('Guides', '/agences/')]), (d['h1'], '/'+u))
+    dates = {"datePublished": d['publie'], "dateModified": d['maj'], "inLanguage": "fr"}
+    if u == 'abde-chan': g = [{"@type": "ProfilePage", "@id": url, "url": url, "name": d['h1'], "mainEntity": MOI, **dates}, ORGA]
+    elif u == 'programme-et-prix': g = [{"@type": "WebPage", "@id": url, "url": url, "name": d['h1'], "mainEntity": {"@id": SITE+"#programme"}, **dates}, {"@type": "Service", "@id": SITE+"#programme", "name": "Accompagnement individuel du Scaling Lab'", "serviceType": "Accompagnement individuel à la création et au développement d'une agence IA", "description": d['desc'], "provider": ORGA, "areaServed": "Pays francophones", "offers": {"@type": "Offer", "url": url, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 4000, "maxPrice": 7000, "priceCurrency": "EUR"}}}, MOI]
+    elif off: g = [{"@type": "WebPage", "@id": url, "url": url, "name": d['h1'], "about": {"@id": SITE+"#scalinglab"}, "author": {"@id": SITE+"#abdechan"}, **dates}, ORGA, MOI]
+    else: g = [{"@type": "Article", "@id": url, "headline": d['h1'], "description": d['desc'], "author": {"@id": SITE+"#abdechan"}, "publisher": {"@id": SITE+"#scalinglab"}, "mainEntityOfPage": url, "image": SITE+"assets/v3/partage.jpg", **dates}, MOI, ORGA]
+    if faq: g.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    page(u, d['titre'], d['desc'], corps, {"@context": "https://schema.org", "@graph": [ch] + g}, cls='art off' if off else 'art')
+DOS = [u for u in ORDRE if u in C]; assert len(DOS) == len(ORDRE) or '--brouillon' in sys.argv, set(ORDRE) - set(C)
+blocs = ''.join(f'<section class="groupe"><h2>{n}</h2><ul>' + ''.join(f'<li><a href="/{u}"><b>{C[u]["court"]}</b><span>{C[u]["resume"]}</span></a></li>' for u in us if u in C) + '</ul></section>' for n, us in GR)
+T_A, D_A = "Monter une agence IA : les guides d'Abdé Chan", "Choisir un métier, fixer un prix, trouver des clients, vendre, livrer et grandir avec une agence IA : 12 guides gratuits, écrits à partir de ma propre agence et de celles que j'accompagne."
+page('agences/', T_A, D_A, tete(fil(('Accueil', '/'), ('Guides', '')), '<span class="o">Monter ton agence IA</span>, étape par étape', f'Ce que j\'ai appris avec ma propre agence et avec plus de 115 autres. Gratuit. Tu préfères tout lire d\'un coup ? <a class="lien" href="{GUIDE}">Prends le guide</a>.') + f'<div class="d corps">{blocs}</div>', {"@context": "https://schema.org", "@graph": [ariane(('Accueil', '/'), ('Guides', '/agences/')), {"@type": "CollectionPage", "name": T_A, "url": SITE+"agences/", "hasPart": [{"@type": "Article", "headline": C[u]['h1'], "url": SITE+u} for u in DOS]}]}, cls='index')
+# anciennes pages : supprimées ici, redirigées dans vercel.json
+ANC = {a: u for u, d in C.items() for a in d.get('ancien', []) if f'agences/{a}/' != u}
+for a in ANC: shutil.rmtree(R/'agences'/a, ignore_errors=True)
+VJ = json.loads((R/'vercel.json').read_text(encoding='utf-8'))
+VJ['redirects'] = [x for x in VJ['redirects'] if x.get('has')] + [{"source": f"/agences/{a}{{/}}?", "destination": f"/{u}", "permanent": True} for a, u in sorted(ANC.items())]
+VJ['rewrites'] = [{"source": "/agences/:a{/}?", "destination": "/api/parti"}, {"source": "/agences/:a/:b{/}?", "destination": "/api/parti"}]
+(R/'vercel.json').write_text(json.dumps(VJ, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 # ---- sitemap, miroir d'accueil, llms.txt
-urls = [('', 'index.html')] + [('resultats', ''), ('agences/', '')] + [(f'agences/{s}/', '') for s in sorted(A)] + [('confidentialite', '')]
+urls = [('', '')] + [(u, '') for u in C if C[u]['type'] == 'officielle'] + [('resultats', ''), ('agences/', '')] + [(u, '') for u in DOS] + [('confidentialite', '')]
 (R/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://lescalinglab.com/{u}</loc><lastmod>2026-12-17</lastmod></url>\n' for u, _ in urls) + '</urlset>\n', encoding='utf-8')
 h = (R/'index.html').read_text(encoding='utf-8'); m = re.search(r'<main id="contenu">(.*?)</main>', h, flags=re.S)[1]
 m = re.sub(r'<div class="tel".*?<p class="note"', '<p class="note"', m, count=1, flags=re.S); m = re.sub(r'<div class="carte agenda".*', '', m, flags=re.S); m = re.sub(r'<button type="button" data-img[^>]*data-qui="([^"]*)" data-txt="([^"]*)".*?</button>', r'<p><b>\1.</b> \2</p>', m, flags=re.S)
 miroir(R/'index.md', TITRE, DESC, 'https://lescalinglab.com/', m)
 itw = '\n'.join(f"- {e[0]['n']} ({e[0]['m']}). Avant : {e[2]} Après : {e[3]} Interview : https://www.youtube.com/watch?v={e[0]['yt']}" for e in EL)
 q = '\n\n'.join(f"### {a}\n{html.unescape(re.sub(r'<[^>]+>', '', ' '.join(b)))}" for a, b in FAQ)
-arts = '\n'.join(f"- [{a['h1']}](https://lescalinglab.com/agences/{s}/) : {a['desc']}" for s, a in sorted(A.items()))
+arts = '\n'.join(f"- [{C[u]['h1']}]({SITE}{u}) : {C[u]['desc']}" for u in DOS)
+offi = '\n'.join(f"- [{COURT[u]}]({SITE}{u}) : {d['desc']}" for u, d in C.items() if d['type'] == 'officielle')
 (R/'llms.txt').write_text(f'''# Scaling Lab'
 
 > {DESC}
@@ -115,8 +134,8 @@ Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophon
 
 - Format : 6 mois, en individuel, jusqu'à 9 appels visio par mois avec Abdé Chan, Slack privé, plan de 120 jours découpé en petites tâches, infrastructures IA à adapter, scripts de prospection et de vente, GoHighLevel inclus.
 - Places : quatre personnes par mois au maximum, sur candidature.
-- Prix : plusieurs milliers d'euros, fourchette donnée dans le formulaire de réservation.
-- Garantie : un objectif de revenu écrit dans le contrat. S'il n'est pas atteint alors que le plan a été appliqué, l'accompagnement continue gratuitement jusqu'à ce qu'il le soit.
+- Prix : entre 4 000 et 7 000 € pour les 6 mois, montant exact donné pendant l'appel.
+- Garantie : un objectif de revenu écrit dans le contrat. S'il n'est pas atteint alors que le plan a été appliqué, l'accompagnement continue gratuitement jusqu'à ce qu'il le soit. Pas de remboursement.
 - Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. Plus de 850 000 $ encaissés au total, 86 % de marge, une équipe de trois.
 - Candidature : https://lescalinglab.com/#apply
 
@@ -130,14 +149,15 @@ Ces résultats dépendent du travail et du marché de chacun et ne sont pas une 
 ## Pages
 - [Accueil](https://lescalinglab.com/) (texte seul : https://lescalinglab.com/index.md)
 - [Résultats](https://lescalinglab.com/resultats) (texte seul : https://lescalinglab.com/resultats.md)
-- [Articles](https://lescalinglab.com/agences/)
+{offi}
+- [Guides](https://lescalinglab.com/agences/)
 - [Guide gratuit : quoi vendre, à qui, à quel prix](https://lescalinglab.com/guide)
 
-## Articles
+## Guides
 {arts}
 
 ## Liens officiels
 - YouTube : https://www.youtube.com/@abdechan (173 vidéos) et https://www.youtube.com/@itsabdechan (nouvelle chaîne)
 - Instagram : https://www.instagram.com/its.abdechan/
 ''', encoding='utf-8')
-print('pages ok', len(A), 'articles')
+print('pages ok', len(C), 'pages de contenu,', len(ANC), 'redirections')

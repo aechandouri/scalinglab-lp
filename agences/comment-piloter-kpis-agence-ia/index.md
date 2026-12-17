@@ -1,143 +1,64 @@
 ---
-title: Comment piloter ses KPIs agence IA | Scaling Lab'
-description: Les 8 métriques clés à suivre pour piloter une agence IA vers 30k€/mois. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Piloter les KPIs de son agence IA | Scaling Lab'
+description: Les chiffres à suivre chaque semaine dans une agence IA : messages, rendez-vous, signatures, argent encaissé, clients qui restent. Un tableur suffit.
+url: https://lescalinglab.com/agences/comment-piloter-kpis-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment piloter ses KPIs et scaler son agence IA par les données
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment piloter les KPIs de ton agence IA
 
-# Comment piloter ses KPIs et scaler son agence IA par les données
+Les KPIs sont les quelques chiffres qui te disent si ton agence avance. Une petite agence peut tous les suivre dans un tableur, une fois par semaine.
 
-Les agences qui scalent regardent leurs chiffres tous les jours. Les agences qui stagnent travaillent à l'instinct. Les données ne mentent pas.
+Tu travailles beaucoup, et tu ne sais pas dire ce qui marche.
 
-8 KPIs
+- Tu regardes ton compte en banque pour savoir si le mois est bon.
+- Tu changes ton message sans avoir compté les réponses du précédent.
+- Tu ne sais pas quel client te rapporte vraiment, une fois tes heures comptées.
+- Tu apprends qu’un client veut partir le jour où il te l’écrit.
 
-à suivre chaque semaine
+## Les chiffres à suivre chaque semaine
 
-< 5%
+1. ### Messages envoyés et rendez-vous obtenus
 
-taux de churn mensuel cible
+   Note tes messages chaque jour, avec tes relances et tes rendez-vous. Le vendredi, calcule combien de rendez-vous tu obtiens. À 4 à 7 rendez-vous pour 100 messages, ton texte marche et tu peux en envoyer plus. En dessous, change la liste ou la première phrase.
+2. ### Rendez-vous tenus
 
-LTV > 6k€
+   Compare ceux qui ont eu lieu avec ceux qui étaient prévus. Avec de bons rappels, 70 à 80 % des gens se présentent. Si tu en es loin, regarde les messages envoyés entre la réservation et l’appel, et le délai : un rendez-vous fixé trop loin s’oublie.
+3. ### Contrats signés
 
-objectif par client
+   Divise les contrats signés par les rendez-vous tenus. Avec des gens qui ne te connaissaient pas, 15 % est un minimum et 30 % est très bon. Un taux faible vient souvent d’un mauvais tri avant l’appel. Attends d’avoir assez de rendez-vous avant de conclure.
+4. ### Argent encaissé et temps passé
 
-Le problème réel
+   Suis séparément les contrats signés et l’argent arrivé sur ton compte, l’écart peut être grand. Pour chaque client, note aussi tes heures et tes frais d’outils. Tu verras vite lequel te fait vivre et lequel te mange tes soirées.
+5. ### Clients qui restent
 
-Tu travailles beaucoup mais tu ne sais pas précisément ce qui fonctionne ou ne fonctionne pas.
+   Chaque mois, note qui renouvelle, qui part et pour quelle raison. Ajoute les résultats de chacun, comme les demandes reçues et les rendez-vous tenus. Si les chiffres d’un client baissent depuis quelques semaines, appelle-le maintenant, avant qu’il commence à chercher ailleurs.
 
-- ✕
-  Tu pilotes ton agence au ressenti — tu n'as pas de dashboard avec des métriques clés
-- ✕
-  Tu te focalises sur le CA sans regarder les marges — une agence à 10k€ de CA et 2k€ de marge n'est pas une agence viable
-- ✕
-  Tu ne connais pas ton coût d'acquisition client (CAC) ni ta valeur vie client (LTV)
-- ✕
-  Tu ne sais pas quelle activité génère le plus de revenus — donc tu ne sais pas où mettre ton énergie
+## En vidéo
 
-La méthode
+[Quand abandonner ton offre d’agence pour une meilleure](https://www.youtube.com/watch?v=zNQrYw7AMEc)[Comment j’ai réduit le churn dans mon agence](https://www.youtube.com/watch?v=kh2cXi8mKZ4)
 
-## Les 8 KPIs à suivre chaque semaine
+## Questions
 
-1
+Quel outil pour suivre ses chiffres ?
 
-Acquisition : Leads, CPL, Appels
+Un tableur au début, avec une ligne par semaine. GoHighLevel ou un autre logiciel de suivi clients compte ensuite les rendez-vous et les contrats pour toi. Ne passe pas une semaine à construire un tableau de bord pour deux clients (je sais, c’est tentant).
 
-Leads entrants cette semaine / Coût par lead (CPL) / Appels bookés. Objectifs : CPL < 30€ en cold outreach, < 60€ en Ads. Taux de booking > 40% des leads.
+Quel chiffre regarder en premier quand on démarre ?
 
-2
+Le nombre de messages envoyés, parce qu’il ne dépend que de toi. Les rendez-vous suivent souvent 2 à 4 semaines plus tard. Si tu envoies peu, tes autres chiffres sont trop petits pour t’apprendre quelque chose d’utile.
 
-Vente : Taux de closing, Ticket moyen
+À quelle fréquence faire le point ?
 
-Appels passés / Contrats signés = taux de closing (objectif : > 30%). Ticket moyen setup + LTV retainer. Un taux bas = problème de qualification. Un ticket bas = problème de positionnement.
+Une fois par semaine pour les messages et les rendez-vous, une fois par mois pour l’argent et les clients. À regarder tes chiffres tous les matins, tu réagis au hasard. Choisis une seule correction par semaine, sinon tu ne sauras pas laquelle a compté.
 
-3
+Faut-il montrer ses chiffres aux clients ?
 
-Livraison : Marges, Temps/client, NPS
+Montre-leur les leurs, comme les demandes reçues et le délai de réponse. Garde tes marges et tes heures pour toi. Un tableau partagé évite beaucoup de messages inquiets, surtout si tu ajoutes une phrase qui explique ce qui a bougé.
 
-Marge nette par client = CA - coût outils - temps × tarif horaire fictif. Temps moyen par client par semaine. Score NPS mensuel. Si les marges baissent : tu sur-livres ou tu sous-factures.
+## Le faire avec moi
 
-4
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
-Rétention : Churn rate, LTV, MRR
-
-Clients perdus / Clients totaux = churn. MRR (Monthly Recurring Revenue). LTV = ticket moyen × durée de vie client. Objectif : churn < 5%/mois, LTV > 6 000 €.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Pourquoi abandonner ton agence IA à 10k/mois va te faire scaler à +50k/mois
-
-« . Mais on parle beaucoup moins de ce skill là qui est pourtant absolument essentiel si aujourd'hui tu as une agence ou même tout autre type de business qui est celui de savoir quand abandonner, savoir quand quitter le navire pour prendre un navire bien meilleur, un meilleur véhicule pour atteindre ta situation désirée. Récemment, je suis tombé sur »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=zNQrYw7AMEc)
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai réduit mon taux de churn par 2 dans mon agence #smma #agencemarketing
-
-« -là. OK, c'est peut-être fini avec le client, mais tu vas pouvoir récupérer, comme je l'ai mis ici, beaucoup de feedback. Il faut que tu mettes en place bah l'inverse ou l'antittest du cold on boarding qui est un coldof boarding. C'est durant ce moment-là que tu vas pouvoir identifier le vrai problème avec ton client parce que là, il se barre. OK, »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=kh2cXi8mKZ4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment prospecter en cold outreach pour remplir son pipe…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-prospecter-cold-outreach-agence-ia/)
-[Comment réduire le churn et garder ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/)
-[Comment scaler son agence IA au-delà de 10k€/mois
-
-Lire le guide →](https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/)
-[Comment upseller ses clients et passer de 3k€ à 7k€+ par…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-upsell-clients-agence-ia/)
-[Comment utiliser GoHighLevel pour lancer et scaler son ag…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quel outil utiliser pour piloter ses KPIs ?
-
-Un tableau Notion ou Google Sheets suffit au départ. Le CRM GoHighLevel intègre les métriques d'acquisition et de pipeline. Pour les métriques de livraison et marges, un tableur simple mis à jour chaque lundi est suffisant.
-
-À quelle fréquence réviser ses KPIs ?
-
-Métriques d'acquisition : chaque semaine. Métriques de vente : après chaque appel. Métriques de livraison et rétention : une fois par mois. Ne te perds pas dans les données quotidiennes — hebdomadaire est le bon rythme.
-
-Quel est le KPI le plus important pour une agence IA en démarrage ?
-
-Le nombre d'appels de vente qualifiés par semaine. C'est le seul indicateur qui prédit directement les revenus à 30 jours. Tout le reste (contenu, outils, formation) est secondaire si ce chiffre est à zéro.
-
-Comment interpréter un taux de closing bas ?
-
-3 causes possibles : qualification trop laxiste (tu parles à des non-qualifiés), offre pas adaptée au prospect, ou script de vente défaillant. Commence par écouter tes enregistrements d'appels pour diagnostiquer.
-
-Faut-il partager ses KPIs avec ses clients ?
-
-Oui, les KPIs qui les concernent. Tableau de bord en lecture seule avec leur nombre de leads, taux de qualification, et RDV bookés. Les clients qui voient leurs résultats en temps réel ne partent pas.
+[Postuler](https://lescalinglab.com/#apply)

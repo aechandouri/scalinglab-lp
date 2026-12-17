@@ -1,780 +1,728 @@
 ---
-title: Scaling Lab' par Abdé Chan — Accompagnement 1-1 pour Agences IA | lescalinglab.com
-description: Le Scaling Lab' d'Abdé Chan : l'accompagnement 1-1 sur 6 mois pour lancer et scaler ton agence de croissance IA à 300k€/an avec +80% de marges. Plan de 120 jours, +50 offres prouvées sur 75 niches, infras IA clé en main. 115+ agences accompagnées.
+title: Scaling Lab' : lance ton agence IA avec Abdé Chan
+description: L'accompagnement 1-1 d'Abdé Chan, sur 6 mois, pour monter une agence IA, même en partant de zéro : des systèmes qui ramènent des clients à des entreprises traditionnelles. Niche, offre, système, clients, vente.
 url: https://lescalinglab.com/
-source: index.html
 ---
 
-[Ryan & Julien **70k€+ contractés en un mois**Louis **4k€  à  58k€ en 2 mois**Dylan **2,5k€  à  17k€/mois**Abdou **0  à  15k€/mois**Arthur & Matys **10k€/mois en 112 jours**Arnaud **100k€/an**
+Accompagnement 1-1 · 6 mois · 4 places par mois
 
-Ryan & Julien **70k€+ contractés en un mois**Louis **4k€  à  58k€ en 2 mois**Dylan **2,5k€  à  17k€/mois**Abdou **0  à  15k€/mois**Arthur & Matys **10k€/mois en 112 jours**Arnaud **100k€/an**](#proof)
+# Lance et scale ton agence IAavec un mec qui a la sienneà 300k€/an et +80% de marges
+
+Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
+
+[Postuler au Scaling Lab’](#apply)[Regarder la présentation](#vsl)
+
+**Débutant complet ou agence qui plafonne, je prends les deux.** Pas besoin de savoir coder. (moi non plus, t’en fais pas.)
+
+- **+850k$**encaissés par ma propre agence
+- **86%**de marge : sur 100€ encaissés, il m’en reste 86
+- **115+**agences accompagnées en 1-1
+- **75+**niches (métiers) testées
+
+[Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**Rayane et Julien **70k€+ signés en un mois**Louis **58k€ en 2 mois**Yannis **0 17 540€ signés en 2,5 mois**Dylan **2,5k€ 17k€ signés sur un mois**Arthur et Matys **1k€ 9,8k€ en 3 mois et demi**Simon **premier client à 3k€ en 5 semaines**Arnaud **3k€ plus de 10k€ par mois**](#proof)
 
 Présentation
 
 ## Regarde avant de postuler
 
-Abdé t'explique exactement ce que tu vas construire en 120 jours — et pourquoi ça marche dans n'importe quelle niche.
+14 minutes. Je t’explique ce qu’on va construire ensemble, dans quel ordre, et pour qui ce n’est pas fait.
 
-par Abdé Chan
+[Poser ma candidature](#apply)
 
-Regarde la Présentation Entièrement
+Ta situation
 
-Le Fondateur
+## Ça fait des mois que tu joues avec Claude
 
-## Je m'appelle Abdé Chan.
+T’as sauvegardé 278 reels sur « les meilleurs outils IA ». Tu connais 45 skills. T’as testé n8n, Make et les 3 derniers MCP qui allaient « tout changer ». Et t’as toujours aucune foutue idée de comment en faire de l’argent.
 
-J'ai 25 ans et j'ai ma propre agence d'acquisition IA sur le marché US depuis plus de 3 ans — scalée jusqu'à 723k$ de cash collecté à 86% de marges.
+### Ce que t’as construit
 
-Je travaille mensuellement avec +40 agences francophones et américaines dans toutes les niches imaginables.
+- Agent qui trie mes mails*Abandonné*
+- Mon ChatGPT à moi, version 4*Abandonné*
+- Dashboard Notion + Claude*Jamais ouvert*
+- Chatbot pour le coiffeur de ma rue*Il a pas répondu*
 
-Contrairement à tous mes concurrents, je fais la grande majorité de mon argent avec le business modèle sur lequel j'accompagne mes élèves :).
+Encaissé en 6 mois***0€***
 
-Je crée du contenu quotidien sur les réseaux (principalement Instagram [@its.abdechan](https://www.instagram.com/its.abdechan/)), une newsletter d'agences, et des vidéos YouTube non éditées où je parle exclusivement de ce qui m'a permis à moi et mes partenaires d'atteindre ces résultats.
+### Ce qui coûte cher aux patrons, en ce moment
 
-[@its.abdechan](https://www.instagram.com/its.abdechan/)
+- Le plombier rate des appels quand il est sous un évier.*Argent*
+- Le cuisiniste rappelle ses demandes de devis le lendemain.*Argent*
+- Le paysagiste fait ses devis le dimanche soir.*Temps*
+- Le comptable relance chaque client à la main.*Temps*
 
-Le Diagnostic
+Un patron paie pour faire disparaître ces problèmes. On t’a juste jamais montré comment.
 
-## Les 4 Choses qui Tuent ton Agence
+[Montre-moi comment](#apply)
 
-Ces 4 contraintes agissent comme un plafond de verre sur ta croissance. Identifie-les, puis élimine-les.
+Pourquoi maintenant
 
-Problème 01
+## La ruée vers l’or de l’IA est entrée dans sa deuxième phase
 
-### Tu vends des Services, pas du Résultat
+Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont compris que ça pouvait leur rapporter. Elles essaient seules, avec un abonnement à 20€ par mois. Et elles bricolent.
 
-Tes prospects sont saturés d'offres commoditaires. Ce qu'ils veulent, c'est une transformation — pas une prestation. En 2026, n'importe quel freelance ou IA peut faire ce que tu fais pour 10x moins cher.
+**Chez un plombier : 4 appels manqués.** ChatGPT est ouvert sur l’ordinateur et n’en a rappelé aucun.
 
-La solution Scaling Lab'
+### Sur 100 TPE-PME françaises
 
-Apprendre à créer à partir de rien — **sans aucune compétence en code** — des Infrastructures IA clé en main, spécialisées pour un avatar client précis, qui résolvent des problématiques extrêmement douloureuses. Des infras que tu factures entre 2 000€ et 15 000€.
+- **40**utilisent l’IA
+- **17**paient un abonnement, type ChatGPT
+- ***3***ont payé un développement sur mesure
 
-Problème 02
+[Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises interrogées.
 
-### Tu n'attires pas Assez d'Attention
+97% des boîtes n’ont encore aucun système IA construit pour elles. Il reste tout à faire.
 
-Des agences excellentes gagnent 1/10 de leur potentiel parce que personne ne les connaît. La qualité ne suffit à rien si tu es invisible.
+Elles ont des dizaines de problèmes qui leur coûtent du temps et de l’argent, et elles savent absolument pas quoi installer, ni comment. Des geeks de l’IA, y’en a plein. Des gens qui comprennent aussi le business, y’en a très peu.
 
-La solution Scaling Lab'
+### Le geek de l’IA
 
-4 canaux systématisés : Publicité · Contenu · Prospection · Partenariats → 2 à 5 appels qualifiés/jour.
-
-Problème 03
-
-### Pas assez de Prospects Qualifiés
-
-Sans système de capture et de nurturing, tu perds toute l'attention que tu génères. Les leads entrent — et disparaissent.
-
-La solution Scaling Lab'
-
-Lead magnets nichés + séquences d'emails + assets vidéo → un pipeline toujours plein.
-
-Problème 04
-
-### 100% de tes Clients viennent du Réseau
-
-Les recommandations sont excellentes — mais elles sont imprévisibles, hors de ton contrôle, et ne créent aucune valeur d'entreprise scalable.
-
-La solution Scaling Lab'
-
-Résolvez les problèmes 1 & 2, et ce problème disparaît automatiquement.
-
-Le Système
-
-## Le Scaling Lab' est conçu pour résoudre tes 4 Problèmes
-
-Chaque pilier s'appuie sur le précédent. Ensemble, ils forment un système irréversible.
-
-0
-
-### Niche Ultra-Rentable & Offre Irrésistible
-
-Sélection de ta niche parmi les **20 niches les plus rentables** + création d'une offre transformationnelle issue de +50 offres prouvées sur 75 niches. [Voir les 15 niches couvertes →](https://lescalinglab.com/agences/)
-
-Niche sélection
-Offre irrésistible
-Infra IA clé-en-main
-
-1
-
-### Productivité & Concentration → Se Dupliquer
-
-Installer la **Routine du Scaling Lab'** — time blocking, deep work structuré, responsabilisation quotidienne. Chaque heure devient rentable.
-
-Time Blocking
-Deep Work
-Responsabilisation
-
-2
-
-### Installer les 6 Systèmes de ton Agence
-
-Les systèmes sont la seule voie vers une croissance prévisible. Opérationnel, Métriques, Prospection, Contenu, Finance, Formation — mis en place selon ta situation.
-
-6 systèmes clés
-Croissance prévisible
-
-3
-
-### Le Tunnel Complet de Génération de Prospects
-
-Remplir ton calendrier de façon prévisible. 4 canaux simultanés du haut jusqu'au bas du tunnel — publicités, contenu, prospection tiède, partenariats.
-
-4 canaux d'acquisition
-Leads prévisibles
-
-Sélection de niche · 20 niches évaluées
-
-Niche
-
-Panier
-
-TAM
-
-IA
-
-Score
-
-Experts-Comptables
-
-10-20k€
-
-+++
-
-✓
-
-9.2
-
-Cliniques Esthétiques ★
-
-8-15k€
-
-+++
-
-✓
-
-9.5
-
-Coachs / Infopreneurs
-
-3-8k€
-
-+++
-
-~
-
-7.8
-
-E-commerce
-
-1-3k€
+Il connaît tous les outils. Mais demande-lui combien un appel manqué coûte à un plombier, il a aucune idée.
 
 +
 
-✗
+### Le mec du business
 
-4.1
+Il voit tout de suite où l’entreprise perd de l’argent. Mais il sait pas quel système installer pour régler ça.
 
-→ **+50 offres prouvées** disponibles dans la bibliothèque Scaling Lab'
+### L’intégrateur IALes deux à la fois
 
-Routine du Scaling Lab'
+1. *1*Il repère **le problème qui coûte le plus cher** au patron.
+2. *2*Il calcule **combien ça lui coûte de rien faire** (le coût d’opportunité).
+3. *3*Il montre **combien ça va lui rapporter** pour chaque euro payé (le ROI).
+4. *4*Il installe **le système IA qui règle le problème**.
 
-Semaine 3 · 18j consécutifs
+C’est cette double compétence qui fait de l’intégrateur IA le profil le plus voulu de 2027.
 
-Lun
+C’est ce métier-là que je t’apprends, en 1-1.
 
-Mar
+Concrètement, tu vends quoi ?
 
-Mer
+## Personne n’achète de *l’IA*. Ils achètent du temps et de l’argent.
 
-Jeu
+Un vendeur de cuisines s’en fout de ton agent vocal (une IA qui répond au téléphone). Il paie pour avoir des rendez-vous dans son agenda, avec des gens prêts à acheter. Voilà le système avec lequel mon agence a fait ses premiers 30 000€ par mois, en le vendant à des agents immobiliers.
 
-Ven
+14:01
 
-Sam
+### Attirer
 
-09–11h
+Julie voit la pub d’un vendeur de cuisines et demande un devis. La pub est faite avec l’IA, en s’inspirant de celles qui marchent déjà dans le métier.
 
-DW
+14:02
 
-DW
+### Rappeler
 
-DW
+En moins d’une minute, un assistant IA lui écrit, pose les questions que le patron aurait posées et cale le rendez-vous dans son agenda. Sans ça, le patron rappelle le lendemain. Julie est déjà chez un concurrent.
 
-DW
+La veille
 
-DW
+### Chauffer
 
-DW
+Un rappel, l’histoire d’un client satisfait, une réponse au « c’est trop cher ». Résultat : 7 prospects sur 10 se présentent, parfois 8.
 
-14–16h
+Jour J
 
-Prosp
+### Encaisser
 
-Contenu
+Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il sait le faire, et toi t’as fait 80% du boulot.
 
-Prosp
+Exemple avec des prénoms fictifs. L’assistant dit toujours qu’il est une IA, c’est la loi.
 
-Calls
+### Et ça se facture combien ?
 
-Review
+Voici un avant-goût de ce que ça donne en vrai, chez moi et chez les partenaires du Scaling Lab’.
 
-—
+- **15 000$**Moi. Un seul système, facture payée d’un coup.Voir la preuvePreuve : 15 000$
+- **7 000€ + 5 000€**Rayane et Julien. Deux clients dans la rénovation, payés d’avance.Voir la preuvePreuve : 7 000€ + 5 000€
+- **30 000€ / an**Rayane et Julien encore. Un seul client, 150 demandes de chantier et le système qui les trie.Voir la preuvePreuve : 30 000€ / an
+- **6 000€ + 350€/mois**Yannis, parti de zéro. Signé pendant son premier mois.Voir la preuvePreuve : 6 000€ + 350€/mois
+- **2 000€ + 150€/rdv**Yannis. Des frais d’installation, puis un prix par rendez-vous livré.Voir la preuvePreuve : 2 000€ + 150€/rdv
 
-Soir
+[Je veux vendre ça](#apply)
 
-✓ CI
+Le fondateur
 
-✓ CI
+## Je m’appelle Abdé Chan.
 
-✓ CI
+J’ai ma propre agence IA sur le marché américain : plus de 850k$ encaissés, 86% de marge, une équipe de trois.
 
-✓ CI
+J’ai commencé en 2021, étudiant fauché. 1 700€ gagnés en 6 mois. J’ai même claqué 2 000€, sur les 2 500€ de mes stages, dans un service qui devait me trouver des clients. Zéro résultat : mon offre était éclatée.
 
-✓ CI
+Et je ne sais pas coder. J’ai séché mes cours de code. Aujourd’hui, Claude Code (une IA qui code à ta place) construit en quelques jours ce qui prenait des semaines à une équipe.
 
-✓ CI
+Contrairement à mes concurrents, je fais la grande majorité de mon argent avec le business que je t’apprends.
 
-DW = Deep Work · CI = Check-in Abdé · **2h/jour suffisent** pour transformer ton agence
+[Bosser avec moi](#apply)
 
-Les 6 Systèmes de l'Agence
+Vérifie par toi-même
 
-Opérationnel
+## Va voir avant de me croire
 
-SOPs, delivery, onboarding
+Tout est public. Sur Instagram, les résultats sont en story à la une. Sur mes deux chaînes YouTube, je montre ce que je vends et ce que mon agence encaisse, chiffres à l’écran.
 
-Métriques
+[**14:08**
 
-Dashboard, KPIs, pipeline
+**its.abdechan**
 
-Prospection
+**Abde Chan**
 
-4 canaux, scripts, CRM
+**13**publications**31,8 k**followers**282**suivi(e)s
 
-Contenu
+Owner *@ai.scalinglab*
+🤖 J’ai abandonné mon agence SMMA à 11k$/mois pour vendre des infrastructures IA à des business de boomers👇🏽👇🏽
+*taap.it/500k-en-agence-ia*
 
-Calendrier éditorial, lead magnets
+SuivreMessage
 
-Finance
+*START HERE**Life 3**Résultats 12**Valeur 6**Valeur 5**Résultats 11**Valeur 4**Life 2**Résultats 10**Valeur 3*
 
-Pricing, marges, réinvestissement
+Ouvrir mon Instagram](https://www.instagram.com/its.abdechan/)
 
-Formation
+[**Ma chaîne principale***@abdechan*173 vidéos gratuitesVoir la chaîneVoir](https://www.youtube.com/@abdechan)[21:24**Comment je vends de simples infrastructures IA à des boomers**Un peu moins de 10 000$ générés en 4 jours. Je te montre les systèmes que j’ai vendus, et comment je m’y suis pris.](https://www.youtube.com/watch?v=cAXwZpL90YI)
 
-Recrutement, onboarding équipe
+[**Ma nouvelle chaîne***@itsabdechan*Mes dernières vidéosVoir la chaîneVoir](https://www.youtube.com/@itsabdechan)[28:44**De 5k à 30k€ par mois avec mon agence IA**Un peu plus de 34 000$ générés en avril 2026. Je montre les chiffres de l’agence, puis la méthode palier par palier.](https://www.youtube.com/watch?v=zFNb7SLYqc4)
 
-→ **Croissance prévisible** quand les 6 systèmes tournent ensemble
+Tu pars de zéro ?
 
-Le Tunnel d'Acquisition Complet
+## Zéro client mais t’as *la dalle* ? T’es au bon endroit
 
-Haut du Tunnel
+J’accompagne aussi des débutants complets qui veulent leur part du gâteau dans l’IA. Zéro client, zéro audience, zéro ligne de code. Je te suis en 1-1, tu suis le plan d’action bêtement, et tu manges. Comme Yannis. Comme Simon.
 
-Publicités
+### Yannis
 
-Contenu Value
+N’avait jamais vendu de services à des entreprises
 
-Prospection Tiède
+1. 1er mois
 
-Partenariats
+   Un devis signé à **6 000€ + 350€ par mois**
+2. 2 mois et demi
 
-Milieu du Tunnel
+   **17 540€ signés**, dont 9 000€ déjà encaissés
 
-Lead Magnets
+**Yannis.** Un devis signé à 6 000€ + les mensualités, pendant son premier mois d’accompagnement.
 
-Assets YouTube
+### Simon
 
-Séquences Email
+Sortait de son stage étudiant
 
-Page Merci
+1. 5 semaines
 
-Bas du Tunnel
+   Son premier client, à **3 000€**
+2. Ensuite
 
-VSL
+   Un nouveau client signé à **1 400€**
 
-Webinaires
+**Simon.** Le point d’avancement envoyé à son premier client à 3 000€, qui veut continuer avec lui.
 
-Newsletter
+- **Max**De 0 à 7 000€ par mois en 4 mois
+- **Adam**Ses premiers 10 000€ en partant débutant
+- **Kaim**Aucun business avant, 63 appels récupérés en 2 jours pour un garage
 
-Prise de RDV
+Ce sont leurs résultats, avec leur travail. Les tiens dépendront du tien.
 
-→ **4 canaux simultanés** — jamais dépendant d'une seule source de leads
+[Je pars de zéro, je postule](#apply)
 
-L'Effet Flywheel
+Le diagnostic
 
-## Le Cycle Infini de la Génération de Prospects
+## Les 4 choses qui tuent ton agence
 
-Ce cycle joue toujours en ta faveur ou contre toi. Une fois déclenché dans le bon sens, il prend de l'ampleur indéfiniment.
+T’en as au moins une. Et si t’as pas encore commencé, t’es en train de préparer la tienne.
+
+Problème 1
+
+### Tu vends la même chose que tout le monde
+
+Un site, du SEO, des pubs, un chatbot. Ton prospect compare 15 devis et prend le moins cher. (et le moins cher, ce ne sera pas toi.)
+
+*Ce qu’on fait au Scaling Lab’*On choisit un métier qui vend cher, et tu vends un résultat chiffré : **« 15 demandes de devis par mois »**. Zéro fois le mot IA.
+
+Problème 2
+
+### Personne ne te connaît
+
+Tu as un problème de *TRAFIC*. Je répète. Personne, je dis bien PERSONNE, ne te connaît dans ta niche. Si tu résous ça, ton calendrier ne sera plus jamais vide.
+
+*Ce qu’on fait au Scaling Lab’*On installe **deux sources de clients**, l’une après l’autre : prospection, contenu, publicité ou partenariats. Les scripts sont déjà écrits.
+
+Problème 3
+
+### Tes prospects s’évaporent
+
+Il trouve ça « intéressant ». Il va « réfléchir ». Onze jours plus tard il réfléchit toujours. (il a surtout signé avec celui qui a répondu en 4 minutes.)
+
+*Ce qu’on fait au Scaling Lab’*Des relances qui partent toutes seules, et une **prévente** : avant l’appel, il sait déjà qui tu es, qui tu aides, comment, et qui t’as déjà aidé.
+
+Problème 4
+
+### 90% de tes clients viennent du bouche-à-oreille
+
+Alors j’ai une mauvaise nouvelle pour toi : tu n’as pas un business mais une *organisation caritative*. Le jour où tes potes n’ont plus personne à t’envoyer, t’as plus rien.
+
+*Ce qu’on fait au Scaling Lab’*Une machine prévisible. Tu mets 1€ dedans et tu **SAIS** qu’il en ressort 3, 4 ou 10.
+
+Le système
+
+## Le Scaling Lab’ est conçu pour régler ces 4 problèmes
+
+L’ordre compte. Si tu prospectes avec une offre éclatée, tu vas juste te faire ignorer plus vite.
+
+0
+
+### Ta niche et ton offre
+
+Une niche, c’est le métier précis à qui tu vends. On en prend une où un seul client rapporte gros, puis on écrit une offre qu’un patron comprend en une phrase.
 
 1
 
-**Plus de Prospects** — omniprésence dans ta niche
+### Ton système à vendre
+
+Tu ne pars pas d’une page blanche. Je te donne les infrastructures IA que je vends dans mon agence, on les adapte à ton métier.
 
 2
 
-**Plus de Clients** — & refus des mauvais profils
+### Tes clients à toi
+
+L’offre, c’est que la moitié du travail. Le reste, c’est que des patrons te voient, te fassent confiance et prennent rendez-vous.
 
 3
 
-**Prix + Élevés & Marges +** — l'offre/demande tourne
+### Ta vente et ton organisation
 
-4
+Le closing (faire signer), c’est surcoté quand la prévente est bien faite. On réécoute tes appels, on voit où t’as perdu le prospect, on corrige.
 
-**Recrutements de Qualité** — sortir des opérations
+#### Comment on trie une niche
 
-∞
+| Métier | Gros panier | Bonnes marges | Assez de boîtes | Verdict |
+| --- | --- | --- | --- | --- |
+| Rénovation haut de gamme | Oui | Oui | Oui | Fonce |
+| Installateurs solaires | Oui | Oui | Oui | Fonce |
+| Experts-comptables | Moyen | Oui | Oui | Fonce |
+| Restaurant de quartier | Non | Non | Oui | Laisse tomber |
 
-**Le cycle reprend** — encore plus de prospects
+Travaille avec les riches d’une niche qui vend un produit CHER.
 
-Les Livrables
+#### Ce que tu installes chez tes clients
 
-## 5 Raisons de rejoindre le Scaling Lab'
+- **La réponse immédiate** : un assistant IA rappelle chaque demande en moins d’une minute, par SMS, WhatsApp ou téléphone, et cale le rendez-vous.
+- **Les appels manqués** : une IA vocale décroche quand le patron est sur un chantier. Chez Kaim, élève : 63 appels récupérés en 2 jours pour un garage.
+- **Les anciens clients** : le système recontacte la base du client et récolte des avis Google. Chez Dylan : plus de 100 avis 5 étoiles en moins de 3 jours.
+- **Le clone du patron** : son visage et sa voix en IA, qui publient des vidéos sans qu’il filme quoi que ce soit.
 
-Chacun de ces éléments vaut à lui seul le prix d'entrée au programme.
+#### Le chemin d’un inconnu jusqu’à ton agenda
 
-1
+- **Il te découvre**Messages LinkedIn, emails, appels, vidéos, publicité, partenaires.
+- **Il te fait confiance**Un guide gratuit, des vidéos, des emails avec tes résultats.
+- **Il prend rendez-vous**4 questions trient les touristes : son chiffre d’affaires, son problème, s’il a déjà payé pour le régler, ce qui se passe s’il ne fait rien.
 
-### De Prestataire à Partenaire de Croissance
+On lance une source de clients, puis une deuxième au mois 3. Si l’une s’arrête, t’es pas mort.
 
-Devenir la catégorie de 1 dans ta niche avec une offre basée sur un résultat garanti — pas un service.
+#### Ta vente, dans l’ordre
 
-2
+- **Avant** : il a vu qui tu es, qui tu aides et un résultat client.
+- **Pendant** : un script de vente étape par étape, et une réponse prête pour chaque objection.
+- **Après** : le contrat, l’accueil du client, le suivi. Tout est déjà écrit.
+- **Les repères** : avec des inconnus, signer 15% des rendez-vous c’est le minimum viable. 30%, c’est très bon. (celui qui te dit 80% vend à ses potes.)
 
-### Le Tunnel Complet — Plus Jamais à Court de Leads
+L’effet boule de neige
 
-4 canaux systématisés + script de closing éprouvé sur 210+ deals high-ticket.
+## Le cycle infini une fois que c’est lancé
 
-3
+Au début, tu pousses. C’est chiant, ça prend du temps. Et puis les résultats de tes premiers clients vendent à ta place.
 
-### Accès 1-1 à Abdé — 9× par Mois
+1. *1***Plus de gens te connaissent** dans ton métier cible.
+2. *2***Plus de clients signent**, et tu arrêtes ceux qui te bouffent ton temps.
+3. *3***Tu montes tes prix**, parce que t’as des résultats à montrer.
+4. *4***Tu délègues** ce qui te bouffe tes journées.
+5. *5***Tu reviens au 1**, avec plus de temps et plus de preuves.
 
-Canal Slack 24/7 + GMeet 2×/semaine. Feedback actionnable en moins de 2h. Jamais de groupe.
+[Déclencher le cycle](#apply)
 
-4
+Ce que t’as exactement
 
-### La Responsabilisation
+## Tout ce que tu reçois le jour où tu rejoins
 
-Check-in toutes les 48h. Suivi précis de la roadmap. La pression positive qui transforme l'intention en résultats.
+Voilà ce que t’as, ligne par ligne. C’est aussi ce qui est écrit dans ton contrat.
 
-5
+### Moi, en direct
 
-### L'Effet Boule de Neige
+Tu me parles à moi, tout le long.
 
-4 leviers composés pour que ton business tourne sans toi. Liberté financière + liberté de temps — enfin.
+- **Jusqu’à 9 appels par mois** en visio, de 45 minutes à 1 h 30.
+- **Un Slack privé** : tu m’envoies ton offre, ta pub, l’enregistrement de ton rendez-vous, je te réponds dessus.
+- **Un suivi de tes chiffres.** Si tu traînes, je te tire les oreilles.
 
-La Transformation
+Rechercher dans Scaling Lab’
 
-AVANT
+**toi-le-boss***2 membres • 2 onglets*
 
-APRÈS
+**S**AccueilMPActivitéPlus tardPlus
 
-Prestation de service
-Résultat garanti IA
+**Scaling Lab’**
 
-1 500 – 3 000€/mois
-10k – 25k€/mois
+Fils de discussion
 
-Remplaçable par IA
-Catégorie de 1
+Brouillons et envois
 
-En concurrence directe
-Incomparable
+Canaux
 
-Vendu au volume
-Partenaire stratégique
+toi-le-boss
 
-La même valeur livrée. Un positionnement totalement différent.
+*+*Ajouter des canaux
 
-Le Système d'Acquisition
+Messages directs
 
-Publicités
+Abde Chan
 
-Meta · TikTok · YouTube
+**toi-le-boss***2*
 
-40%
+MessagesFichiers+
 
-leads
+Aujourd’hui
 
-Contenu Organique
+**Toi**09:12
 
-LinkedIn · Instagram · YouTube
+J’ai du mal à signer en rendez-vous, je sais pas ce qui bloque.
 
-25%
+**Abde Chan**09:20
 
-leads
+Envoie-moi l’enregistrement de ton dernier rendez-vous. Je te dis exactement où tu perds le prospect et on règle ça.
 
-Prospection Froide
+**Toi**09:24
 
-Email · DM · Cold Call
+@Abde Chan je t’envoie ça
 
-20%
+**rendez-vous cuisiniste.mp4***MP4*
 
-leads
+🗿*1*
 
-Partenariats
+**Abde Chan**11:05
 
-Commissions · Apporteurs
+Écouté. T’as parlé de l’IA pendant 12 minutes avant de lui demander son problème. On refait l’intro ensemble à l’appel de demain.
 
-15%
+Envoyer un message à toi-le-boss
 
-leads
+Aa
 
-Script closing éprouvé
-210+ deals high-ticket
+Envoyer un message à toi-le-boss
 
-A
+Exemple d’échange dans ton canal privé.
 
-Canal Privé · Abdé
+### Ta niche et ton offre
 
-En ligne maintenant
+Ce que tu vends, à qui, à quel prix.
 
-Rép. < 2h
+- **Un atelier** pour choisir ta niche avec moi.
+- **Ton offre écrite ensemble** : la promesse, le délai, la garantie.
+- **Les modèles** : promesse, livrables, prix, conditions. T’as plus qu’à remplir.
 
-Tu
+### De quoi trouver des clients
 
-09:14
+Les scripts que j’utilise.
 
-J'ai du mal à closer mes calls, je sais pas ce qui bloque...
+- **LinkedIn** : les messages et toutes les relances.
+- **Email et téléphone** : les emails qui ont marché, leurs relances, le script d’appel.
+- **Publicité** : la méthode complète, les ciblages, une bibliothèque d’exemples.
+- **Contenu** : les trames pour tes vidéos, courtes et longues.
+- **Partenaires** : le kit pour que d’autres t’envoient des clients.
 
-A
+Trois des documents que tu reçois.
 
-Abdé · 09:47
+### Ton plan, jour par jour
 
-Envoie-moi l'enregistrement de ton dernier call. Je t'identifie exactement où tu perds le prospect et on règle ça aujourd'hui.
+Tu te lèves, tu sais quoi faire.
 
-A
+- **La feuille de route de 120 jours**, découpée en petites tâches quotidiennes.
+- **Les tableaux de suivi** : messages, rendez-vous, signatures, cash.
+- **Les guides pour déléguer** : qui recruter, dans quel ordre, quoi lui donner.
 
-Abdé · 09:48
+### De quoi signer
 
-Aussi : l'objection principale c'est Prix, Timing ou Confiance ?
+Pour arrêter d’improviser en rendez-vous.
 
-Tu
+- **Le script de vente**, étape par étape.
+- **Une réponse pour chaque objection** : trop cher, pas le moment, je dois réfléchir.
+- **Le jour où tu recrutes un vendeur** : fiche de poste, grille de notes, formation.
 
-10:02
+### De quoi livrer sans coder
 
-Plutôt confiance je crois. Je t'envoie le call.
+Le système, et tout ce qu’il y a autour.
 
-Suivi de Progression
+- **Les infrastructures IA** à installer chez tes clients, et comment les monter.
+- **GoHighLevel** (le logiciel où tu gères tes clients et les leurs) : comptes illimités, offerts.
+- **Le parcours client** : l’accueil, les rapports, les points réguliers, comment leur vendre la suite.
 
-Semaine 1
-✓ Complété
+### La garantie, écrite
 
-Semaine 2
-✓ Complété
+Ton contrat fixe un montant à AJOUTER à tes revenus. T’as appliqué le plan et t’y es pas ? Je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas.
 
-Semaine 3
-✓ Complété
+### Ce qui n’est pas inclus
 
-Semaine 4
-En cours
+- Je ne fais pas le travail à ta place. On le fait ensemble, c’est toi qui envoies les messages et qui tiens les rendez-vous.
+- Tes outils et ta pub restent à ta charge : ton abonnement Claude, les coûts d’envoi des SMS et des appels, et le reste selon ce que tu choisis.
 
-Semaine 5
-À venir
+[Postuler au Scaling Lab’](#apply)
 
-Fréquence de check-in
-Toutes les 48h max.
+La comparaison
 
-Croissance Composée — 6 Mois
+## Le Scaling Lab’ contre les autres accompagnements
 
-3k€
+Les autres
 
-8k€
+Scaling Lab’
 
-18k€
+Le format
 
-32k€
+Un groupe avec 300 personnes aussi perdues que toi.
 
-50k€
+Du 1-1, du premier au dernier jour. Jamais de groupe.
 
-75k€
+Ton interlocuteur
+
+Un coach payé à l’heure qui découvre ton business à chaque appel.
+
+Moi. Je connais ton offre, tes chiffres et tes excuses.
+
+Le contenu
+
+40 heures de vidéos à regarder seul après le boulot.
+
+Un plan de 120 jours qu’on ajuste à ta situation.
+
+L’expérience
+
+Il a arrêté de faire de l’agence depuis des années. Ou il n’a jamais commencé.
+
+J’ai toujours mon agence, sur le marché américain.
+
+Trouver des clients
+
+Un seul canal, celui qui marchait pour lui en 2021.
+
+Deux, choisis selon ton métier et ton budget.
+
+Si ça marche pas
+
+« T’as pas assez cru en toi. »
+
+Je continue gratuitement jusqu’à ce que t’y sois. C’est dans le contrat.
+
+Le plan d’action
+
+## 120 jours. De A à Z.
+
+Découpés en petites tâches, jour par jour. En moyenne il faut 100 jours pour que tout soit en place. Le record est à 39.
 
 Mois 1
 
-Mois 2
+### Les fondations
 
-Mois 3
+- Ta niche et ton offre de départ
+- Ton système IA, prêt à montrer
+- Tes profils et tes scripts
+- Tes premiers messages envoyés
 
-Mois 4
-
-Mois 5
-
-Mois 6
-
-Croissance médiane
-× 3,8 en 6 mois
-
-La Comparaison
-
-## le Scaling Lab' VS les autres accompagnements
-
-✗
-Les autres
-
-✓
-Scaling Lab'
-
-Format
-
-Comment ça se passe
-
-✗
-Calls de groupe — 15 personnes, 10 min de parole
-
-✓
-Suivi 1-1 exclusif — *jamais de groupe*
-
-Accès
-
-À qui tu parles
-
-✗
-Un "coach" délégué qui ne connaît pas ton business
-
-✓
-*Abdé en direct* — connaît ton business, tes chiffres, tes blocages
-
-Réactivité
-
-Délai de réponse
-
-✗
-48h+ pour une simple réponse Slack — si tu as de la chance
-
-✓
-Check-in toutes les *48h*, feedback actionnable en <2h
-
-Roadmap
-
-Ce que tu dois faire
-
-✗
-Vidéos de formation génériques, zéro contexte personnalisé
-
-✓
-Plan *J1→J120* sur-mesure, micro-tâches quotidiennes
-
-Méthodes
-
-Fraîcheur des tactiques
-
-✗
-Datant de 5–10 ans, marchés US inconnus
-
-✓
-Testées sur le *marché US en 2025-2026*, appliquées en France dès maintenant
-
-Système
-
-Canaux & couverture
-
-✗
-Un seul canal enseigné (LinkedIn ou cold email ou ads…)
-
-✓
-Système *complet et multimodal* — 4 canaux en parallèle, tout est lié
-
-Suivi dans le temps
-
-Ce qui se passe après
-
-✗
-Tu achètes un PDF — plus jamais de nouvelles
-
-✓
-*6 mois d'accès 24/7 à mon cerveau* — jusqu'à ce que tu scales
-
-Le Plan d'Action
-
-## 120 Jours. De A à Z.
-
-Mois 1 · ~14 jours
-
-### Les Fondations
-
-✓Choix de la niche & offre d'introduction
-
-✓Infrastructures de Croissance IA
-
-✓Profils sociaux + comptes publicitaires
-
-✓Système emailing/DM à froid
-
-✓1er lead magnet + séquences email
+T’as une offre, un prix et une démo. Tu parles déjà à des patrons.
 
 Mois 2
 
-### Activation
+### Les rendez-vous
 
-✓Optimisation du processus de vente
+- Tes appels réécoutés et corrigés
+- Ton premier guide gratuit
+- Tes relances automatiques
+- Objectif : ton premier client signé
 
-✓2 lead magnets supplémentaires
-
-✓Offre de partenariat + supports
-
-✓Système setter + premiers contenus
-
-✓Premières commissions de recommandation
+Tu sais quoi dire en rendez-vous, et pourquoi on te dit non.
 
 Mois 3
 
-### Accélération
+### L’accélération
 
-✓Scaling tous les canaux actifs
+- Une deuxième source de clients
+- Les mêmes systèmes, livrés plus vite
+- Tes premiers résultats clients à montrer
+- Tes prix qui montent
 
-✓Optimisation de la delivery
-
-✓Tests et itérations continues
-
-✓Expansion des canaux d'acquisition
-
-✓Automatisation poussée
+T’es plus à la merci d’un seul canal.
 
 Mois 4
 
-### Finalisation & Scale
+### Grossir
 
-✓Recrutements prioritaires
+- Ce qui se répète est automatisé
+- Ta première délégation
+- La pub, avec des preuves derrière
+- Tes chiffres suivis chaque semaine
 
-✓Leads magnets finaux + produit digital
+Tu sais ce que te coûte un client, et ce qu’il te rapporte.
 
-✓Nouveaux canaux de prospection froide
+Et les 2 derniers mois, on corrige ce qui coince et on pousse ce qui marche.
 
-✓Tunnel ads + contenu à échelle max
+Les partenaires du Scaling Lab’
 
-✓ROI cible : x5 à x10 sur l'investissement
+## Ils partaient du même endroit que toi
 
-Preuve Sociale
+Signé : le client s’est engagé. Encaissé : l’argent est sur le compte. Ne confonds pas les deux.
 
-## Quelques success stories du Scaling Lab'
+- **6**interviews
+- **3 h 20**de vidéo
+- **14**messages
 
-Interviews filmées — pas de témoignages anonymes, pas de résultats inventés.
+[34:33
 
-**6**Interviews
+### Rayane et Julien
 
-**3 h 20**De témoignages
+Agence pour entreprises de rénovation
+> « C’est presque plus des calls de vente, c’est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »Rayane, à 4:13 dans l’interview
 
-**6**Niches différentes
-
-[Nouvelle interview
-34:33
-
-### Ryan & Julien
-
-Agence de croissance · Niche du BTP
-
-6k€ à 22k€/mois
-
-> « C'est presque plus des calls de vente, c'est plus des formalités administratives. Les gars veulent déjà bosser avec toi. »
->
-> Ryan · à 4:13 dans l'interview
-
-**70k€+**contractés en un seul mois
-
-**21k€+**collectés sur leur meilleur mois](https://www.youtube.com/watch?v=f5lM0ymB2SQ)
-[Interview
-52:23
+~~6k€~~ à 21k€+encaissés sur leur meilleur mois. Et 70k€+ signés en un seul mois.](https://www.youtube.com/watch?v=f5lM0ymB2SQ)[52:23
 
 ### Louis
 
-En 2 mois · Centres de beauté
-
-4k€ à 58k€](https://www.youtube.com/watch?v=R5c1iT4V_Ts)
-[Interview
-25:02
+Centres d’épilation~~4k€/mois~~ à 58k€en 2 mois, les deux additionnés](https://www.youtube.com/watch?v=R5c1iT4V_Ts)[25:02
 
 ### Dylan
 
-En 6 mois · Cliniques esthétiques
-
-2,5k€ à 17k€/mois](https://www.youtube.com/watch?v=7G31z3wOkSY)
-[Interview
-20:50
+Cliniques esthétiques~~2,5k€~~ à 17k€signés sur un mois, 10k€ encaissés](https://www.youtube.com/watch?v=7G31z3wOkSY)[20:50
 
 ### Abdou
 
-En 6 mois · Experts-comptables
+Experts-comptables, au Canada~~0~~ à 15k$canadiens, encaissés sur un mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)[29:59
 
-0 à 15k€/mois](https://www.youtube.com/watch?v=E4vwqmR9ooo)
-[Interview
-29:59
+### Arthur et Matys
 
-### Arthur & Matys
-
-En 112 jours · Coachs et infopreneurs
-
-1 000€ à 10k€/mois](https://www.youtube.com/watch?v=RnQPJ1ECUB4)
-[Interview
-38:04
+YouTube pour entreprises et infopreneurs~~1k€~~ à 9,8k€sur un mois, en 3 mois et demi](https://www.youtube.com/watch?v=RnQPJ1ECUB4)[38:04
 
 ### Arnaud
 
-Niche de l'Habitat · après 5 ans en SMMA
+Habitat, après 4-5 ans bloqué~~3k€~~ à 10k€+par mois. Il était à 7,3k€ le jour de l’interview](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
-100k€/an](https://www.youtube.com/watch?v=01uFZGnZreQ)
+## Il pleut au Scaling Lab’
 
-[+ de Preuve/Résultat sur mon Instagram](https://www.instagram.com/its.abdechan/)
+Leurs messages, tels que je les reçois. Touche une capture pour la lire en grand.
+
+- **Yannis.** Parti de zéro. 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi.
+- **Dylan.** 5 clients signés en 3 semaines, à 1 500 € chacun, après avoir changé d’offre.
+
+  **Anthony.** Son deuxième contrat signé. Il travaille avec des installateurs de panneaux solaires.
+- **Rayane et Julien.** Deux clients signés, 7 000 € et 5 000 € payés d’avance, avec une garantie de 80 et 60 demandes de chantier.
+- **Max.** De 0 à 7 000 € par mois en 4 mois, dans son avis Trustpilot. « Vous allez devoir travailler. »
+- **Fodé.** Un premier paiement de 1 000 € reçu et un deuxième client signé à 2 000 € la veille, trouvés avec LinkedIn.
+- **Felix.** Son agence est passée au-dessus de 20 000 €, après plus de 2 ans bloquée sous 10 000 €, dans son avis Trustpilot.
+
+- **Anthony.** 2 500 € de pub dépensés, 25 000 € de ventes en 2 mois pour son client, un installateur de panneaux solaires. (Le chiffre du client, pas celui d’Anthony.)
+
+  **Arthur.** Un client accepte de lui donner 15 % de son chiffre d’affaires.
+- **Yannis.** Un devis à 9 990 € signé, et 7 rendez-vous livrés à une cliente sur le mois, soit 700 €.
+- **Un abonné YouTube.** Son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube gratuites.
+- **Adam.** Ses premiers 10 000 € en partant débutant, dans son avis Trustpilot.
+- **Arnaud.** Presque 10 000 € sur le mois, en comptant toute son agence.
+- **Yannis et Simon.** Yannis signe un client venu par recommandation : 2 000 € d’installation, puis 150 € par rendez-vous. Au-dessus, Simon signe un nouveau client à 1 400 €.
+
+Ils ont pas un cerveau de plus que toi. (Scoop : ils ont dû TRAVAILLER.)
+
+Ce sont leurs résultats. Les tiens dépendront de ton travail et de ton marché.
+
+[+ de preuves sur mon Instagram](https://www.instagram.com/its.abdechan/)[Postuler](#apply)
+
+Avant de postuler
+
+## C’est pour toi ? Sois honnête.
+
+### On va pas se mentir, va falloir taffer
+
+Compte 2 à 3 heures de deep work par jour, minimum. (Deep work hein. Être sur ta chaise à scroller entre deux prompts Claude, ça compte pas.)
+
+- **Prospecter**Des messages, des emails, des appels à des patrons. Tous les jours.
+- **Relancer**Ceux qui ont pas répondu, ou qui « veulent réfléchir ».
+- **Publier**Du contenu qui montre que tu connais leur métier.
+- **Vendre**Tes appels de vente, tes propositions, tes signatures.
+
+Ça se fait à côté des cours ou d’un boulot. Et je te lâche pas dans la nature : tu sais quoi faire chaque jour, et on corrige ensemble à chaque appel.
+
+### Postule si
+
+- Tu pars de zéro et t’as la dalle.
+- T’as une agence (sites, pubs, réseaux sociaux) et tu plafonnes.
+- Tu peux bloquer 2 à 3 heures de deep work par jour, du lundi au samedi.
+- T’es prêt à écrire à des patrons qui ne te connaissent pas. Tous les jours.
+- Tu préfères qu’on te dise cash ce qui va pas.
+
+### Ne postule pas si
+
+- T’as besoin que ça paie ton loyer le mois prochain.
+- Payer l’accompagnement te met dans le rouge.
+- Tu cherches un bouton magique ou le dernier outil à la mode.
+- Tu veux apprendre l’IA pour apprendre l’IA. YouTube, c’est gratuit.
+- Tu vas disparaître au bout de 3 semaines.
 
 FAQ
 
-## Questions Fréquentes
+## Questions fréquentes
 
-Comment fonctionne le plan de 120 jours ?
+Je pars de zéro et je ne sais pas coder. C’est possible ?
 
-Le programme démarre par **120 jours de construction intensive** découpés en micro-tâches quotidiennes : niche, offre, acquisition client, déploiement des infras IA et closing. La moyenne pour avoir un système complet opérationnel est de **100 jours** — le record actuel est **39 jours**. Les 4 mois suivants servent à optimiser, scaler et tester de nouvelles niches.
+Oui. Yannis n’avait jamais vendu de services à des entreprises, Simon sortait de son stage étudiant, Kaim n’avait aucun business avant. Moi-même je ne sais pas coder.
 
-Combien de temps faut-il consacrer au programme chaque semaine ?
+Claude Code, une IA, écrit le code à partir de ce que tu lui décris en français. Le plus dur est ailleurs : savoir qui aider, quoi leur promettre, et trouver les clients. C’est là-dessus qu’on passe le plus de temps.
 
-Le minimum requis est **2 heures de deep work par jour, du lundi au samedi**. Le format inclut 2 appels visio par semaine avec Abdé + accès Slack 24/7. Il est possible de commencer tout en restant salarié, à condition de tenir cette routine quotidienne.
+C’est quoi exactement une agence IA ?
 
-Quel niveau faut-il avoir pour rejoindre le Scaling Lab' ?
+Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous.
 
-Le programme accueille des profils entre **0 et 50k€/mois** de CA — la majorité des membres rejoignent entre 0 et 15k€/mois. Débutants, freelances, agences SMMA ou agences existantes qui veulent ajouter des services IA à haute marge sont tous acceptés. Ce qui change selon le niveau, c'est la priorisation des premiers 30 jours.
+Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins.
 
-Dans quelles niches le système a-t-il été validé ?
+Pourquoi un patron me paierait, moi, qui débute ?
 
-**75+ niches** ont été testées et validées : immobilier, BTP, cliniques esthétiques, installateurs solaires, restaurants, e-commerce, coaching, SaaS, avocats, médecins, et bien d'autres. À ce jour, aucune niche n'a été trouvée où le système ne fonctionne pas. Un process de validation de niche en **48h** est intégré au programme pour les cas atypiques.
+Parce qu’au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n’es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie.
 
-[→ Explorer les 15 niches validées avec stats, pain points et cas clients](https://lescalinglab.com/agences/)
+Une fois que t’as des résultats, tu passes aux frais d’installation plus un montant par mois. C’est ce qu’a fait Yannis : 2 000€ d’installation, puis 150€ par rendez-vous.
 
-Quelle est la différence entre le Scaling Lab' et une formation en ligne ?
+Combien ça coûte ?
 
-Le Scaling Lab' est un **accompagnement 1-1** — pas une formation avec des modules vidéo à regarder seul. Tu as accès direct à Abdé Chan via Slack 24/7 et 2 appels visio par semaine, avec un plan d'action personnalisé à ta situation exacte. Il n'y a pas de communauté générique : chaque décision — niche, offre, script, infra — est revue et validée ensemble.
+Plusieurs milliers d’euros. La fourchette est écrite dans le formulaire, avant que tu confirmes ton créneau. Le montant exact, je te le donne en appel, quand je connais ta situation.
 
-Pourquoi le Scaling Lab' est-il différent des autres accompagnements IA ?
+Si ça te met dans le rouge, ne postule pas. [Le guide est gratuit](https://lescalinglab.com/guide), mes vidéos aussi.
 
-Abdé Chan dirige activement sa propre agence d'infrastructure IA sur le marché américain — **723k$ de cash collecté, 86% de marges**. La majorité des coachs dans ce domaine ont arrêté de faire de l'agence depuis des années et enseignent des méthodes obsolètes. Ici, chaque script, tunnel et infra IA est testé sur des clients réels chaque semaine — dans le marché le plus compétitif au monde.
+C’est quoi la garantie ?
 
-Pourquoi faire confiance à Abdé Chan plutôt qu'à un autre coach ?
+Ton contrat fixe un montant à ajouter à tes revenus. Si t’as appliqué le plan et que t’y es pas à la fin, je continue à t’accompagner gratuitement jusqu’à ce que ce soit le cas. Pas de « satisfait ou remboursé » : ça attire le pire type de client.
 
-Son revenu principal vient de son agence — pas de ce programme. Il publie tous ses chiffres sur YouTube. Il a personnellement accompagné **115+ agences dans 75+ niches**, et est lui-même parti de **1 700€ en 6 mois** avant de scaler à 27 000€/mois — il connaît chaque blocage de l'intérieur.
+Ça prend combien de temps par semaine ?
 
-Quel est le tarif de l'accompagnement ?
+2 à 3 heures de deep work par jour, du lundi au samedi, c’est le minimum. Dedans il y a la prospection, les relances, le contenu et les appels de vente. Ça se fait en étant salarié ou étudiant, si tu tiens la cadence. Certains font plus, week-ends compris, et ça se voit dans leurs résultats.
 
-Le tarif est discuté uniquement en appel live, une fois ton profil validé. Ce que tu apprends à livrer à tes clients se facture entre **2 000€ et 15 000€** par infrastructure, plus un retainer mensuel de **500€ à 2 000€/mois**. C'est un investissement premium — les détails complets sont présentés en appel.
+Quand est-ce que je signe mon premier client ?
 
-Où se déroule l'accompagnement — est-il accessible hors de France ?
+Yannis a signé pendant son premier mois. Simon, au bout de 5 semaines. Moi, j’ai mis 5-6 mois. Un message que t’envoies aujourd’hui rapporte 2 à 4 semaines plus tard, et la plupart des gens arrêtent au bout d’une semaine.
 
-L'accompagnement est **100% en ligne** — Slack, visio, outils en ligne. Il est accessible depuis n'importe quel pays francophone : France, Belgique, Suisse, Canada, Maroc, et au-delà. Les méthodes d'acquisition enseignées fonctionnent aussi bien sur les marchés locaux que sur le marché international (US, UK, EU).
+Le marché est pas déjà saturé ?
 
-Quelle garantie de résultats propose le Scaling Lab' ?
+De gens qui « font de l’IA », oui. Chaque mois une avalanche de nouveaux experts débarque avec la même offre.
 
-**Oui, il y a une garantie de résultats.** Les détails ne sont pas publiés ici — ils sont présentés uniquement **en appel, en live**, une fois que le fit avec ton profil et tes objectifs est validé ensemble.
+De gens qui disent à un installateur solaire « je te ramène 15 demandes de devis par mois, tu paies au résultat » ? Beaucoup moins. C’est pour ça qu’on commence par la niche et l’offre.
 
-## Prêt à transformer ton Agence IA ?
+C’est quoi la différence avec une formation ?
 
-6 mois d'accompagnement. Un plan de 120 jours. Un suivi 1-1 intensif. Les résultats, pas les promesses.
+Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence ensemble : on choisit, on écrit, on envoie, on réécoute, on corrige.
 
-✓Suivi 1 to 1 par Abdé directement sur **6 mois MINIMUM**
+J’ai déjà une agence. Qu’est-ce que ça change ?
 
-✓Accès direct sur des appels visio et Slack **24/7**
+On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayane et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
 
-✓Plan de lancement et scaling complet de ton Agence **personnalisé**
+Je peux le faire depuis quel pays ?
 
-✓**+50 offres prouvées** sur 75 niches
+N’importe quel pays francophone. Tout se passe en visio et sur Slack. Tes clients peuvent être en France, en Belgique, en Suisse, au Canada, au Maroc, ou aux États-Unis si tu parles anglais.
 
-✓Créer des Infras IA clé en main **sans coder** et les vendre entre 2k€ et 15k€
+Appel de 30 minutes
 
-✓Tunnel d'acquisition complet pour remplir ton calendrier d'appels qualifiés jusqu'à **50k€/mois**
+## Prends ta part du gâteau
 
-Limité à **4 places** par mois
+30 minutes en visio, toi et moi. Je regarde où t’en es, je te dis ce que je ferais à ta place, et on voit si ça vaut le coup de bosser ensemble.
 
-[+ de Preuve/Résultat sur mon Instagram](https://www.instagram.com/its.abdechan/)
+- **Tu choisis un créneau** et tu réponds à quelques questions. La fourchette de prix est écrite dans le formulaire.
+- **On se parle 30 minutes.** Viens avec ta situation et tes chiffres si t’en as.
+- **Si je peux pas t’aider, je te le dis** et on s’arrête là. J’ai aucun intérêt à prendre la mauvaise personne.
+- **Si on bosse ensemble** : tu signes ton contrat, t’as accès au Slack (notre messagerie) et aux documents, et on commence par choisir ta niche.
+
+[@its.abdechan](https://www.instagram.com/its.abdechan/)

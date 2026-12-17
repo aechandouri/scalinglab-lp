@@ -1,137 +1,64 @@
 ---
-title: Comment réduire le churn agence IA | Scaling Lab'
-description: Méthode pour réduire le taux de churn et maximiser la LTV de ses clients en agence IA — par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Réduire le churn de son agence IA | Scaling Lab'
+description: Garder ses clients en agence IA : signer les bons, montrer vite un premier résultat, donner des nouvelles et repérer un départ avant l'email.
+url: https://lescalinglab.com/agences/comment-reduire-churn-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment réduire le churn et garder ses clients en agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment réduire le churn de ton agence IA
 
-# Comment réduire le churn et garder ses clients en agence IA
+Le churn, ce sont les clients qui arrêtent de travailler avec toi. Tu le réduis en montrant vite un premier résultat et en appelant le client avant qu’il ait des doutes.
 
-Acquérir un client coûte 5 à 10 fois plus cher que le garder. Une agence avec 30% de churn mensuel construit sur du sable — peu importe combien elle signe.
+Tu signes des clients d’un côté et tu en perds de l’autre.
 
-÷2
+- Le client ne voit pas ce que ton système lui ramène.
+- Les premières semaines passent sans nouvelles de ta part.
+- Tu apprends son départ par un email de résiliation.
+- Tu avais trop promis pour décrocher la signature.
 
-churn réduit par 2 par la méthode d'Abdé
+## Garder tes clients, du premier jour au renouvellement
 
-14 jours
+1. ### Signe les bons clients
 
-pour le premier résultat client
+   Un patron qui n’a pas de quoi te payer, ou qui ne rappelle jamais personne, partira quoi que tu fasses. Trie avant de signer et annonce ce que tu attends de lui. Refuser un client au départ te coûte moins que de le perdre après deux mois de tensions.
+2. ### Vise un premier résultat rapide
 
-86%
+   Cherche ce qui peut se voir dès les premières semaines, comme des appels manqués rattrapés ou des avis Google demandés à ses clients. Préviens-le chaque fois que ça arrive. Il se rappelle pourquoi il t’a choisi, pendant que le reste du système se met en place.
+3. ### Envoie des nouvelles chaque semaine
 
-marges maintenues à 350k€/an
+   Quelques lignes suffisent : les demandes reçues, les rendez-vous tenus, ce que tu changes. Envoie-les surtout quand la semaine est mauvaise. Un client qui lit « voilà ce qui bloque et ce que je fais » reste plus facilement que celui qui attend sans savoir.
+4. ### Repère les signes avant le départ
 
-Le problème réel
+   Il répond plus lentement, il saute un point de suivi, il redemande à quoi sert telle ligne de la facture. Appelle-le le jour même et pose la question franchement : « Qu’est-ce qui ne vous convient pas en ce moment ? » Tu peux encore corriger.
+5. ### Prépare le renouvellement tôt
 
-Tu signes 2 clients et tu en perds 1 par mois. La croissance s'annule.
+   Bien avant la fin du contrat, faites le bilan ensemble : les chiffres du départ, ceux d’aujourd’hui, ce qu’il veut pour la suite. Propose un objectif pour la prochaine période. Vous évitez tous les deux le coup de fil gêné de la dernière semaine.
 
-- ✕
-  Tes clients ne voient pas les résultats parce que tu n'as pas de système de reporting
-- ✕
-  L'enthousiasme du début s'érode — le client oublie pourquoi il t'a signé
-- ✕
-  Aucun système de feedback — tu découvres qu'un client veut partir 48h avant l'annulation
-- ✕
-  Tu n'as pas de moment « wow » dans les 30 premiers jours qui crée l'ancrage émotionnel
+## En vidéo
 
-La méthode
+[Comment j’ai réduit le churn dans mon agence](https://www.youtube.com/watch?v=kh2cXi8mKZ4)[L’interview de Dylan, agence pour cliniques esthétiques](https://www.youtube.com/watch?v=Y2heMDCgvto)
 
-## Le système anti-churn en 3 niveaux
+## Questions
 
-1
+Quel taux de churn est normal ?
 
-Niveau 1 : Le premier résultat en 14 jours
+Je n’ai pas de chiffre fiable à te donner pour les agences IA (et méfie-toi de ceux qui en citent un sans source). Compare-toi à toi-même : note chaque mois combien de clients partent et pour quelle raison. Si la même raison revient, tu sais quoi corriger.
 
-Le « first win » dans les 2 premières semaines ancre la confiance. Même petit (10 leads générés, 2 appels bookés), il prouve que ça fonctionne. Sans first win, le churn commence à se préparer.
+Comment retenir un client qui veut partir ?
 
-2
+Écoute d’abord, sans te défendre. S’il a raison, dis ce que tu corriges et pour quelle date, puis applique ta garantie si le contrat la prévoit. S’il a déjà décidé, laisse-le partir proprement avec ses données. Il parlera de toi à d’autres patrons.
 
-Niveau 2 : Le reporting comme levier de rétention
+Un contrat long suffit-il à garder un client ?
 
-Un tableau de bord que le client peut consulter en autonomie + rapport mensuel avec comparaison vs mois précédent. Le client qui voit ses chiffres grandir ne part pas.
+Il donne au système le temps de tourner, et il évite un départ sur un mauvais mois. Mais un client retenu seulement par une clause partira à la première occasion, en le racontant autour de lui. Prévois une durée raisonnable et une sortie claire.
 
-3
+Comment rester utile à un client satisfait ?
 
-Niveau 3 : Le système de feedback proactif
+Continue à régler ses problèmes dans l’ordre. Quand les demandes arrivent bien, regarde les absences aux rendez-vous, puis les anciens clients à recontacter. Propose une chose à la fois, avec ses chiffres, et laisse-lui le temps d’en voir l’effet.
 
-Pulse mensuel automatique (3 questions courtes). Si la satisfaction descend, tu interviens avant la décision de résiliation. Abdé l'a fait et a divisé son taux de churn par 2.
+## Le faire avec moi
 
-Ce qu'Abdé Chan dit sur le sujet
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
-[▶ YouTube
-
-Abdé Chan — Comment j'ai réduit mon taux de churn par 2 dans mon agence #smma #agencemarketing
-
-« -là. OK, c'est peut-être fini avec le client, mais tu vas pouvoir récupérer, comme je l'ai mis ici, beaucoup de feedback. Il faut que tu mettes en place bah l'inverse ou l'antittest du cold on boarding qui est un coldof boarding. C'est durant ce moment-là que tu vas pouvoir identifier le vrai problème avec ton client parce que là, il se barre. OK, »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=kh2cXi8mKZ4)
-
-[▶ YouTube
-
-Abdé Chan — Comment Dylan est passé de 2,5k/mois à 17k/mois avec son agence IA
-
-« 100 % ? Ouais, c'était résutage à 100 % sur le contenu, ben en fait même sur la partie marketing, je savais pas trop véhiculer le message que je devais avoir et cetera. Donc au fur et à mesure, ben quand on s'est rencontré, ça a été un peu l'élément de déclencheur qui a fait que je me suis dit "OK, il fallait que j'axe mon message sur une seule pr »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Y2heMDCgvto)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment scaler son agence IA au-delà de 10k€/mois
-
-Lire le guide →](https://lescalinglab.com/agences/comment-scaler-agence-ia-50k/)
-[Comment upseller ses clients et passer de 3k€ à 7k€+ par…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-upsell-clients-agence-ia/)
-[Comment utiliser GoHighLevel pour lancer et scaler son ag…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-utiliser-gohighlevel-agence-ia/)
-[Comment automatiser sa prospection pour générer des leads…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-automatiser-prospection-agence-ia/)
-[Comment booker des appels de vente qualifiés pour ton age…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-booker-appels-qualifies-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quel est un taux de churn normal pour une agence IA ?
-
-Moins de 5% par mois est l'objectif. Soit moins de 1 client sur 20 qui part chaque mois. Abdé Chan cible moins de 3% après avoir mis en place ses systèmes de rétention.
-
-Comment savoir qu'un client risque de partir ?
-
-Les signaux : il répond plus lentement, il pose moins de questions, il saute des calls mensuels. Un système de feedback automatique (pulse check mensuel) détecte ces signaux avant qu'ils deviennent une décision.
-
-Peut-on récupérer un client qui veut partir ?
-
-Souvent oui, si tu interviens à temps. Un appel de diagnostic immédiat, une solution concrète proposée dans les 48h, et un geste commercial (mois offert, audit gratuit) suffisent dans 40 à 60% des cas.
-
-Comment augmenter la LTV de ses clients ?
-
-Upsell naturel : une fois le premier résultat livré, propose le service complémentaire (Ads si tu as commencé par chatbot, CRM si tu as commencé par Ads). Le client satisfait accepte l'upsell dans 50%+ des cas.
-
-Faut-il des contrats longue durée pour éviter le churn ?
-
-6 mois minimum est le standard dans le programme. Un engagement clair dès le départ + une garantie résultat rassure le client et sécurise ton revenu récurrent.
+[Postuler](https://lescalinglab.com/#apply)

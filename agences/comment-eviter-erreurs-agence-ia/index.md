@@ -1,149 +1,68 @@
 ---
-title: Comment éviter les erreurs agence IA | Scaling Lab'
-description: Les 5 erreurs fatales des agences IA en 2025 — et les corrections exactes pour chacune. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Éviter les erreurs qui bloquent une agence IA | Scaling Lab'
+description: Vendre l'outil, construire sans vendre, viser tout le monde, arrêter trop tôt : les erreurs courantes d'une agence IA et comment les corriger.
+url: https://lescalinglab.com/agences/comment-eviter-erreurs-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Les 5 erreurs qui tuent les agences IA — et comment les éviter
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment éviter les erreurs qui bloquent une agence IA
 
-# Les 5 erreurs qui tuent les agences IA — et comment les éviter
+Beaucoup de gens montent une agence IA et n’ont toujours aucun client un an plus tard. Voici les erreurs que je vois le plus souvent, dont plusieurs que j’ai faites.
 
-99% des agences IA qui échouent font les mêmes 5 erreurs. Les identifier tôt te fait gagner 6 à 12 mois sur ta courbe d'apprentissage.
+Tu travailles tous les soirs, et tu n’as toujours pas signé.
 
-5 erreurs
+- Tu changes de plan à chaque nouvelle vidéo.
+- Tu connais tous les outils et aucun patron.
+- Tes messages parlent d’IA, et personne ne répond.
+- Tu ne sais pas dire ce qui a marché la semaine dernière.
 
-communes à 99% des agences IA qui stagnent
+## Cinq erreurs et leur correction
 
-2h/jour
+1. ### Vendre de l’IA
 
-de prospection minimum avant 5k€/mois
+   Dis ce que le patron reçoit, comme des demandes de devis ou des appels manqués rattrapés. Relis ta phrase d’offre et enlève le mot IA. Si elle ne veut plus rien dire, tu vendais l’outil. Réécris-la avec un résultat qu’il peut compter à la fin du mois.
+2. ### Construire au lieu de vendre
 
-3 mois
+   J’ai passé des mois à construire des systèmes que personne ne m’avait demandés. Claude Code (une IA qui code à ta place) rend ça encore plus tentant. Monte une seule démonstration, puis consacre 2 à 3 heures par jour à contacter des patrons jusqu’à ce que ton agenda se remplisse.
+3. ### Parler à tout le monde
 
-durée minimum sur une niche avant d'en changer
+   Un message écrit pour toutes les entreprises n’intéresse aucun patron en particulier. Choisis un métier où chaque vente rapporte beaucoup et tiens-le assez longtemps pour avoir des réponses. Elles arrivent souvent 2 à 4 semaines plus tard. Change ton message avant de changer de métier.
+4. ### Arrêter trop tôt
 
-Le problème réel
+   Une semaine de messages ne prouve rien. Envoie-en 20 à 30 par jour et note les résultats. Quand tu obtiens 4 à 7 rendez-vous pour 100 messages, continue. En dessous, corrige la liste ou la première phrase, une seule chose à la fois, pour savoir ce qui a joué.
+5. ### Laisser le client sans nouvelles
 
-Tu travailles dur mais ta croissance stagne — sans savoir exactement pourquoi.
+   Un client qui ne voit rien pense que rien ne se passe. Donne-lui un tableau simple dès la première semaine, puis un message régulier qui dit ce qui a marché, ce qui a raté et ce que tu changes. Il supportera beaucoup mieux un mois moyen.
 
-- ✕
-  Tu changes de stratégie chaque semaine en suivant les dernières tendances LinkedIn
-- ✕
-  Tu vends de la technologie plutôt que des résultats — tes prospects ne comprennent pas pourquoi te payer
-- ✕
-  Tu consacres 80% de ton temps à la technique et 20% à la vente — c'est l'inverse qu'il faudrait
-- ✕
-  Tu n'as pas de niche claire — « toutes les PME » n'est pas un marché cible
+## En vidéo
 
-La méthode
+[La raison pour laquelle ton agence est bloquée](https://www.youtube.com/watch?v=H_Bgi13j9G4)[Comment éviter le piège des automatisations IA](https://www.youtube.com/watch?v=PSe--JoHb34)
 
-## Les 5 corrections exactes
+## Questions
 
-1
+Quelle erreur corriger en premier ?
 
-Erreur 1 : Vendre de l'IA au lieu de vendre des résultats
+Celle qui te bloque le plus tôt. Sans rendez-vous, travaille ton message et le nombre d’envois. Avec des rendez-vous sans signature, travaille tes questions et ton offre. Avec des clients qui partent, regarde ta livraison. Prends une seule erreur par semaine.
 
-Correction : reformuler toute l'offre en résultats mesurables. « 15 RDV qualifiés en 30 jours » au lieu de « chatbot IA GoHighLevel ». Le client achète un résultat, pas un outil.
+Peut-on réussir sans prospecter ?
 
-2
+Difficilement au début, parce que personne ne te connaît. La prospection (contacter toi-même des patrons) te donne tes premiers rendez-vous. Les vidéos et la publicité prennent le relais quand tu as des résultats à montrer. Le bouche-à-oreille aide, mais tu ne décides pas quand il arrive.
 
-Erreur 2 : Négliger l'acquisition au profit de la technique
+Vaut-il mieux être moins cher que les autres ?
 
-Correction : minimum 2 heures par jour de prospection active jusqu'à 5k€/mois de MRR. Zéro formation technique sans prospection en parallèle. Les outils ne génèrent pas de clients.
+Non. Tu trouveras toujours quelqu’un de moins cher, souvent dans un pays où le loyer coûte bien moins que le tien. Cherche plutôt un métier où tu rapportes beaucoup à chaque client, et réduis son risque avec un paiement au résultat.
 
-3
+Peut-on payer quelqu’un pour prospecter à sa place ?
 
-Erreur 3 : Sous-estimer le niveau requis pour closer
+J’ai essayé à mes débuts, avec une bonne partie de l’argent de mes stages. Ça n’a rien donné, parce que mon offre était mauvaise (et l’assistant n’y pouvait rien). Trouve d’abord toi-même un message qui obtient des rendez-vous, tu le confieras ensuite.
 
-Correction : pratiquer le script de vente à froid, enregistrer et réécouter chaque appel, identifier 1 point d'amélioration par appel. Le closing est un muscle — ça s'entraîne.
+Comment savoir si le métier visé est le mauvais ?
 
-4
+Appelle des patrons et écoute. Si leurs ventes rapportent peu, ou si personne ne voit de problème à régler, change. S’ils confirment le problème au téléphone mais ignorent tes messages, garde le métier et réécris ton message.
 
-Erreur 4 : Changer de niche à chaque client difficile
+## Le faire avec moi
 
-Correction : choisir 1 niche sur 3 mois minimum avant d'en sortir. La réputation sectorielle se construit dans la durée. Les premières 4 semaines dans une niche sont toujours les plus difficiles.
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
-5
-
-Erreur 5 : Travailler sans système de reporting client
-
-Correction : tableau de bord GHL partagé + rapport mensuel automatique dès le premier client. Les clients qui voient leurs résultats ne partent pas.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — la raison pour laquelle t'es bloqué sous 10k€ - 20k€
-
-« ué, elle est simple, c'est que tu ne passes pas au moins 80 % voire 90 % de ton temps sur ces trois trucs qui sont essentiels, qui doivent littéralement t'obséder tous les matins quand tu te lèves et que tu commences ton deepwork. Priorité numéro 1, attirer du trafic. Personne ne sait qui tu es. Tu dois impérativement maximiser les points de touche »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=H_Bgi13j9G4)
-
-[▶ YouTube
-
-Abdé Chan — en 23s tu lui expliques comment éviter le piège des automatisations IA
-
-« onde tombe, c'est de se présenter comme un vendeur d'IA. On n'est pas des vendeurs d'IA, on n'est pas des vendeurs d'automatisation. Ça c'est des commodités, c'est pas vraiment quelque chose de très puissant ou de très euh valorisé. On utilise effectivement l'IA, on utilise des automatisations mais pour créer un résultat. OK. pour vendre du résulta »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=PSe--JoHb34)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment facturer plus fort avec ton agence IA — de 500 à…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-facturer-plus-fort-agence-ia/)
-[Comment garantir des résultats à ses clients en agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-garantir-resultats-clients-agence-ia/)
-[Comment générer du trafic qualifié pour une agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-generer-trafic-agence-ia/)
-[Comment gérer l'objection prix et ne plus baisser ses tarifs
-
-Lire le guide →](https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/)
-[Comment livrer ses clients avec une agence IA — sans te n…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quelle est l'erreur la plus fréquente des agences IA débutantes ?
-
-Vendre de la technologie au lieu de vendre des résultats. 'Je fais de l'automatisation IA' ne provoque aucun achat. 'Je génère 15 RDV qualifiés/mois pour vos commerciaux' provoque une curiosité immédiate.
-
-Est-ce qu'on peut réussir en agence IA sans vendre activement ?
-
-Non. L'inbound et le contenu organic arrivent après 6-12 mois de publication régulière. En dessous de 10k€/mois de MRR, la prospection active est non-négociable. Il n'y a pas de shortcut.
-
-Comment savoir si on est dans la bonne niche ?
-
-Après 30 jours de prospection active dans une niche : si tu n'as pas obtenu 1 appel intéressé sur 100 contacts, la niche est trop compétitive ou ton message est trop générique. Ajuste le message avant de changer de niche.
-
-L'erreur de pricing peut-elle couler une agence ?
-
-Oui. Sous-pricer attire des clients exigeants avec peu de budget. Sur-pricer sans preuve sociale crée de la méfiance. Le bon prix : le plus élevé que tu peux justifier avec les preuves dont tu disposes aujourd'hui.
-
-Combien de temps pour corriger une de ces erreurs ?
-
-Entre 2 semaines (reformulation de l'offre) et 3 mois (construction de la réputation niche). Les corrections rapides : offre, message, script. Les corrections longues : réputation, contenu, réseau.
+[Postuler](https://lescalinglab.com/#apply)

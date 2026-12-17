@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personne n'achète de l'IA · le breakdown d'Abdé Chan</title>
+<meta name="description" content="Ce qu'ils achètent vraiment, à qui le vendre, à quel prix, et comment le livrer avec Claude Code. Le breakdown d'Abdé Chan, avec 6 outils qui calculent à ta place.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06060F">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Personne n'achète de l'IA.">
+<meta property="og:description" content="Quoi vendre, à qui, à quel prix, et comment le livrer avec Claude Code. Avec 6 outils qui calculent à ta place.">
+<meta property="og:image" content="https://lescalinglab.com/guide/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/guide/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/guide/fonts/clash-display-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/guide/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<style>
+@font-face{font-family:"Clash Display";src:url(/guide/fonts/clash-display-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(/guide/fonts/barlow-400-latin.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(/guide/fonts/jetbrains-mono-500-latin.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(/guide/fonts/barlow-500-latin.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(/guide/fonts/barlow-600-latin.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Playfair Wordmark";src:url(/guide/fonts/playfair-wordmark.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+
+:root{
+  --ink:#06060F; --deep:#0D0D1F; --line:#22213F;
+  --txt:#ECEBF7; --muted:#ADABCB; --dim:#8C8AB0;
+  --indigo:#3B2FE8; --bright:#6055FF; --tint:#C8C4FF;
+  --paper:#F4F1EA; --pline:#DED7C7; --pink:#16151C; --pmut:#5C584F;
+  --ok:#48DCA6; --warn:#FFC56B; --no:#FF8098;
+  --display:"Clash Display", Barlow, system-ui, sans-serif;
+  --body:Barlow, system-ui, -apple-system, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{background:var(--ink);color:var(--txt);font:400 18px/1.62 var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+@media (min-width:900px){body{font-size:19px}}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--tint);outline-offset:3px;border-radius:4px}
+::selection{background:var(--bright);color:#fff}
+
+.wrap{width:min(1140px,calc(100% - 40px));margin-inline:auto}
+.col{width:min(660px,calc(100% - 40px));margin-inline:auto}
+.wide{width:min(1040px,calc(100% - 32px));margin-inline:auto}
+
+.wm{font-family:"Playfair Wordmark",Georgia,serif;font-style:italic;letter-spacing:-.02em;white-space:nowrap;font-size:23px;text-decoration:none}
+.wm .a{font-weight:400;color:rgba(255,255,255,.86)} .wm .b{font-weight:900;color:var(--tint)}
+
+h1,h2{font-family:var(--display);font-weight:500;letter-spacing:-.01em;word-spacing:.1em}
+h1{font-size:clamp(48px,11vw,112px);line-height:.98}
+h2{font-size:clamp(32px,6vw,54px);line-height:1.08;max-width:17ch}
+h3{font-family:var(--body);font-weight:600;font-size:clamp(20px,2.4vw,23px);line-height:1.3}
+p+p{margin-top:.9em}
+strong{font-weight:600;color:#fff}
+.k{display:block;font:500 15px/1.3 var(--body);color:var(--tint);margin-bottom:12px}
+.muted{color:var(--muted)}
+.aside{color:var(--muted)}
+.lead{font-size:1.12em}
+.small{font-size:15px;color:var(--muted)}
+
+/* barre du haut */
+.bar{position:fixed;top:0;left:0;right:0;z-index:60;height:52px;background:rgba(6,6,15,.94);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .3s ease}
+.bar.show{transform:none}
+.bar .wrap{height:100%;display:flex;justify-content:space-between;align-items:center}
+.bar .wm{font-size:20px}
+.bar button{background:none;border:0;min-height:44px;padding:0 4px;cursor:pointer;font:500 16px var(--body);color:var(--txt);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--bright);transform-origin:0 50%;transform:scaleX(0)}
+.sheet{position:fixed;inset:0;z-index:95;background:rgba(6,6,15,.96);display:none;overflow:auto}
+.sheet.open{display:block}
+.sheet nav{width:min(560px,calc(100% - 40px));margin:0 auto;padding:22px 0 40px}
+.sheet .x{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.sheet .x button{background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;font:500 16px var(--body)}
+.sheet a{display:flex;gap:14px;align-items:baseline;min-height:50px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font:500 20px/1.25 var(--body)}
+.sheet a small{font-size:15px;color:var(--tint);width:26px;flex:none}
+.sheet .grp{margin:26px 0 4px;font-size:15px;color:var(--muted)}
+
+/* couverture */
+.cover{padding:20px 0 64px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.top button{background:none;border:0;min-height:44px;cursor:pointer;font:500 16px var(--body);color:var(--muted)}
+.cover-grid{display:grid;gap:36px;align-items:center;padding-top:44px}
+@media (min-width:980px){.cover-grid{grid-template-columns:1.15fr .85fr;gap:60px;padding-top:56px}}
+.cover h1{margin:14px 0 24px}
+.cover h1 em{font-style:normal;color:var(--tint)}
+.cover .sub{font-size:clamp(19px,2.2vw,22px);line-height:1.5;color:var(--muted);max-width:30em}
+.cover .sub strong{color:var(--txt);font-weight:500}
+.meta{margin-top:20px;font-size:16px;color:var(--dim)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:28px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:8px;background:var(--indigo);color:#fff;text-decoration:none;font:600 17px/1 var(--body);border:1px solid var(--indigo);cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--bright);border-color:var(--bright)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--txt)}
+.btn.ghost:hover{border-color:var(--tint)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.light:hover{background:var(--tint);border-color:var(--tint)}
+.ar{width:18px;height:18px;flex:none}
+.by{display:flex;align-items:center;gap:12px;margin-top:32px}
+.by img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.by b{display:block;font-weight:600;font-size:16px}
+.by span{font-size:15px;color:var(--muted);line-height:1.35;display:block}
+
+/* photos : un seul traitement pour toutes */
+.ph{position:relative;overflow:hidden;border-radius:10px;background:#11111f}
+.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.86) contrast(1.03)}
+.cover .ph{aspect-ratio:4/5}
+@media (max-width:979px){.cover .ph{aspect-ratio:4/3}.cover .ph img{object-position:60% 22%}}
+.opener{position:relative;margin:0 auto 34px;width:min(1040px,100%)}
+.opener figcaption{width:min(660px,calc(100% - 40px));margin:12px auto 0;font-size:15.5px;line-height:1.45;color:var(--muted)}
+.opener figcaption b{color:#fff;font-weight:600}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(1040px,calc(100% - 32px));margin:0 auto}
+.duo .ph{aspect-ratio:4/5;border-radius:10px}
+.duo .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,15,0) 34%,rgba(6,6,15,.72) 62%,rgba(6,6,15,.94) 100%)}
+.duo .tag{position:absolute;left:14px;right:12px;bottom:12px;z-index:2;color:#fff;font:500 clamp(18px,3vw,30px)/1.1 var(--display);word-spacing:.06em}
+.duo .tag{text-shadow:0 1px 8px rgba(6,6,15,.6)}
+.duo .tag small{display:block;font:500 14px/1.3 var(--body);color:var(--tint);margin-bottom:4px;word-spacing:0}
+.inline-ph figcaption{margin-top:8px;font-size:15px;line-height:1.45;color:var(--muted)}
+.opener .ph{aspect-ratio:16/8;border-radius:0}
+@media (min-width:1080px){.opener .ph{border-radius:12px}}
+@media (max-width:700px){.opener .ph{aspect-ratio:4/3}}
+.opener .ph img{object-position:var(--pos,50% 50%)}
+
+/* photo + schéma */
+.dg{display:grid;gap:18px}
+.dg-m>.ph{aspect-ratio:4/3}
+@media (max-width:899px){.dg-m>.ph.tall{aspect-ratio:3/4}}
+.dg figcaption{width:calc(100% - 32px)}
+.dg .duo{width:calc(100% - 32px)}
+.dg .duo .ph{aspect-ratio:4/5;border-radius:10px}
+.sk{width:calc(100% - 32px);margin:0 auto;background:var(--deep);border-radius:12px;padding:20px 16px 18px}
+.sk>.k{margin-bottom:16px}
+.sk-end{margin-top:16px;font-size:15.5px;line-height:1.45;color:var(--muted)}
+.sk-end strong{color:#fff;font-weight:600}
+.sk-src{margin-top:8px;font-size:13.5px;line-height:1.35;color:var(--dim)}
+@media (min-width:900px){
+  .dg{grid-template-columns:1.45fr 1fr;gap:16px;width:min(1040px,calc(100% - 40px))}
+  .dg-m>.ph{border-radius:12px}
+  .dg figcaption{width:auto;margin:12px 0 0}
+  .dg .duo{width:100%}
+  .sk{width:auto;margin:0;padding:24px 22px;display:flex;flex-direction:column;justify-content:center}
+}
+.wf{--s:9px;display:flex;justify-content:space-between;gap:8px}
+@media (max-width:374px){.wf{--s:8px}}
+.wf>div{width:calc(var(--s)*10)}
+.wf i{display:block;position:relative;width:calc(var(--s)*10);height:calc(var(--s)*10);background:radial-gradient(circle,#2a2850 calc(var(--s)*.33),transparent calc(var(--s)*.38)) 0 0/var(--s) var(--s)}
+.wf i::before,.wf i::after{content:"";position:absolute;left:0;background:radial-gradient(circle,var(--c,var(--bright)) calc(var(--s)*.33),transparent calc(var(--s)*.38)) 0 0/var(--s) var(--s)}
+.wf i::before{bottom:0;width:calc(var(--s)*10);height:calc(var(--r)*var(--s))}
+.wf i::after{bottom:calc(var(--r)*var(--s));width:calc(var(--p)*var(--s));height:var(--s)}
+.wf b{display:block;margin-top:10px;font:500 30px/1 var(--display);color:#fff}
+.wf span{display:block;margin-top:5px;font-size:14.5px;line-height:1.3;color:var(--muted)}
+.wf .hi{--c:#fff}
+.wf .hi b{color:var(--tint)}
+.bars{display:grid;gap:16px}
+.bars span{display:block;font-size:15px;line-height:1.3;color:var(--muted)}
+.bars b{display:block;margin:3px 0 7px;font:500 26px/1.1 var(--display);color:#fff;word-spacing:.04em}
+.bars i{display:block;height:10px;border-radius:5px;background:var(--bright);min-width:10px}
+.bars .lo i{background:#4a44a8}
+.swap{display:grid;gap:8px}
+.swap>div{border-radius:10px;padding:14px 16px}
+.swap small{display:block;font-size:14px;line-height:1.3;margin-bottom:4px}
+.swap .a{background:#17162e}
+.swap .a small{color:var(--dim)}
+.swap .a p{font-size:16.5px;line-height:1.4;color:var(--muted)}
+.swap .b{background:var(--indigo)}
+.swap .b small{color:#D9D6FF}
+.swap .b p{font:500 21px/1.25 var(--display);color:#fff;word-spacing:.06em}
+.swap svg{width:22px;height:22px;justify-self:center;color:var(--dim)}
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:78px 1fr}
+.tl li>b{font:500 16px/1.35 var(--display);color:#fff;word-spacing:.04em}
+.tl li>div{position:relative;padding:0 0 14px 18px;border-left:2px solid #2a2850}
+.tl li:last-child>div{border-left-color:transparent;padding-bottom:0}
+.tl li>div::before{content:"";position:absolute;left:-6px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--bright)}
+.tl li.on>div::before{background:#fff}
+.tl small{display:block;font-size:13.5px;line-height:1.3;color:var(--tint)}
+.tl p{font-size:15.5px;line-height:1.4;color:var(--txt)}
+.fn{display:grid;gap:13px}
+.fn>div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:5px 10px}
+.fn b{font:500 26px/1 var(--display);color:#fff;min-width:52px}
+.fn span{font-size:15px;line-height:1.3;color:var(--muted)}
+.fn i{grid-column:1/-1;display:block;height:8px;border-radius:4px;background:var(--bright);min-width:8px}
+.fn>div:last-child b{color:var(--tint)}
+.wk{list-style:none;display:grid;gap:12px}
+.wk li{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:baseline}
+.wk span{font-size:14.5px;color:var(--tint)}
+.wk p{font-size:16px;line-height:1.4;color:var(--txt)}
+
+/* mur de résultats + visionneuse */
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:26px}
+@media (min-width:700px){.wall{grid-template-columns:repeat(4,1fr);gap:10px}}
+@media (min-width:980px){.wall{grid-template-columns:repeat(8,1fr)}}
+.st{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;border-radius:8px;overflow:hidden;background:#11111f;cursor:zoom-in;color:#fff;text-align:left}
+.st img{width:100%;height:100%;object-fit:cover}
+.st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,15,0) 40%,rgba(6,6,15,.94) 100%)}
+.st span{position:absolute;left:7px;right:6px;bottom:7px;z-index:1;font:500 14px/1.12 var(--display);word-spacing:.04em}
+.st span small{display:block;font:600 12px/1.25 var(--body);color:var(--tint);margin-bottom:3px;word-spacing:0}
+@media (min-width:700px){.st span{font-size:15px;left:9px;bottom:9px}}
+.st:hover img{filter:brightness(1.08)}
+.wall-n{margin-top:10px;font-size:14px;color:var(--dim)}
+.pst{display:grid;grid-template-columns:repeat(2,minmax(0,118px));gap:8px;margin-top:22px}
+.pst.one{grid-template-columns:minmax(0,118px)}
+.pst+p,.pst-t{margin-top:10px;font-size:15.5px;line-height:1.45;color:var(--muted)}
+.pst-t b{color:#fff;font-weight:600}
+@media (min-width:600px){.pbox{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;margin-top:22px}.pbox .pst{margin-top:0}.pbox .pst-t{margin-top:0}}
+.lb{border:0;padding:0;margin:0;background:transparent;width:100vw;max-width:100vw;height:100%;max-height:100%;color:var(--txt)}
+.lb::backdrop{background:rgba(6,6,15,.95)}
+.lb[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:56px 14px 18px}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;width:min(100%,430px)}
+.lb img{max-height:68vh;width:auto;max-width:100%;border-radius:10px}
+.lb figcaption{margin-top:12px;font-size:16px;line-height:1.45;align-self:stretch}
+.lb figcaption b{color:#fff;font-weight:600}
+.lb-nav{display:flex;align-items:center;gap:16px;font-size:15px;color:var(--muted)}
+.lb button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:999px;min-width:48px;min-height:48px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font:500 15px var(--body)}
+.lb button:hover{border-color:var(--tint)}
+.lb button svg{width:20px;height:20px}
+.lb-x{position:fixed;top:12px;right:12px;padding:0 18px}
+
+/* annotations façon marqueur : surligné, souligné, entouré */
+:root{--mk:rgba(96,85,255,.55);--ul:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M3 9C60 4 118 11 178 6.5S268 5 297 8' fill='none' stroke='%23C8C4FF' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");--ci:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M142 13C94 2 27 9 12 43C-1 76 61 95 119 91C177 86 199 61 187 33C177 11 139 5 97 9' fill='none' stroke='%23C8C4FF' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}
+.tool{--mk:rgba(96,85,255,.2);--ul:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M3 9C60 4 118 11 178 6.5S268 5 297 8' fill='none' stroke='%233B2FE8' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");--ci:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M142 13C94 2 27 9 12 43C-1 76 61 95 119 91C177 86 199 61 187 33C177 11 139 5 97 9' fill='none' stroke='%233B2FE8' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}
+mark.hl{color:#fff;font-weight:500;background:linear-gradient(transparent 40%,var(--mk) 40%,var(--mk) 93%,transparent 93%) no-repeat 0 0/0% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .12em;margin:0 -.12em;transition:background-size .9s cubic-bezier(.22,.7,.2,1) .25s}
+.in mark.hl,mark.hl.in{background-size:100% 100%}
+.tool mark.hl{color:inherit}
+.ul{font-style:normal;background:var(--ul) no-repeat 0 100%/100% .42em;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.14em}
+.ci{position:relative;display:inline-block;white-space:nowrap;padding:0 .12em;margin:0 .14em;font-style:normal}
+.nw{white-space:nowrap}
+.cover h1 .nw{display:block}
+.ci::before{content:"";position:absolute;left:calc(-.24em - 6%);right:calc(-.24em - 6%);top:-.3em;bottom:-.24em;background:var(--ci) no-repeat 0 0/100% 100%;pointer-events:none;opacity:0;transform:scale(.85) rotate(-4deg);transition:opacity .45s ease .35s,transform .6s cubic-bezier(.22,.7,.2,1) .35s}
+.ci-xl{--ci:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M142 13C94 2 27 9 12 43C-1 76 61 95 119 91C177 86 199 61 187 33C177 11 139 5 97 9' fill='none' stroke='%236055FF' stroke-width='5' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}
+.ci-xl::before{left:-.16em;right:-.2em;top:-.06em;bottom:-.1em}
+.in .ci::before,.ci.in::before{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){mark.hl{background-size:100% 100%;transition:none}.ci::before{opacity:1;transform:none;transition:none}}
+
+/* chapitres */
+.ch{padding:72px 0 88px;position:relative}
+@media (min-width:900px){.ch{padding:96px 0 120px}}
+.ch-head{position:relative;z-index:2;margin-bottom:30px}
+.body>*+*{margin-top:1em}
+.body p{max-width:36em}
+
+/* résumé */
+.tldr{margin-top:36px;border-top:1px solid var(--line)}
+.tldr li{list-style:none;display:grid;grid-template-columns:34px 1fr;padding:13px 0;border-bottom:1px solid var(--line);font-size:17.5px;line-height:1.45}
+.tldr li b{font:500 16px/1.5 var(--body);color:var(--tint)}
+.me{display:grid;grid-template-columns:76px 1fr;gap:18px;align-items:start;margin-top:40px}
+.me img{width:76px;height:76px;border-radius:50%;object-fit:cover}
+.me p{font-size:17px;color:var(--muted)}
+.me p strong{color:var(--txt);font-weight:500}
+
+/* chiffres */
+.nums{display:grid;gap:22px;margin:30px 0 10px}
+@media (min-width:760px){.nums{grid-template-columns:repeat(3,1fr);gap:28px}}
+.nums div{border-top:1px solid var(--line);padding-top:14px}
+.nums b{display:block;font:500 clamp(46px,6vw,60px)/1 var(--display);color:#fff;letter-spacing:-.01em}
+.nums span{display:block;margin-top:8px;font-size:16px;line-height:1.4;color:var(--muted)}
+.nums div:last-child b{color:var(--tint)}
+
+/* schéma */
+.moved{margin-top:40px}
+.moved .row{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;margin-top:10px}
+.moved .row>span{font-size:15px;color:var(--muted);line-height:1.25}
+.moved .b{display:flex;height:50px;border-radius:6px;overflow:hidden;font-size:15px;font-weight:600}
+.moved .b div{display:flex;align-items:center;padding:0 12px;white-space:nowrap;overflow:hidden}
+.moved .t1{background:#2a2a4c;color:var(--tint)} .moved .t2{background:var(--indigo);color:#fff}
+.moved p{margin-top:14px;font-size:16px;color:var(--muted)}
+
+/* échelle */
+.ladder{margin-top:22px;border-top:1px solid var(--line)}
+.ladder li{list-style:none;display:grid;grid-template-columns:92px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ladder li>span{font-size:15px;color:var(--dim);padding-top:3px}
+.ladder q{display:block;font:500 19px/1.4 var(--body);color:var(--txt);quotes:"« " " »"}
+.ladder small{display:block;margin-top:6px;font-size:15px;color:var(--muted)}
+.ladder li:last-child q{color:#fff}
+.ladder li:last-child>span{color:var(--tint)}
+@media (max-width:520px){.ladder li{grid-template-columns:1fr;gap:4px}}
+
+/* listes */
+.list{margin-top:20px}
+.list li{list-style:none;position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--line);line-height:1.5}
+.list li::before{content:"";position:absolute;left:2px;top:22px;width:12px;height:2px;background:var(--bright)}
+.list li b{font-weight:600;color:#fff}
+.funnel{margin:22px 0 26px;display:grid;gap:6px}
+.funnel div{border-radius:6px;padding:14px 16px;font-size:16px;line-height:1.35}
+.funnel b{display:block;font-weight:600;font-size:17px}
+.funnel span{color:var(--muted);font-size:15px}
+.funnel .f1{background:#15142a}
+.funnel .f2{background:#1d1a4f;width:88%}
+.funnel .f3{background:var(--indigo);width:74%}
+.funnel .f3 span{color:#E2E0FF}
+
+/* offres */
+.tier-h{display:flex;align-items:baseline;gap:12px;margin:40px 0 6px;font-size:17px;color:var(--muted)}
+.tier-h b{font:500 34px/1 var(--display);color:var(--tint)}
+.offer{padding:18px 0;border-bottom:1px solid var(--line)}
+.offer h3{margin-bottom:6px}
+.offer p{color:var(--muted);font-size:17px}
+.offer .m{margin-top:8px;font-size:15px;color:var(--dim)}
+.ok{color:var(--ok)} .so{color:var(--warn)}
+details.more{margin-top:8px;border-bottom:1px solid var(--line)}
+details.more summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:17px}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";font:500 26px/1 var(--body);color:var(--tint)}
+details.more[open] summary::after{content:"−"}
+details.more .offer:last-child{border-bottom:0}
+
+/* preuves */
+.proofs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 12px;margin:26px -20px 0;scrollbar-width:none}
+.proofs::-webkit-scrollbar{display:none}
+.proofs figure{flex:0 0 84%;scroll-snap-align:center;margin:0}
+@media (min-width:760px){.proofs{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;padding:0;margin:26px 0 0;align-items:start}.proofs figure{flex:auto}}
+.shot{background:#fff;border-radius:8px;overflow:hidden;padding:8px}
+.shot.dk{background:#333}
+.shot img+img{margin-top:6px;border-radius:4px}
+.proofs figcaption,.proof figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:var(--muted)}
+.proofs figcaption b,.proof figcaption b{color:#fff;font-weight:600}
+.swipe{margin-top:4px;font-size:14px;color:var(--dim)}
+@media (min-width:760px){.swipe{display:none}}
+.proof{margin:30px 0 0}
+.proof .shot{max-width:520px}
+
+/* bloc indigo (un par chapitre au plus) */
+.blk{margin-top:36px;border-radius:12px;background:var(--indigo);color:#fff;padding:26px 22px}
+@media (min-width:760px){.blk{padding:34px}}
+.blk h3{font:500 clamp(25px,3.4vw,32px)/1.12 var(--display);word-spacing:.08em;margin-bottom:12px}
+.blk p{color:#ECEBFF}
+.blk .soft{color:#D9D6FF}
+.blk .fine{margin-top:12px;font-size:15px;color:#D9D6FF}
+.blk .ctas{margin-top:22px}
+.blk .lnk{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+
+/* machine */
+.steps{margin-top:22px;border-top:1px solid var(--line)}
+.steps li{list-style:none;display:grid;grid-template-columns:40px 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li>b{font:500 26px/1.1 var(--display);color:var(--tint)}
+.steps h3{margin-bottom:4px}
+.steps p{font-size:17px;color:var(--muted)}
+.steps .fact{margin-top:12px;font-size:15.5px;color:var(--txt);border-left:2px solid var(--bright);padding-left:12px}
+.inline-ph{margin-top:16px}
+.inline-ph .ph{aspect-ratio:16/9}
+.two{display:grid;gap:26px;margin-top:34px}
+@media (min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.two h3{font-size:18px}
+.two .list{margin-top:6px}
+
+/* outils (papier) */
+.tool{margin-top:44px;background:var(--paper);color:var(--pink);border-radius:14px;padding:26px 20px 24px;position:relative}
+@media (min-width:900px){.tool{padding:38px 40px 36px}}
+.tool .n{font:500 15px var(--body);color:var(--indigo)}
+.tool h3{font:500 clamp(27px,3.4vw,34px)/1.1 var(--display);word-spacing:.08em;margin:6px 0 8px;color:var(--pink)}
+.tool .how{font-size:16px;color:var(--pmut);max-width:40em}
+.tool .how strong{color:var(--pink)}
+.tgrid{display:grid;gap:22px;margin-top:22px}
+@media (min-width:900px){.tgrid{grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}}
+.q{margin-bottom:18px}
+.ql{display:block;font-weight:600;font-size:16px;margin-bottom:8px;color:var(--pink)}
+.ql small{display:block;font-weight:400;font-size:14.5px;line-height:1.4;color:var(--pmut);margin-top:3px}
+.how-steps{margin:12px 0 0 20px;font-size:16px;color:var(--pmut);display:grid;gap:6px;max-width:40em}
+.how-steps li::marker{color:var(--indigo);font-weight:600}
+.how-steps strong{color:var(--pink)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{border:1.5px solid #CFC7B5;background:#fff;border-radius:8px;min-height:46px;padding:8px 14px;font-weight:600;font-size:15.5px;cursor:pointer;color:var(--pink);text-align:left;line-height:1.25}
+.seg button[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;align-items:center}
+.chips span{font-size:15px;color:var(--pmut);margin-right:2px}
+.chips button{border:1px solid #B9B09C;background:transparent;border-radius:999px;min-height:44px;padding:0 15px;font-size:15px;cursor:pointer;color:var(--pink)}
+.chips button:hover,.chips button[aria-pressed=true]{border-color:var(--indigo);color:var(--indigo)}
+.fld{margin-bottom:16px}
+.fld label{display:block;font-weight:600;font-size:16px;margin-bottom:8px}
+.fld label small{font-weight:400;color:var(--pmut)}
+.inp{display:flex;border:1.5px solid #CFC7B5;border-radius:8px;background:#fff;overflow:hidden}
+.inp:focus-within{border-color:var(--indigo)}
+.inp input{flex:1;min-width:0;border:0;padding:12px 14px;font:600 18px var(--body);color:var(--pink);background:transparent;outline:none}
+.inp span{display:flex;align-items:center;padding:0 14px;font-weight:600;color:var(--pmut);background:#F7F4EE;border-left:1px solid #E3DCCD}
+.txt{width:100%;border:1.5px solid #CFC7B5;border-radius:8px;background:#fff;padding:12px 14px;font-size:16.5px;color:var(--pink);outline:none}
+.txt:focus{border-color:var(--indigo)}
+textarea.txt{min-height:88px;resize:vertical;line-height:1.45}
+select.txt{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233B2FE8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}
+details.adv{margin:4px 0 14px;border-top:1px solid var(--pline);border-bottom:1px solid var(--pline)}
+details.adv summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:15.5px;color:var(--pink)}
+details.adv summary::-webkit-details-marker{display:none}
+details.adv summary::after{content:"+";font:500 24px/1 var(--body);color:var(--indigo)}
+details.adv[open] summary::after{content:"−"}
+details.adv .inner{padding:4px 0 6px}
+.res{background:var(--ink);color:var(--txt);border-radius:10px;padding:22px 20px}
+@media (min-width:900px){.res{position:sticky;top:72px}}
+.res .k{color:var(--tint);margin-bottom:6px}
+.res .big{font:500 clamp(40px,6vw,58px)/1.02 var(--display);letter-spacing:-.01em;color:#fff}
+.res .big small{font:500 18px var(--body);color:var(--muted);margin-left:6px;letter-spacing:0}
+.res .v{font:600 20px/1.3 var(--body);margin-top:10px}
+.res p{font-size:16px;color:var(--muted);margin-top:8px}
+.res p strong{color:#fff}
+.meter{height:6px;border-radius:3px;background:#22213f;margin-top:14px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--bright);transition:width .3s}
+.res dl{margin-top:12px;display:grid;gap:12px}
+.res dt{font-size:15px;color:var(--tint)}
+.res dd{font-size:16.5px;line-height:1.45;margin-top:2px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.kv b{display:block;font:500 25px/1.1 var(--display);color:#fff}
+.kv span{display:block;font-size:14.5px;color:var(--muted);margin-top:3px;line-height:1.3}
+.pitch{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:16.5px;line-height:1.5}
+.pitch .k{margin-bottom:4px}
+.copy{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:0 18px;font:600 15px var(--body);cursor:pointer}
+.copy:hover{border-color:var(--tint)}
+.copy.done{border-color:var(--ok);color:var(--ok)}
+.checks{margin-top:12px}
+.checks li{list-style:none;font-size:15.5px;line-height:1.45;padding:3px 0 3px 22px;position:relative;color:var(--muted)}
+.checks li::before{content:"";position:absolute;left:2px;top:12px;width:10px;height:2px;background:var(--dim)}
+.checks li.ok{color:var(--txt)} .checks li.ok::before{background:var(--ok)}
+.checks li.ko{color:var(--txt)} .checks li.ko::before{background:var(--no)}
+.out{font:600 clamp(18px,2.2vw,21px)/1.45 var(--body);color:#fff;margin-top:4px}
+.vf{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;margin-top:6px;font-size:15px}
+.vf .b{height:34px;border-radius:5px;background:#1c1a48;position:relative;overflow:hidden}
+.vf .b i{position:absolute;inset:0 auto 0 0;background:var(--bright);transition:width .3s}
+.vf .b span{position:relative;z-index:1;display:flex;align-items:center;height:100%;padding:0 10px;font-weight:600;color:#fff;white-space:nowrap}
+.vf>b{font:600 18px var(--body);color:#fff;min-width:56px;text-align:right}
+.live{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:5;margin-top:6px;background:var(--ink);color:#fff;border-radius:10px;min-height:54px;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15.5px}
+.live b{font:500 22px/1.1 var(--display);white-space:nowrap}
+.live span{color:var(--muted);text-align:right}
+@media (min-width:900px){.live{display:none}}
+.prompts{margin-top:14px}
+.prompt{background:var(--ink);border-radius:10px;margin-top:10px;overflow:hidden}
+.prompt summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:8px 8px 8px 16px;color:#fff}
+.prompt summary::-webkit-details-marker{display:none}
+.prompt summary b{display:block;font-weight:600;font-size:16.5px}
+.prompt summary small{display:block;font-size:14px;color:var(--tint)}
+.prompt pre{margin:0;padding:4px 16px 16px;white-space:pre-wrap;word-wrap:break-word;font:400 14.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#DCDAF3}
+.prompt pre mark{background:#2b2670;color:#fff;border-radius:3px;padding:0 3px}
+.prompt .copy{margin:0;flex:none}
+.plan{display:grid;gap:12px;margin-top:20px}
+@media (min-width:860px){.plan{grid-template-columns:1fr 1fr}}
+.week{background:#fff;border:1px solid var(--pline);border-radius:10px;padding:16px 16px 8px}
+.week h4{display:flex;justify-content:space-between;align-items:baseline;font:600 18px var(--body)}
+.week h4 small{font-size:14.5px;font-weight:500;color:var(--indigo)}
+.week label{display:grid;grid-template-columns:32px 1fr;gap:6px;padding:11px 0;border-top:1px solid #EFE9DC;font-size:16px;line-height:1.4;cursor:pointer}
+.week label:first-of-type{border-top:0;margin-top:6px}
+.week input{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:2px solid #B9B09C;border-radius:5px;display:grid;place-items:center;cursor:pointer}
+.week input:checked{background:var(--indigo);border-color:var(--indigo)}
+.week input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.week input:checked+span{color:var(--pmut);text-decoration:line-through;text-decoration-color:#B9B09C}
+.planbar{display:flex;align-items:center;gap:14px;margin-top:18px}
+.planbar .meter{flex:1;margin:0;background:#DDD5C4}
+.planbar b{font:600 19px var(--body);min-width:54px;text-align:right}
+.planbar button{border:0;background:none;min-height:44px;font-size:15px;color:var(--pmut);text-decoration:underline;cursor:pointer}
+
+/* fin */
+.itw{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 12px;margin:28px -20px 0;scrollbar-width:none}
+.itw::-webkit-scrollbar{display:none}
+.itw a{flex:0 0 80%;scroll-snap-align:center;text-decoration:none}
+@media (min-width:760px){.itw{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:0;margin:28px 0 0}}
+.itw .ph{aspect-ratio:16/9}
+.itw .ph img{filter:none}
+.itw b{display:block;margin-top:10px;font-weight:600;font-size:17px;color:#fff}
+.itw span{display:block;font-size:15px;color:var(--muted);line-height:1.4;margin-top:2px}
+.itw a:hover b{text-decoration:underline}
+.end{display:grid;gap:28px;margin-top:44px;align-items:center}
+@media (min-width:860px){.end{grid-template-columns:1fr 300px}}
+.end .ph{aspect-ratio:4/5;max-width:300px}
+.ps{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:16.5px}
+.ps b{color:#fff}
+footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--dim);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer nav a{text-decoration:none;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
+footer ol{margin:18px 0 0 18px;font-size:14.5px;line-height:1.5}
+
+/* lexique en bulles */
+.term{background:none;border:0;padding:8px 0;margin:-8px 0;color:inherit;font:inherit;cursor:help;text-decoration:underline dotted var(--tint);text-underline-offset:4px;line-height:inherit}
+.tool .term{text-decoration-color:var(--indigo)}
+.pop{position:absolute;z-index:120;max-width:300px;background:#fff;color:var(--pink);border-radius:10px;padding:12px 14px;font-size:15.5px;line-height:1.45;border:1px solid var(--pline);display:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pop.show{display:block}
+.pop b{display:block;font-weight:600;margin-bottom:2px}
+
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv,.js .rv{opacity:1;transform:none;transition:none}}
+/* ===== hiérarchie typographique ===== */
+h1,h2,h3,.blk h3,.tool h3{text-wrap:balance}
+p,li,figcaption,dd{text-wrap:pretty}
+h3{font-family:var(--display);font-weight:500;font-size:clamp(22px,2.6vw,27px);line-height:1.2;letter-spacing:-.005em;word-spacing:.06em}
+.steps h3,.offer h3{font-size:clamp(20px,2.2vw,22px)}
+.two h3{font-size:19px}
+.col>h3.rv::before{content:"";display:block;width:30px;height:3px;border-radius:2px;background:var(--bright);margin-bottom:14px}
+.ch-head .k{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.kn{font:500 clamp(46px,8vw,66px)/.86 var(--display);color:var(--bright);letter-spacing:-.02em}
+.kt{font:500 13px/1.3 var(--mono);color:var(--tint)}
+.kl{flex:1;min-width:24px;height:1px;background:linear-gradient(90deg,var(--bright),rgba(96,85,255,0));transform-origin:0 50%}
+.ch-head+.body>p:first-child:not(.lead){font-size:1.08em;color:#F3F2FA}
+.tool .n,.sk>.k,.tl li>b,.tl small,.wk span,.wall-n,.swipe,.res .k,.sheet a small,.sheet .grp,.moved .k,.prompt summary small,.tier-h{font-family:var(--mono);font-weight:500;letter-spacing:0}
+.tool .n{font-size:13px}
+.sk>.k,.res .k,.moved .k{font-size:12.5px;line-height:1.45}
+.tl li>b{font-size:13px;line-height:1.5;word-spacing:0}
+.tl li{grid-template-columns:90px 1fr}
+.tl small,.wk span,.prompt summary small{font-size:12px}
+.wall-n,.swipe{font-size:12px}
+.sheet a small{font-size:12.5px}
+.sheet .grp{font-size:12.5px}
+.tier-h{font-size:13px;color:var(--tint);margin-top:44px}
+/* chapitre en cours dans la barre du haut */
+.bar-chap{flex:1;min-width:0;margin:0 12px;font:500 12px/1 var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;opacity:0;transition:opacity .3s}
+.bar-chap.on{opacity:1}
+.bar-chap b{color:var(--tint);font-weight:500}
+@media (max-width:360px){.bar-chap{display:none}}
+
+/* ===== animations (seulement si l'appareil ne demande pas moins d'animations) ===== */
+@media (prefers-reduced-motion:no-preference){
+  .js .kl{transform:scaleX(0);transition:transform 1.1s cubic-bezier(.22,.7,.2,1) .2s}
+  .js .in .kl{transform:none}
+  .js .w{display:inline-block;transition:opacity .5s ease,transform .65s cubic-bezier(.22,.7,.2,1)}
+  .js .rv:not(.in) .w,.js .cover:not(.go) .w{opacity:0;transform:translateY(.42em)}
+  .wf i::before{background-position:0 100%;transition:height 1.1s cubic-bezier(.22,.7,.2,1) .25s}
+  .wf i::after{transition:width .5s ease 1.2s}
+  .js .rv:not(.in) .wf i::before{height:0}
+  .js .rv:not(.in) .wf i::after{width:0}
+  .bars i,.fn i{transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.22,.7,.2,1) .2s}
+  .fn>div:nth-child(2) i{transition-delay:.4s}.fn>div:nth-child(3) i{transition-delay:.6s}.fn>div:nth-child(4) i{transition-delay:.8s}
+  .bars>div:nth-child(2) i{transition-delay:.45s}
+  .js .rv:not(.in) .bars i,.js .rv:not(.in) .fn i{transform:scaleX(0)}
+  .tl li,.steps li,.ladder li,.wall .st,.swap>*{transition:opacity .55s ease,transform .6s cubic-bezier(.22,.7,.2,1)}
+  .js .rv:not(.in) .tl li,.js .rv:not(.in) .steps li,.js .rv:not(.in) .ladder li,.js .rv:not(.in) .swap>*{opacity:0;transform:translateY(10px)}
+  .js .rv:not(.in) .wall .st{opacity:0;transform:translateY(12px) scale(.97)}
+  .tl li:nth-child(2),.steps li:nth-child(2),.ladder li:nth-child(2),.swap>*:nth-child(2){transition-delay:.15s}
+  .tl li:nth-child(3),.steps li:nth-child(3),.ladder li:nth-child(3),.swap>*:nth-child(3){transition-delay:.3s}
+  .tl li:nth-child(4),.steps li:nth-child(4){transition-delay:.45s}
+  .tl li:nth-child(5){transition-delay:.6s}
+  .btn .ar{transition:transform .25s ease}
+  .btn:hover .ar{transform:translateX(4px)}
+}
+</style>
+</head>
+<body>
+<header class="bar" id="bar"><div class="wrap"><a class="wm" href="#top" aria-label="Scaling Lab', retour en haut"><span class="a">scaling</span><span class="b">lab'</span></a><span class="bar-chap" id="bar-chap" aria-hidden="true"></span><button type="button" data-open-sheet>Sommaire</button></div><div class="prog" id="prog"></div></header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Sommaire">
+  <nav>
+    <div class="x"><span class="muted">Sommaire</span><button type="button" id="sheetx">Fermer</button></div>
+    <a href="#c0"><small>00</small>Avant de commencer</a>
+    <a href="#c1"><small>01</small>Pourquoi maintenant</a>
+    <a href="#c2"><small>02</small>À qui vendre</a>
+    <a href="#zero"><small></small>Ils partaient de zéro</a>
+    <a href="#c3"><small>03</small>Quoi vendre</a>
+    <a href="#c4"><small>04</small>Combien facturer</a>
+    <a href="#c5"><small>05</small>Comment le livrer</a>
+    <a href="#c6"><small>06</small>Trouver tes clients</a>
+    <a href="#c7"><small>07</small>Le plan des 30 jours</a>
+    <a href="#fin"><small></small>Le mot de la fin</a>
+    <p class="grp">Les 6 outils</p>
+    <a href="#t1"><small>1</small>Le scanner de niche</a>
+    <a href="#t2"><small>2</small>Ton offre</a>
+    <a href="#t3"><small>3</small>Le calculateur de prix</a>
+    <a href="#t4"><small>4</small>Les 4 prompts Claude Code</a>
+    <a href="#t5"><small>5</small>Le calculateur de volume</a>
+    <a href="#t6"><small>6</small>Le plan des 30 jours</a>
+  </nav>
+</div>
+
+<header class="cover" id="top">
+  <div class="wrap">
+    <div class="top"><span class="wm"><span class="a">scaling</span><span class="b">lab'</span></span><button type="button" data-open-sheet>Sommaire</button></div>
+    <div class="cover-grid">
+      <div>
+        <span class="k">Le breakdown d'Abdé Chan</span>
+        <h1>Personne n'achète <span class="nw">de <em class="ci ci-xl">l'IA</em>.</span></h1>
+        <p class="sub">Ce que les entreprises achètent vraiment, <strong>à qui le vendre, à quel prix</strong>, et comment le livrer avec Claude Code, une IA qui code à ta place.</p>
+        <p class="meta">12 minutes · 6 outils qui calculent à ta place</p>
+        <div class="ctas"><a class="btn" href="#c0">Commencer <svg class="ar" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a><button class="btn ghost" type="button" data-open-sheet>Voir les 6 outils</button></div>
+        <div class="by"><img src="/guide/img/abde-avatar.jpg" alt="" width="46" height="46"><div><b>Abdé Chan</b><span>Mon agence vend des systèmes IA à des entreprises américaines. J'accompagne aussi des agences francophones.</span></div></div>
+      </div>
+      <div class="ph"><picture><source type="image/webp" srcset="/guide/img/abde-laptop-800.webp 800w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/abde-laptop-1600.jpg" alt="Abdé Chan au travail sur son ordinateur" width="1069" height="1600" fetchpriority="high"></picture></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 00 -->
+<section class="ch" id="c0" data-chap="Avant de commencer" style="padding-top:40px">
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">00</b><span class="kt">Avant de commencer</span><i class="kl" aria-hidden="true"></i></span><h2>Lis ça avant de scroller.</h2></div>
+    <div class="body rv">
+      <p class="lead">Mon ami.</p>
+      <p>Ça fait peut-être des mois que t'essaies de vendre des foutues IA à des business de boomers parce que t'as vu ça sur Instagram. Et t'as toujours pas signé.</p>
+      <p>Normal : un reel de 30 secondes n'est évidemment pas fait pour te donner toute la nuance. Elle est ici.</p>
+      <p>Le principe, en une phrase : tu montes une petite agence (même seul) qui installe chez des entreprises <mark class="hl">des systèmes IA qui leur rapportent de l'argent</mark>, et elles te paient pour ça.</p>
+    </div>
+    <ol class="tldr rv" aria-label="Le doc en 6 lignes">
+      <li><b>1</b><span>Personne n'achète de l'IA. Ils achètent <strong>du temps et de l'argent</strong>.</span></li>
+      <li><b>2</b><span>Choisis un métier qui vend cher (ta « niche ») et vise <strong>les 10 à 20 % de boîtes qui gagnent le plus</strong> dedans.</span></li>
+      <li><b>3</b><span>Vends un <strong>résultat chiffré</strong> (« 15 demandes de devis par mois »), et enlève le risque au client : il paie au résultat, ou tu continues gratuitement tant que t'y es pas.</span></li>
+      <li><b>4</b><span>Ton prix se calcule à partir de <strong>ce que tu rapportes au client</strong>, pas de ton temps.</span></li>
+      <li><b>5</b><span>Claude Code (une IA qui code à ta place) s'occupe de la technique. <strong>Trouver des clients et leur parler</strong>, ça reste ton job.</span></li>
+      <li><b>6</b><span>Contacte des prospects <strong>tous les jours, pendant des semaines</strong> : c'est le volume qui ramène les clients.</span></li>
+    </ol>
+    <div class="me rv">
+      <img src="/guide/img/abde-avatar.jpg" alt="Abdé Chan" width="76" height="76" loading="lazy">
+      <p>Je m'appelle Abdé. Mon agence vend exactement ça : des systèmes IA qui ramènent des clients à des entreprises traditionnelles aux États-Unis : <strong>plus de 850 000 $ encaissés, avec 86 % de marge</strong>. Depuis plus de 2 ans, j'accompagne aussi des agences francophones en individuel (<strong>plus de 115</strong> à ce jour). <em class="ul">Et je ne sais pas coder</em> : ça ne m'a jamais empêché de livrer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 -->
+<section class="ch" id="c1" data-chap="Pourquoi maintenant">
+  <figure class="opener dg rv" style="--pos:50% 50%"><div class="dg-m"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v4-onglet-800.webp 800w, /guide/img/v4-onglet-1600.webp 1600w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/v4-onglet-1600.jpg" alt="Sur le bureau d'un plombier, son téléphone affiche 4 appels manqués à côté de l'ordinateur ouvert sur une IA" width="1600" height="1200" loading="lazy" decoding="async"></picture></div><figcaption><b>Chez un plombier : l'IA est ouverte sur l'ordinateur.</b> Sur le téléphone, 4 appels manqués : ces gens-là vont appeler un concurrent.</figcaption></div>
+    <div class="sk"><span class="k">Sur 100 TPE-PME françaises</span>
+      <div class="wf"><div><i style="--r:4;--p:0" aria-hidden="true"></i><b>40</b><span>utilisent l'IA</span></div><div><i style="--r:1;--p:7" aria-hidden="true"></i><b>17</b><span>paient un abonnement, type ChatGPT</span></div><div class="hi"><i style="--r:0;--p:3" aria-hidden="true"></i><b><em class="ci">3</em></b><span>ont payé un développement sur mesure</span></div></div>
+      <p class="sk-end">Ce plombier fait partie des 40. Pas des 3 : le système qui rappelle ses clients en moins d'une minute, <strong>personne ne le lui a encore vendu.</strong></p>
+      <p class="sk-src">Baromètre France Num 2026, 9 655 entreprises interrogées.</p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">01</b><span class="kt">Pourquoi maintenant</span><i class="kl" aria-hidden="true"></i></span><h2>La ruée vers l'or de l'IA est entrée dans sa deuxième phase.</h2></div>
+    <div class="body rv">
+      <p>Phase 1 : tout le monde a découvert ChatGPT. Phase 2 : les entreprises ont compris que ça pouvait leur rapporter. Elles essaient seules, avec un abonnement à 20 € par mois.</p>
+    </div>
+    <div class="body rv">
+      <p>La plupart bricolent avec un abonnement. Presque aucune n'a encore payé quelqu'un pour lui construire un système qui rapporte. <mark class="hl">Toi, tu vends ce système.</mark> Et même chez les grosses boîtes, un projet IA monté avec un prestataire extérieur a deux fois plus de chances d'être utilisé pour de bon que s'il est fait en interne (MIT, 2025).</p>
+    </div>
+
+    <h3 class="rv" style="margin-top:44px">La règle n°1</h3>
+    <div class="body rv" style="margin-top:10px">
+      <p>Personne n'achète ton agent vocal (une IA qui répond au téléphone) ni ton automatisation. Un artisan, lui, paie pour recevoir <mark class="hl">25 demandes de devis de plus par mois</mark>. L'IA, c'est juste le moyen d'y arriver. Regarde la même offre dite de trois façons, pour un cabinet qui rachète des entreprises :</p>
+    </div>
+    <ol class="ladder rv">
+      <li><span>Niveau 1</span><div><q>Je vends de la prospection à froid par email.</q><small>Ici, tu vends la technique (des emails envoyés à des inconnus). Le prospect zappe.</small></div></li>
+      <li><span>Niveau 2</span><div><q>Je vous obtiens des rendez-vous avec des dirigeants prêts à vendre leur entreprise.</q><small>Ici, tu vends ce que veut le cabinet : des rendez-vous avec des patrons décidés à vendre leur entreprise (on dit des rendez-vous « qualifiés »).</small></div></li>
+      <li><span>Niveau 3</span><div><q>Pareil, sans un euro de publicité. Et vous ne payez qu'au rendez-vous.</q><small>Ici, tu vends le résultat que veut le cabinet, sans ce qu'il déteste (payer de la pub), et sans risque pour lui.</small></div></li>
+    </ol>
+    <div class="moved rv">
+      <span class="k">Où est passée la difficulté</span>
+      <div class="row"><span>Avant</span><div class="b"><div class="t1" style="flex:7">Construire</div><div class="t2" style="flex:3">Vendre</div></div></div>
+      <div class="row"><span>Aujourd'hui</span><div class="b"><div class="t1" style="flex:.8" aria-hidden="true"></div><div class="t2" style="flex:9.2">Qui aider · quoi promettre · trouver les clients</div></div></div>
+      <p>Avant, le plus dur était de construire le système. Aujourd'hui, Claude Code le construit en quelques jours : le plus dur, c'est <em class="ul">de savoir qui aider, quoi leur promettre, et de trouver les clients</em>.</p><p>Et chaque mois, une avalanche de nouveaux « experts IA » arrive avec la même offre. Ton prospect compare 15 devis et prend le moins cher. <span class="aside">(et le moins cher, ce ne sera pas toi : face à des freelances de pays où la vie coûte bien moins cher, ton loyer t'empêche de suivre.)</span></p><p>Pour sortir du lot, il te faut deux choses : savoir à qui tu vends et quoi tu promets, et savoir trouver des clients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="ch" id="c2" data-chap="À qui vendre">
+  <figure class="opener dg rv"><div class="dg-m"><div class="duo"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v3-depannage-800.webp 800w, /guide/img/v3-depannage-1600.webp 1600w" sizes="(max-width:900px) 50vw, 300px"><img src="/guide/img/v3-depannage-1600.jpg" alt="Un électricien dépanne le tableau électrique dans le couloir d'un petit appartement" width="1600" height="1805" loading="lazy" decoding="async"></picture><span class="tag"><small>Un dépannage électrique</small>300 €</span></div><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v3-borne-800.webp 800w" sizes="(max-width:900px) 50vw, 300px"><img src="/guide/img/v3-borne-1600.jpg" alt="Un électricien termine la pose de trois bornes de recharge dans le parking couvert d'une entreprise" width="1455" height="1819" loading="lazy" decoding="async"></picture><span class="tag"><small>Un chantier de bornes de recharge</small>3 000 à 10 000 €</span></div></div><figcaption><b>Deux électriciens, deux prix.</b> À gauche, un dépannage dans un vieil appartement. À droite, trois bornes de recharge posées dans le parking d'une entreprise.</figcaption></div>
+    <div class="sk"><span class="k">Tu ramènes à chacun 5 clients de plus par mois. Ça leur rapporte :</span>
+      <div class="bars"><div class="lo"><span>À l'électricien du dépannage</span><b>1 500 €</b><i style="width:3%"></i></div><div><span>À l'électricien des bornes</span><b>15 000 à 50 000 €</b><i style="width:100%"></i></div></div>
+      <p class="sk-end">Ton offre coûte 1 500 € par mois. <strong>Lequel des deux peut te payer ?</strong></p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">02</b><span class="kt">À qui vendre</span><i class="kl" aria-hidden="true"></i></span><h2>Travaille avec les riches d'une niche qui vend un produit <em class="ul">CHER</em>.</h2></div>
+    <div class="body rv">
+      <p>Le commerce qu'on trouve à la page 17 de Google Maps, sans même un site web, n'aura pas de quoi te payer. <mark class="hl">Les boîtes qui gagnent bien leur vie ne chipotent pas sur ton prix.</mark> Un bon métier à cibler coche 4 cases :</p>
+    </div>
+    <ul class="list rv">
+      <li><b>Un gros panier moyen.</b> Chaque client leur rapporte beaucoup.</li>
+      <li><b>De bonnes marges.</b> Sinon il ne leur reste rien pour te payer.</li>
+      <li><b>Assez de boîtes</b> dans ce métier pour revendre le même système à plusieurs clients.</li>
+      <li><b>Facile à livrer.</b> Si chaque nouveau client te demande un système différent, tu passes ta vie à refaire du sur-mesure.</li>
+    </ul>
+    <h3 class="rv" style="margin-top:40px">Puis tu vises un type de projet précis.</h3>
+    <div class="body rv" style="margin-top:10px"><p>Arrête de promettre « des clients en plus » : ça attire les boîtes qui galèrent et n'ont pas de budget. <em class="ul">Promets le type de projet qui leur rapporte le plus.</em> Exemple avec les électriciens :</p></div>
+    <div class="funnel rv" aria-label="Exemple de surniche">
+      <div class="f1"><b>Les électriciens</b><span>Trop large : beaucoup galèrent à trouver des chantiers à 400 €.</span></div>
+      <div class="f2"><b>Les électriciens établis</b><span>Les 10 à 20 % qui ont déjà des clients et du travail.</span></div>
+      <div class="f3"><b>Leurs projets de bornes de recharge</b><span>3 000 à 10 000 € pour quelques bornes dans le parking d'une entreprise, jusqu'à 50 000 à 100 000 € pour en équiper une grande.</span></div>
+    </div>
+    <p class="small rv">Les métiers que je conseille le plus souvent : rénovation haut de gamme, toiture premium, installateurs solaires, paysagistes, cliniques esthétiques (attention, la pub y est très encadrée), agents immobiliers, experts-comptables, cabinets qui rachètent des entreprises, industriels, éditeurs de logiciels.</p>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t1" aria-labelledby="t1h">
+      <p class="n">Outil 1 sur 6</p>
+      <h3 id="t1h">Le scanner de niche</h3>
+      <p class="how">5 questions sur le métier que tu vises, un verdict. Pas d'idée ? Charge un exemple.</p>
+      <div class="chips" id="ns-ex"><span>Exemples :</span><button type="button" data-p="2,1,2,1,1">Rénovation haut de gamme</button><button type="button" data-p="2,1,2,2,1">Installateurs solaires</button><button type="button" data-p="0,0,2,1,1">Restaurants de quartier</button></div>
+      <div class="tgrid">
+        <div>
+          <div class="q"><span class="ql">Combien leur rapporte un client ?</span><div class="seg" data-ns="1"><button type="button" data-v="0" aria-pressed="false">Moins de 1 500 €</button><button type="button" data-v="1" aria-pressed="false">1 500 à 10 000 €</button><button type="button" data-v="2" aria-pressed="false">Plus de 10 000 €</button></div></div>
+          <div class="q"><span class="ql">Leurs marges ?</span><div class="seg" data-ns="2"><button type="button" data-v="0" aria-pressed="false">Moins de 20 %</button><button type="button" data-v="1" aria-pressed="false">20 à 40 %</button><button type="button" data-v="2" aria-pressed="false">Plus de 40 %</button></div></div>
+          <div class="q"><span class="ql">Combien de boîtes de ce métier là où tu peux vendre (France, Belgique, Suisse…) ? <small>Google Maps te donne une idée.</small></span><div class="seg" data-ns="3"><button type="button" data-v="0" aria-pressed="false">Moins de 2 000</button><button type="button" data-v="1" aria-pressed="false">2 000 à 20 000</button><button type="button" data-v="2" aria-pressed="false">Plus de 20 000</button></div></div>
+          <div class="q"><span class="ql">Ce que tu vas leur livrer ? <small>(pas encore d'idée : choisis « À moitié pareil »)</small></span><div class="seg" data-ns="4"><button type="button" data-v="0" aria-pressed="false">Du sur-mesure à chaque fois</button><button type="button" data-v="1" aria-pressed="false">À moitié pareil</button><button type="button" data-v="2" aria-pressed="false">Le même système partout</button></div></div>
+          <div class="q"><span class="ql">Tu connais leur métier ?</span><div class="seg" data-ns="5"><button type="button" data-v="0" aria-pressed="false">Pas du tout</button><button type="button" data-v="1" aria-pressed="false">Un peu</button><button type="button" data-v="2" aria-pressed="false">C'est mon ancien métier</button></div></div>
+          <div class="live" aria-hidden="true"><b id="ns-lb">0/5</b><span id="ns-lv">Réponds aux 5 questions</span></div>
+        </div>
+        <div class="res" aria-live="polite">
+          <span class="k">Score du métier</span>
+          <div class="big" id="ns-score">?<small>/100</small></div>
+          <div class="meter"><i id="ns-bar"></i></div>
+          <p class="v" id="ns-v"></p>
+          <p id="ns-tip">Réponds aux 5 questions, ou charge un exemple.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- CTA 1 -->
+<section class="ch" id="zero" data-chap="Ils partaient de zéro" style="background:var(--deep)">
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><span class="kt">Avant d'aller plus loin</span><i class="kl" aria-hidden="true"></i></span><h2>« Ouais mais moi, je pars de zéro. »</h2></div>
+    <div class="body rv"><p>Yannis n'avait jamais vendu de services aux entreprises. Simon sortait de son stage. Kaim n'avait aucun business avant. Voilà ce qu'ils m'ont envoyé ces derniers mois, tiré de mes stories Instagram à la une (Résultats 10, 11 et 12).</p></div>
+  </div>
+  <div class="wide">
+    <div class="wall rv" aria-label="15 résultats d'élèves"><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-02.webp" data-who="Yannis" data-cap="parti de zéro (« je pars de zéro dans ce monde tech B2B »), 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi." aria-label="Yannis : parti de zéro (« je pars de zéro dans ce monde tech B2B »), 17 540 € de contrats signés et 9 000 € encaissés en 2 mois et demi. Ouvrir en grand"><img src="/guide/img/stories/r12-02-s.webp" alt="Story Instagram : message de Yannis" width="300" height="534" loading="lazy" decoding="async"><span><small>Yannis</small>17 540 € en 2,5 mois</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-05.webp" data-who="Arnaud" data-cap="plus de 12 000 € de chiffre d&#x27;affaires au total en 2 mois (« Plus de 12k »)." aria-label="Arnaud : plus de 12 000 € de chiffre d&#x27;affaires au total en 2 mois (« Plus de 12k »). Ouvrir en grand"><img src="/guide/img/stories/r12-05-s.webp" alt="Story Instagram : message de Arnaud" width="300" height="534" loading="lazy" decoding="async"><span><small>Arnaud</small>12 000 € en 2 mois</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-05.webp" data-who="Rayane &amp; Julien" data-cap="un client existant qui prend en plus une offre à 30 000 € par an : 150 demandes de chantier et l&#x27;infrastructure IA qui les trie." aria-label="Rayane &amp; Julien : un client existant qui prend en plus une offre à 30 000 € par an : 150 demandes de chantier et l&#x27;infrastructure IA qui les trie. Ouvrir en grand"><img src="/guide/img/stories/r11-05-s.webp" alt="Story Instagram : message de Rayane &amp; Julien" width="300" height="534" loading="lazy" decoding="async"><span><small>Rayane &amp; Julien</small>30 000 € par an</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-01.webp" data-who="Simon" data-cap="parti de zéro, son premier client à 3 000 €, après 5 semaines d&#x27;accompagnement." aria-label="Simon : parti de zéro, son premier client à 3 000 €, après 5 semaines d&#x27;accompagnement. Ouvrir en grand"><img src="/guide/img/stories/r12-01-s.webp" alt="Story Instagram : message de Simon" width="300" height="534" loading="lazy" decoding="async"><span><small>Simon</small>3 000 € en 5 semaines</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r10-08.webp" data-who="Kaim" data-cap="l&#x27;IA vocale qu&#x27;il a installée dans un garage a récupéré 63 appels manqués en 2 jours, soit environ 4 050 € de chiffre d&#x27;affaires estimé pour le garage." aria-label="Kaim : l&#x27;IA vocale qu&#x27;il a installée dans un garage a récupéré 63 appels manqués en 2 jours, soit environ 4 050 € de chiffre d&#x27;affaires estimé pour le garage. Ouvrir en grand"><img src="/guide/img/stories/r10-08-s.webp" alt="Story Instagram : message de Kaim" width="300" height="534" loading="lazy" decoding="async"><span><small>Kaim</small>63 appels récupérés</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-07.webp" data-who="Fodé" data-cap="un premier paiement de 1 000 € reçu, et un deuxième client signé à 2 000 € la veille, avec LinkedIn (ses posts et ses messages aux prospects)." aria-label="Fodé : un premier paiement de 1 000 € reçu, et un deuxième client signé à 2 000 € la veille, avec LinkedIn (ses posts et ses messages aux prospects). Ouvrir en grand"><img src="/guide/img/stories/r11-07-s.webp" alt="Story Instagram : message de Fodé" width="300" height="534" loading="lazy" decoding="async"><span><small>Fodé</small>3 000 € en 24 h</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-04.webp" data-who="Thomas" data-cap="900 000 vues en 10 jours sur du contenu pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale)." aria-label="Thomas : 900 000 vues en 10 jours sur du contenu pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale). Ouvrir en grand"><img src="/guide/img/stories/r12-04-s.webp" alt="Story Instagram : message de Thomas" width="300" height="534" loading="lazy" decoding="async"><span><small>Thomas</small>900 000 vues</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-06.webp" data-who="Rayane &amp; Julien" data-cap="deux clients signés, 7 000 € et 5 000 € payés d&#x27;avance, avec une garantie de 80 et 60 demandes qualifiées." aria-label="Rayane &amp; Julien : deux clients signés, 7 000 € et 5 000 € payés d&#x27;avance, avec une garantie de 80 et 60 demandes qualifiées. Ouvrir en grand"><img src="/guide/img/stories/r11-06-s.webp" alt="Story Instagram : message de Rayane &amp; Julien" width="300" height="534" loading="lazy" decoding="async"><span><small>Rayane &amp; Julien</small>7 000 € + 5 000 €</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r10-09.webp" data-who="Arnaud" data-cap="il annonce un peu plus de 7 000 € de chiffre d&#x27;affaires sur le mois avec son agence, dont près de 3 000 € grâce au système IA qu&#x27;il est en train de monter (il le dit dans sa note vocale)." aria-label="Arnaud : il annonce un peu plus de 7 000 € de chiffre d&#x27;affaires sur le mois avec son agence, dont près de 3 000 € grâce au système IA qu&#x27;il est en train de monter (il le dit dans sa note vocale). Ouvrir en grand"><img src="/guide/img/stories/r10-09-s.webp" alt="Story Instagram : message de Arnaud" width="300" height="534" loading="lazy" decoding="async"><span><small>Arnaud</small>7 000 € sur le mois</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-08.webp" data-who="Yannis" data-cap="un devis signé à 6 000 € + 350 € par mois, en moins d&#x27;un mois d&#x27;accompagnement." aria-label="Yannis : un devis signé à 6 000 € + 350 € par mois, en moins d&#x27;un mois d&#x27;accompagnement. Ouvrir en grand"><img src="/guide/img/stories/r11-08-s.webp" alt="Story Instagram : message de Yannis" width="300" height="534" loading="lazy" decoding="async"><span><small>Yannis</small>6 000 € + 350 €/mois</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-03.webp" data-who="Un abonné YouTube" data-cap="son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube gratuites." aria-label="Un abonné YouTube : son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube gratuites. Ouvrir en grand"><img src="/guide/img/stories/r11-03-s.webp" alt="Story Instagram : message de Un abonné YouTube" width="300" height="534" loading="lazy" decoding="async"><span><small>Un abonné YouTube</small>1 735 €</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r10-07.webp" data-who="Arnaud" data-cap="deux clients validés dans la même journée, 680 € et 1 190 €, le second engagé sur 3 mois (3 570 € au total), depuis qu&#x27;il vend des infrastructures IA au lieu de sites web." aria-label="Arnaud : deux clients validés dans la même journée, 680 € et 1 190 €, le second engagé sur 3 mois (3 570 € au total), depuis qu&#x27;il vend des infrastructures IA au lieu de sites web. Ouvrir en grand"><img src="/guide/img/stories/r10-07-s.webp" alt="Story Instagram : message de Arnaud" width="300" height="534" loading="lazy" decoding="async"><span><small>Arnaud</small>2 clients en 1 jour</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-03.webp" data-who="Yannis" data-cap="un devis à 9 990 € signé, et 7 rendez-vous qualifiés livrés à une cliente ce mois-ci (700 €)." aria-label="Yannis : un devis à 9 990 € signé, et 7 rendez-vous qualifiés livrés à une cliente ce mois-ci (700 €). Ouvrir en grand"><img src="/guide/img/stories/r12-03-s.webp" alt="Story Instagram : message de Yannis" width="300" height="534" loading="lazy" decoding="async"><span><small>Yannis</small>devis à 9 990 €</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r12-06.webp" data-who="Yannis et Simon" data-cap="Yannis signe un client grâce à une recommandation : 2 000 € d&#x27;installation + 150 € par rendez-vous qualifié. Au-dessus, Simon signe un nouveau client à 1 400 €." aria-label="Yannis et Simon : Yannis signe un client grâce à une recommandation : 2 000 € d&#x27;installation + 150 € par rendez-vous qualifié. Au-dessus, Simon signe un nouveau client à 1 400 €. Ouvrir en grand"><img src="/guide/img/stories/r12-06-s.webp" alt="Story Instagram : message de Yannis et Simon" width="300" height="534" loading="lazy" decoding="async"><span><small>Yannis et Simon</small>2 000 € + 150 €/rdv</span></button><button type="button" class="st" data-g="wall" data-full="/guide/img/stories/r11-04.webp" data-who="Arnaud" data-cap="presque 10 000 € sur le mois, en comptant toute son agence." aria-label="Arnaud : presque 10 000 € sur le mois, en comptant toute son agence. Ouvrir en grand"><img src="/guide/img/stories/r11-04-s.webp" alt="Story Instagram : message de Arnaud" width="300" height="534" loading="lazy" decoding="async"><span><small>Arnaud</small>presque 10 000 €/mois</span></button></div>
+    <p class="wall-n">Touche une capture pour la lire en grand. Noms de famille et dates masqués.</p>
+  </div>
+  <div class="col">
+    <p class="small rv" style="margin-top:18px">Et avant eux, Abdou est passé de 0 à 15 000 $ par mois en 6 mois, et Max de 0 à 7 000 € par mois en 4 mois. Adam a fait ses premiers 10 000 € en partant débutant, Hugo ses premiers 3 000 € par mois, et Anthony a ramené 25 000 € de chiffre d'affaires en plus à son client en 2 mois.</p>
+    <div class="blk rv">
+      <h3>Ils n'ont pas un cerveau de plus que toi.</h3>
+      <p>Ils ont appliqué ce que tu vas lire ici, en suivant mon accompagnement individuel, avec moi en appel deux fois par semaine pour leur tirer les oreilles. <span class="soft">(Scoop : ils ont aussi dû TRAVAILLER.)</span></p>
+      <div class="ctas"><a class="btn light" href="https://lescalinglab.com/?utm_source=guide-ia&amp;utm_medium=lead-magnet&amp;utm_campaign=personne-nachete-ia&amp;utm_content=cta-1" target="_blank" rel="noopener" data-cta="1">Regarder la présentation <svg class="ar" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a><a class="lnk" href="#c3">Continuer la lecture</a></div>
+      <p class="fine">Une vidéo de quelques minutes sur mon accompagnement, sur lescalinglab.com. Si tu te reconnais dedans, tu postules et on en parle en appel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="ch" id="c3" data-chap="Quoi vendre">
+  <figure class="opener dg rv" style="--pos:35% 50%"><div class="dg-m"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v3-agenda-800.webp 800w, /guide/img/v3-agenda-1600.webp 1600w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/v3-agenda-1600.jpg" alt="L'agenda d'un vendeur de cuisines avec quatre rendez-vous écrits à la main l'après-midi" width="1600" height="893" loading="lazy" decoding="async"></picture></div><figcaption><b>L'agenda d'un vendeur de cuisines : quatre rendez-vous cet après-midi.</b> C'est ça qu'il te paie.</figcaption></div>
+    <div class="sk"><span class="k">Ne confonds pas les deux</span>
+      <div class="swap"><div class="a"><small>Ce que tu fabriques</small><p>Un assistant IA, des relances par SMS, des pubs.</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg><div class="b"><small>Ce qu'il paie</small><p>Des rendez-vous dans son agenda, avec des gens prêts à acheter.</p></div></div>
+      <p class="sk-end">Vends la case du bas. <strong>La case du haut, il s'en fout.</strong></p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">03</b><span class="kt">Quoi vendre</span><i class="kl" aria-hidden="true"></i></span><h2>Les offres qui paient sont boring. Tant mieux.</h2></div>
+    <div class="body rv"><p>J'ai repris plus de 50 000 messages de nos groupes de discussion (mes clients, mes élèves, des patrons d'agences américaines) pour voir ce qui se vend VRAIMENT. Voilà le classement.</p></div>
+
+    <p class="tier-h rv">Ce qui paie le plus</p>
+    <article class="offer rv"><h3>L'infrastructure de croissance IA</h3><p>Un système qui ramène des clients à ton client, de A à Z. Des pubs faites avec l'IA, un assistant IA qui rappelle chaque demande en moins d'une minute et pose le rendez-vous, des messages qui préparent le prospect avant. C'est avec ça que <em class="ul">mon agence a fait ses premiers 30 000 € par mois</em>, en le vendant à des agents immobiliers.</p><p class="m">Payé : frais d'installation + un montant par mois, ou un prix par rendez-vous · Débutant : <span class="so">oui, en commençant par un essai payant (chapitre 04)</span></p>
+      <div class="pbox"><div class="pst one"><button type="button" class="st" data-g="c3" data-full="/guide/img/stories/r10-07.webp" data-who="Arnaud" data-cap="deux clients validés dans la même journée, 680 € et 1 190 €, le second engagé sur 3 mois (3 570 € au total), depuis qu&#x27;il vend des infrastructures IA au lieu de sites web." aria-label="Arnaud : deux clients validés dans la même journée, 680 € et 1 190 €, le second engagé sur 3 mois (3 570 € au total), depuis qu&#x27;il vend des infrastructures IA au lieu de sites web. Ouvrir en grand"><img src="/guide/img/stories/r10-07-s.webp" alt="Story Instagram : message de Arnaud" width="300" height="534" loading="lazy" decoding="async"><span><small>Arnaud</small>2 clients en 1 jour</span></button></div><p class="pst-t"><b>Arnaud</b>, un de mes élèves, vendait des sites web. Il s'est mis à vendre cette infrastructure : deux clients validés dans la même journée, dont un engagé sur 3 mois pour 3 570 €.</p></div></article>
+    <article class="offer rv"><h3>La prospection à froid qui livre des rendez-vous</h3><p>Des emails ou des messages LinkedIn envoyés automatiquement à des patrons qui ne connaissent pas ton client, pour lui obtenir des rendez-vous. Sans pub, sans vidéos. Pour les cabinets qui rachètent des entreprises, les fonds d'investissement, les éditeurs de logiciels.</p><p class="m">Payé : de petits frais d'installation, puis un prix par rendez-vous · Débutant : <span class="ok">oui, presque aucun coût pour lancer</span></p></article>
+
+    <details class="more rv"><summary>Les 5 offres qui marchent selon le métier</summary>
+      <article class="offer"><h3>Le revenu caché</h3><p>Faire de l'argent avec ce que l'entreprise a déjà : recontacter ses anciens clients et ses vieux prospects, récolter des avis Google. Dylan, un de mes élèves, a obtenu plus de 100 avis 5 étoiles en moins de 3 jours pour une cliente. La même idée marche pour les boutiques en ligne avec des emails automatiques, mais là il faut de vraies compétences en emailing.</p></article>
+      <article class="offer"><h3>La vidéo de vente pour les industriels</h3><p>Une vidéo qui présente l'offre de l'industriel avant le rendez-vous, avec une page et un formulaire. Banal chez les vendeurs de formations en ligne, rare chez les industriels : ça peut raccourcir de 20 à 50 % le temps qu'il leur faut pour signer un contrat. Un industriel qui signe des contrats à 100 000 € te donne volontiers 2 000 à 4 000 € par contrat signé grâce à la vidéo.</p></article>
+      <article class="offer"><h3>Les opérations internes sur mesure</h3><p>Un logiciel taillé pour eux qui gère les devis, les relances et le stock. Seulement quand la paperasse leur bouffe des dizaines d'heures par semaine, comme dans le BTP. Ça se facture plusieurs dizaines de milliers d'euros, une fois que t'as fait tes preuves.</p></article>
+      <article class="offer"><h3>Le contenu du dirigeant</h3><p>Un double IA du patron (son visage, sa voix) qui publie des vidéos courtes sur 5 à 7 réseaux. À proposer en plus, une fois que tu lui as déjà ramené des clients.</p></article>
+      <article class="offer"><h3>Les créatives IA à haut volume</h3><p>Des dizaines de pubs et de vidéos par mois faites avec l'IA, pour les boutiques en ligne et les agences qui n'utilisent pas encore ces outils. Payé au mois.</p></article>
+    </details>
+
+    <p class="tier-h rv" style="color:var(--no)">Les pièges</p>
+    <article class="offer rv"><h3>Le chatbot ou le réceptionniste IA vendu seul</h3><p>Je déteste cette offre. Elle marche pour à peu près 5 % des business. Aux autres, il manque des prospects, pas un robot pour leur répondre.</p></article>
+    <article class="offer rv"><h3>Le site à 10 000 $ fait en 5 minutes</h3><p>Tu as vu passer ces vidéos « ce site fait en 5 minutes avec l'IA se vend 10 000 $ ». Le mec ne l'a pas vendu, je te le garantis : un site seul ne rapporte rien de chiffrable au client.</p></article>
+    <p class="small rv" style="margin-top:18px">Une fois que ton système a marché chez 2 ou 3 clients du même métier, installe le même chez tous les suivants, avec 5 à 10 % d'ajustements. Au début, tu peux adapter les conditions pour qu'un prospect dise oui (durée, paiement), jamais le résultat promis.</p>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t2" aria-labelledby="t2h">
+      <p class="n">Outil 2 sur 6</p>
+      <h3 id="t2h">Ton offre</h3>
+      <p class="how">Trois questions pour ton offre de départ. Puis ta phrase d'offre, prête à coller dans tes messages.</p>
+      <div class="tgrid">
+        <div>
+          <div class="q"><span class="ql">Où t'en es ?</span><div class="seg" data-q="lvl"><button type="button" data-v="0" aria-pressed="true">Zéro client</button><button type="button" data-v="1" aria-pressed="false">Des clients, moins de 5 000 €/mois encaissés</button><button type="button" data-v="2" aria-pressed="false">5 000 €/mois encaissés et plus</button></div></div>
+          <div class="q"><span class="ql">Tes futurs clients vendent à qui ?</span><div class="seg" data-q="mkt"><button type="button" data-v="b2c" aria-pressed="true">À des particuliers</button><button type="button" data-v="b2b" aria-pressed="false">À des entreprises</button><button type="button" data-v="ecom" aria-pressed="false">En ligne (e-commerce)</button></div></div>
+          <div class="q"><span class="ql">Tu sais faire de la pub payante (Facebook, Google) ?</span><div class="seg" data-q="ads"><button type="button" data-v="0" aria-pressed="true">Jamais touché</button><button type="button" data-v="1" aria-pressed="false">Un peu</button><button type="button" data-v="2" aria-pressed="false">Je maîtrise</button></div></div>
+        </div>
+        <div class="res" aria-live="polite" id="os-res">
+          <span class="k">Ton offre de départ</span>
+          <p class="out" id="os-name" style="font-size:22px"></p>
+          <dl><div><dt>Pourquoi</dt><dd id="os-why"></dd></div><div><dt>Comment tu te fais payer</dt><dd id="os-pay"></dd></div><div><dt>Cette semaine</dt><dd id="os-step"></dd></div></dl>
+        </div>
+      </div>
+      <div class="tgrid" style="margin-top:30px;border-top:1px solid var(--pline);padding-top:22px">
+        <div>
+          <span class="ql">Ta phrase d'offre</span>
+          <div class="chips" id="of-ex" style="margin-top:4px"><span>Exemples :</span></div>
+          <div class="fld"><label for="of-who">Qui tu aides</label><input class="txt" id="of-who" type="text" autocomplete="off"></div>
+          <div class="fld"><label for="of-res">Le résultat, avec un chiffre</label><input class="txt" id="of-res" type="text" autocomplete="off"></div>
+          <div class="fld"><label for="of-wo">Sans… <small>(ce qu'il déteste faire)</small></label><input class="txt" id="of-wo" type="text" autocomplete="off"></div>
+          <div class="q"><span class="ql">Le délai</span><div class="seg" data-q="time"><button type="button" data-v="d'ici 30 jours" aria-pressed="false">30 jours</button><button type="button" data-v="d'ici 60 jours" aria-pressed="true">60 jours</button><button type="button" data-v="d'ici 90 jours" aria-pressed="false">90 jours</button></div></div>
+          <div class="q"><span class="ql">Ce qui enlève le risque au client</span><div class="seg" data-q="mec"><button type="button" data-v="perf" aria-pressed="false">Il paie au résultat</button><button type="button" data-v="gar" aria-pressed="true">Garantie</button><button type="button" data-v="intro" aria-pressed="false">Essai payant</button></div></div>
+        </div>
+        <div class="res" aria-live="polite">
+          <span class="k">Ta phrase</span>
+          <p class="out" id="of-out"></p>
+          <ul class="checks" id="of-checks"></ul>
+          <button class="copy" type="button" data-copy="#of-out">Copier la phrase</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="ch" id="c4" data-chap="Combien facturer">
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">04</b><span class="kt">Combien facturer</span><i class="kl" aria-hidden="true"></i></span><h2>Ton prix se calcule sur ce que tu rapportes.</h2></div>
+    <div class="body rv"><p>Ton temps passé et le prix de tes outils n'ont rien à voir là-dedans. Ce que facture le mec sur Malt (un site de freelances) non plus. Pour démarrer, trois façons de te faire payer :</p></div>
+    <ol class="steps rv">
+      <li><b>1</b><div><h3>À la performance</h3><p>Ton client te paie chaque rendez-vous que tu lui ramènes, ou un pourcentage des contrats signés. S'il met des mois à signer ses contrats, fais-toi payer au rendez-vous.</p></div></li>
+      <li><b>2</b><div><h3>La garantie</h3><p>« Je vous ramène 30 demandes de devis en 60 jours. Sinon je continue sans facturer mon travail jusqu'à ce qu'on y soit. » (le budget pub reste à sa charge) <mark class="hl">Pas de « satisfait ou remboursé » : ça t'attire le pire type de client.</mark></p></div></li>
+      <li><b>3</b><div><h3>L'offre d'intro</h3><p>Un essai payant de 21 jours, ou ton vrai prix qui ne démarre qu'après les 2 premiers bons rendez-vous.</p></div></li>
+    </ol>
+    <p class="small rv" style="margin-top:14px">Une fois que t'as des résultats à montrer : des frais d'installation + un montant par mois. Puis des packs payés d'avance (par exemple 5 000 € pour 50 rendez-vous : t'encaisses avant d'avoir livré). Puis l'année entière payée d'avance, contre 10 à 20 % de remise.</p>
+    <div class="blk rv">
+      <h3>Ton agence encaisse moins de 10 000 € par mois ? Paiement au résultat ou garantie.</h3>
+      <p>Les gens que j'accompagne, je les oblige presque à le faire. Parce que tu n'es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie. Et on va pas se mentir : à ce stade, toi-même t'es pas sûr de ce que tu vas livrer. Être payé au résultat, ou garantir le résultat, t'enlève cette pression.</p>
+    </div>
+    <div class="pbox rv"><div class="pst one"><button type="button" class="st" data-g="c4" data-full="/guide/img/stories/r12-06.webp" data-who="Yannis et Simon" data-cap="Yannis signe un client grâce à une recommandation : 2 000 € d&#x27;installation + 150 € par rendez-vous qualifié. Au-dessus, Simon signe un nouveau client à 1 400 €." aria-label="Yannis et Simon : Yannis signe un client grâce à une recommandation : 2 000 € d&#x27;installation + 150 € par rendez-vous qualifié. Au-dessus, Simon signe un nouveau client à 1 400 €. Ouvrir en grand"><img src="/guide/img/stories/r12-06-s.webp" alt="Story Instagram : message de Yannis et Simon" width="300" height="534" loading="lazy" decoding="async"><span><small>Yannis et Simon</small>2 000 € + 150 €/rdv</span></button></div><p class="pst-t"><b>Yannis</b>, un de mes élèves : un client signé avec 2 000 € de frais d'installation, puis 150 € par rendez-vous qualifié. Des frais d'installation + un paiement au résultat, dans le même contrat.</p></div>
+    <div class="proofs rv">
+      <figure><div class="shot dk"><img src="/guide/img/preuve-p044.jpg" alt="Message de Kyllian : 2k plus commissions par rendez-vous" width="676" height="118" loading="lazy" decoding="async"></div><figcaption><b>Kyllian</b>, un de mes élèves, parti de zéro : ses 3 premiers clients signés, avec un prix bas exprès pour avoir vite des résultats à montrer.</figcaption></figure>
+      <figure><div class="shot dk"><img src="/guide/img/preuve-p003.jpg" alt="Message de Rayane et Julien : 7k et 5k payés d'avance, garantie de 80 et 60 demandes qualifiées" width="711" height="722" loading="lazy" decoding="async"></div><figcaption><b>Rayane &amp; Julien</b>, mes élèves (agence pour la rénovation) : deux contrats signés, 7 000 € et 5 000 € payés d'avance, avec une garantie de 80 et 60 demandes de chantier.</figcaption></figure>
+    </div>
+    <p class="swipe">Fais glisser.</p>
+    <div class="body rv" style="margin-top:22px"><p><mark class="hl">Le jour où t'as des résultats à montrer, double ton prix.</mark> Tu signeras un peu moins de clients (5 à 10 % de moins), mais tu gagneras plus. Et un client qui paie cher reste plus longtemps, et il t'amène ses potes.</p></div>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t3" aria-labelledby="t3h">
+      <p class="n">Outil 3 sur 6</p>
+      <h3 id="t3h">Le calculateur de prix</h3>
+      <p class="how">Rentre le montant moyen d'une vente de ton client (demande-le pendant ton premier rendez-vous avec lui) et le nombre de rendez-vous que tu lui promets par mois : tu sais combien facturer. Les valeurs de départ : un installateur solaire.</p>
+      <div class="tgrid">
+        <div>
+          <div class="fld"><label for="pr-cart">Le montant moyen d'une vente de ton client</label><div class="inp"><input id="pr-cart" type="text" inputmode="numeric" value="12 000"><span>€</span></div></div>
+          <div class="fld"><label for="pr-rdv">Les rendez-vous que tu lui ramènes par mois</label><div class="inp"><input id="pr-rdv" type="text" inputmode="numeric" value="30"><span>RDV</span></div></div>
+          <div class="q"><span class="ql">Choisis ce qu'il récupère pour 1 € qu'il te paie : <small>(plus c'est haut, plus ton prix baisse et plus il dit oui facilement)</small></span><div class="seg" data-q="roi"><button type="button" data-v="3" aria-pressed="false">3 €</button><button type="button" data-v="5" aria-pressed="true">5 €</button><button type="button" data-v="10" aria-pressed="false">10 €</button></div></div>
+          <details class="adv"><summary>Ses autres chiffres (déjà remplis, à ajuster)</summary><div class="inner">
+            <div class="fld"><label for="pr-margin">Sa marge <small>(ce qui lui reste sur une vente)</small></label><div class="inp"><input id="pr-margin" type="text" inputmode="numeric" value="30"><span>%</span></div></div>
+            <div class="fld"><label for="pr-show">Prospects qui viennent au rendez-vous <small>(70-80 % avec de bons rappels)</small></label><div class="inp"><input id="pr-show" type="text" inputmode="numeric" value="70"><span>%</span></div></div>
+            <div class="fld"><label for="pr-close">Rendez-vous qui finissent en vente</label><div class="inp"><input id="pr-close" type="text" inputmode="numeric" value="20"><span>%</span></div></div>
+          </div></details>
+          <div class="live" aria-hidden="true"><b id="pr-lb"></b><span>par mois, pour toi</span></div>
+        </div>
+        <div class="res" aria-live="polite">
+          <span class="k">Tu peux lui facturer</span>
+          <div class="big" id="pr-ret"></div>
+          <p id="pr-sub"></p>
+          <div class="kv"><div><b id="pr-per"></b><span>ou par rendez-vous où le prospect est venu</span></div><div><b id="pr-pack"></b><span>ou un pack de 50 rendez-vous</span></div></div>
+          <div class="pitch"><span class="k">Ta phrase pour le rendez-vous avec lui</span><span id="pr-pitch"></span></div>
+          <p class="so" id="pr-warn" hidden></p>
+          <button class="copy" type="button" data-copy="#pr-pitch">Copier la phrase</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="ch" id="c5" data-chap="Comment le livrer">
+  <figure class="opener dg rv" style="--pos:50% 50%"><div class="dg-m"><div class="ph tall"><picture><source type="image/webp" srcset="/guide/img/v4-sms-800.webp 800w, /guide/img/v4-sms-1600.webp 1600w, /guide/img/v4-sms-2400.webp 2400w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/v4-sms-1600.jpg" alt="Un téléphone affiche le SMS de l'assistant IA du showroom de cuisine à Julie, et sa réponse" width="1600" height="893" loading="lazy" decoding="async"></picture></div><figcaption><b>Julie veut refaire sa cuisine et demande un devis à 14:01.</b> À 14:02, l'assistant IA du vendeur de cuisines lui écrit.</figcaption></div>
+    <div class="sk"><span class="k">Le système, minute par minute</span>
+      <ol class="tl">
+        <li><b>14:01</b><div><small>1 · Attirer</small><p>Julie voit la pub et demande un devis.</p></div></li>
+        <li class="on"><b>14:02</b><div><small>2 · Rappeler</small><p>L'assistant IA lui répond par SMS et lui pose les questions que ton client (le vendeur de cuisines) poserait.</p></div></li>
+        <li><b>14:06</b><div><p>Il cale le rendez-vous dans l'agenda de ton client.</p></div></li>
+        <li><b>La veille</b><div><small>3 · Chauffer</small><p>Un rappel du rendez-vous, et l'histoire d'un client satisfait.</p></div></li>
+        <li><b>Jour J</b><div><small>4 · Encaisser</small><p>Julie vient, déjà rassurée. À ton client de conclure.</p></div></li>
+      </ol>
+      <p class="sk-end">Ce système, <strong>Claude Code t'aide à le construire.</strong></p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">05</b><span class="kt">Comment le livrer</span><i class="kl" aria-hidden="true"></i></span><h2>Claude Code a rendu la technique très, très facile.</h2></div>
+    <div class="body rv">
+      <p><a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a>, c'est une IA d'Anthropic qui code à ta place (elle s'utilise avec un abonnement Claude Pro ou Max). Tu lui décris en français ce que tu veux, elle écrit le code, le teste et le corrige. Ce qui prenait des semaines à une équipe de développeurs se fait en quelques jours. Par un mec qui a séché ses cours de code : moi.</p>
+      <p><mark class="hl">Le piège : passer tes journées à construire.</mark> Beaucoup se retrouvent un an plus tard avec 0 client, des centaines d'euros d'abonnements IA dépensés et 36 outils que personne ne leur a demandés. Moi aussi, pendant des mois, je construisais des systèmes que personne ne m'avait demandés.</p>
+      <p>Le système à construire, celui que je vends dans mon agence :</p>
+    </div>
+    <ol class="steps rv">
+      <li><b>1</b><div><h3>Attirer</h3><p>Des pubs Facebook ou Google faites avec l'IA, en s'inspirant de celles qui marchent déjà dans le métier. Le plus dur de tout le système : <em class="ul">trouver le message qui donne envie de cliquer</em>.</p></div></li>
+      <li><b>2</b><div><h3>Rappeler</h3><p>Un assistant IA (on l'appelle un <button type="button" class="term" data-term="setter">setter IA</button>) contacte <mark class="hl">en moins d'une minute</mark> chaque personne qui a rempli le formulaire de la pub, par téléphone, SMS ou WhatsApp. Il lui pose les questions que ton client poserait, puis met le rendez-vous dans l'agenda de ton client. Sans ça, ton client rappelle des heures plus tard, ou le lendemain, quand le prospect est déjà parti chez un concurrent.</p>
+        <figure class="inline-ph"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/camion-800.webp 800w, /guide/img/camion-1600.webp 1600w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/camion-1600.jpg" alt="Le téléphone d'un plombier sonne dans sa camionnette vide" width="1600" height="893" loading="lazy" decoding="async"></picture></div><figcaption>Le plombier est chez un client. Dans la camionnette, le téléphone sonne : personne ne décroche, et ce prospect appellera un concurrent.</figcaption></figure>
+        <div class="pbox"><div class="pst one"><button type="button" class="st" data-g="c5" data-full="/guide/img/stories/r10-08.webp" data-who="Kaim" data-cap="l&#x27;IA vocale qu&#x27;il a installée dans un garage a récupéré 63 appels manqués en 2 jours, soit environ 4 050 € de chiffre d&#x27;affaires estimé pour le garage." aria-label="Kaim : l&#x27;IA vocale qu&#x27;il a installée dans un garage a récupéré 63 appels manqués en 2 jours, soit environ 4 050 € de chiffre d&#x27;affaires estimé pour le garage. Ouvrir en grand"><img src="/guide/img/stories/r10-08-s.webp" alt="Story Instagram : message de Kaim" width="300" height="534" loading="lazy" decoding="async"><span><small>Kaim</small>63 appels récupérés</span></button></div><p class="pst-t"><b>Kaim</b>, débutant dans mon accompagnement : l'IA vocale qu'il a installée dans un garage a récupéré 63 appels manqués en 2 jours, environ 4 050 € de chiffre d'affaires estimé pour le garage. Le système, il l'a fait monter par un freelance payé 90 $.</p></div>
+        <p class="fact">Rappelé dans la première heure, un prospect a <em class="ci">7 fois</em> plus de chances d'aboutir à une vraie discussion que s'il est rappelé dans la deuxième heure. Délai moyen des entreprises : <em class="ul">42 heures</em>. (Harvard Business Review)</p></div></li>
+      <li><b>3</b><div><h3>Chauffer</h3><p>Entre la réservation et le rendez-vous, des messages automatiques : rappels, l'histoire d'un client satisfait, des réponses aux doutes habituels (« c'est trop cher », « ça marche chez moi ? »). Résultat : 70 à 80 % des prospects se présentent. Sans ces messages, il arrive que 20 % seulement viennent. <mark class="hl">Passer de 20 % à 70 % de présents, c'est bien plus facile que d'apprendre à mieux vendre.</mark></p></div></li>
+      <li><b>4</b><div><h3>Encaisser</h3><p>Ton client arrive au rendez-vous face à quelqu'un de déjà convaincu, et il signe comme il sait le faire. Tu as fait 80 à 90 % du travail.</p></div></li>
+    </ol>
+    <figure class="proof rv"><div class="shot"><img src="/guide/img/preuve-p035.jpg" alt="Message d'Anthony : 2,5k dépensés, 25k générés, ROI x10" width="985" height="322" loading="lazy" decoding="async"></div><figcaption><b>Anthony</b>, un de mes élèves, a installé ce système chez un installateur de panneaux solaires : 2 500 € dépensés en pub, 25 000 € de chiffre d'affaires en plus pour son client en 2 mois.</figcaption></figure>
+    <div class="two rv">
+      <div><h3>Claude Code fait pour toi</h3><ul class="list"><li>Le code qui relie le formulaire, le fichier clients et l'assistant IA</li><li>Les relances SMS, WhatsApp, email</li><li>Le tableau de bord de ton client</li></ul></div>
+      <div><h3>Il ne fera jamais</h3><ul class="list"><li>Choisir ta niche</li><li>Trouver le message de pub qui fait cliquer</li><li>Te trouver des clients</li></ul></div>
+    </div>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t4" aria-labelledby="t4h">
+      <p class="n">Outil 4 sur 6</p>
+      <h3 id="t4h">Les 4 prompts de ton premier système</h3>
+      <p class="how">Sur ordinateur, en 4 étapes :</p>
+      <ol class="how-steps">
+        <li>Installe Claude Code (<a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener">le guide officiel</a>, en anglais, prend quelques minutes).</li>
+        <li>Crée un dossier « Démo » et ouvre le Terminal dedans (Mac : clic droit sur le dossier, Services, Nouveau terminal au dossier ; Windows : clic droit, Ouvrir dans le Terminal). Tape <strong>claude</strong>.</li>
+        <li>Remplis les 2 cases ci-dessous.</li>
+        <li>Colle le prompt 1, réponds aux questions de Claude Code, attends qu'il ait fini, puis passe au 2, et ainsi de suite.</li>
+      </ol>
+      <p class="how" style="margin-top:10px">Pour un vrai client, il te faudra ses accès : son logiciel de suivi clients, son agenda, un compte SMS ou WhatsApp Business.</p>
+      <div style="margin-top:20px">
+        <div class="fld"><label for="pp-niche">Ton client</label><input class="txt" id="pp-niche" type="text" value="un installateur de panneaux solaires" autocomplete="off"></div>
+        <div class="fld"><label for="pp-res">Le résultat promis</label><input class="txt" id="pp-res" type="text" value="30 visites techniques qualifiées par mois dans son agenda" autocomplete="off"></div>
+        <details class="adv"><summary>Plus de réglages : logiciel clients, canal, questions, doutes</summary><div class="inner">
+          <div class="fld"><label for="pp-crm">Son logiciel de suivi clients (CRM)</label><select class="txt" id="pp-crm"><option>GoHighLevel</option><option>HubSpot</option><option>Pipedrive</option><option>un Google Sheet</option></select></div>
+          <div class="fld"><label for="pp-chan">Comment l'assistant IA contacte les prospects</label><select class="txt" id="pp-chan"><option>SMS</option><option>WhatsApp</option><option>appel vocal IA</option></select></div>
+          <div class="fld"><label for="pp-q">Les questions pour trier les prospects <small>(séparées par /)</small></label><textarea class="txt" id="pp-q">Êtes-vous propriétaire ? / À combien s'élève votre facture d'électricité annuelle ? / Votre toit est exposé de quel côté ? / Avez-vous déjà des panneaux solaires ?</textarea></div>
+          <div class="fld"><label for="pp-obj">Les 3 doutes que ses prospects expriment le plus <small>(séparés par /)</small></label><textarea class="txt" id="pp-obj">C'est trop cher. / Je dois en parler à mon conjoint. / Est-ce que ça marche vraiment chez moi ?</textarea></div>
+        </div></details>
+        <button class="btn" type="button" id="pp-all" style="width:100%">Copier les 4 prompts</button>
+        <div class="prompts" id="pp-list"></div>
+      </div>
+      <p class="how" style="margin-top:16px">Avant de brancher un vrai client, teste avec de faux prospects. L'assistant ne contacte que des gens qui ont rempli le formulaire, et il dit clairement qu'il est un assistant IA (c'est la loi européenne sur l'IA, article 50).</p>
+    </section>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="ch" id="c6" data-chap="Trouver tes clients">
+  <figure class="opener dg rv" style="--pos:62% 45%"><div class="dg-m"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v3-prospection-800.webp 800w, /guide/img/v3-prospection-1600.webp 1600w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/v3-prospection-1600.jpg" alt="Un jeune entrepreneur enregistre une note vocale sur son téléphone, son tableau de prospects ouvert sur l'ordinateur" width="1600" height="893" loading="lazy" decoding="async"></picture></div><figcaption><b>Il envoie une note vocale à un patron qui ne le connaît pas, puis à un autre.</b> C'est comme ça que les premiers rendez-vous arrivent.</figcaption></div>
+    <div class="sk"><span class="k">Objectif : 5 000 € par mois. Un client te paie 1 500 € par mois : il t'en faut 4.</span>
+      <div class="fn"><div><b>975</b><span>patrons contactés en 2 mois</span><i style="width:100%"></i></div><div><b>39</b><span>rendez-vous pris (4 pour 100 patrons contactés)</span><i style="width:4%"></i></div><div><b>27</b><span>rendez-vous qui ont lieu (7 prospects sur 10 viennent)</span><i style="width:2.8%"></i></div><div><b>4</b><span>clients signés (15 % des rendez-vous)</span><i style="width:.4%"></i></div></div>
+      <p class="sk-end"><strong>Compte <em class="ci">2 à 3 h</em> de deep work par jour, minimum.</strong> Contacter ces patrons, c'est le début : il y a aussi les relances, le contenu et les appels de vente. <span class="aside">(Deep work hein. Être sur ta chaise à scroller entre deux prompts Claude, ça compte pas.)</span></p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">06</b><span class="kt">Trouver tes clients</span><i class="kl" aria-hidden="true"></i></span><h2>L'offre, c'est que la moitié du travail.</h2></div>
+    <div class="body rv">
+      <p class="lead">Tu as un problème de <em class="ci">TRAFIC</em> : pas assez de gens te voient. Je répète. <mark class="hl">Personne, je dis bien personne, ne te connaît dans ta niche.</mark> <span class="aside">(moi non plus au début, t'en fais pas.)</span></p>
+      <p>Pour remplir ton agenda chaque semaine, il te faut au moins deux de ces trois sources de clients. Le bouche-à-oreille n'en fait pas partie. Les plateformes de freelances comme Malt non plus.</p>
+    </div>
+    <ol class="steps rv">
+      <li><b>1</b><div><h3>La prospection · 0 €</h3><p>Tu contactes toi-même des patrons qui ne te connaissent pas : messages, emails, notes vocales. <em class="ul">Quand tu obtiens 4 à 7 rendez-vous pour 100 messages, ton message marche</em> : envoie-en plus. Une personne que j'accompagne a obtenu 11 rendez-vous avec 50 notes vocales.</p></div></li>
+      <li><b>2</b><div><h3>Le contenu · ton temps</h3><p>Des vidéos, YouTube surtout, qui montrent ce que tu sais faire. Une vidéo tournée en 2 heures peut t'amener des rendez-vous pendant des années. Arthur et Matys, deux de mes élèves, ont obtenu 12 rendez-vous en moins de 72 h avec une seule vidéo YouTube de 8 minutes.</p>
+        <div class="pbox"><div class="pst"><button type="button" class="st" data-g="c6" data-full="/guide/img/stories/r12-04.webp" data-who="Thomas" data-cap="900 000 vues en 10 jours sur du contenu pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale)." aria-label="Thomas : 900 000 vues en 10 jours sur du contenu pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale). Ouvrir en grand"><img src="/guide/img/stories/r12-04-s.webp" alt="Story Instagram : message de Thomas" width="300" height="534" loading="lazy" decoding="async"><span><small>Thomas</small>900 000 vues</span></button><button type="button" class="st" data-g="c6" data-full="/guide/img/stories/r11-03.webp" data-who="Un abonné YouTube" data-cap="son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube gratuites." aria-label="Un abonné YouTube : son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube gratuites. Ouvrir en grand"><img src="/guide/img/stories/r11-03-s.webp" alt="Story Instagram : message de Un abonné YouTube" width="300" height="534" loading="lazy" decoding="async"><span><small>Un abonné YouTube</small>1 735 €</span></button></div><p class="pst-t"><b>Thomas</b> : 900 000 vues en 10 jours, et son premier client signé grâce à Instagram (800 € par mois). <b>Un abonné de ma chaîne</b> : son premier système vendu, 1 735 €, uniquement avec mes vidéos YouTube.</p></div></div></li>
+      <li><b>3</b><div><h3>La publicité · un budget</h3><p>Le plus prévisible, une fois que t'as des résultats à montrer. En combinant pub, vidéos et prospection, je suis passé de 153 € à 49 € dépensés pour obtenir un rendez-vous avec un bon prospect.</p></div></li>
+    </ol>
+    <h3 class="rv" style="margin-top:40px">Les 3 règles du rendez-vous de vente</h3>
+    <ul class="list rv">
+      <li><b>Avant le rendez-vous,</b> envoie-lui de quoi savoir qui tu es, qui tu aides, comment, et qui tu as déjà aidé.</li>
+      <li><b>Trie les prospects</b> avec 4 questions sur ta page de prise de rendez-vous (un Calendly, par exemple). Son chiffre d'affaires par mois, son problème principal, s'il a déjà payé pour ce genre de solution, et ce qui se passe s'il ne fait rien d'ici 6 mois. <mark class="hl">Ces questions m'ont fait éliminer 70 % des rendez-vous inutiles.</mark></li>
+      <li><b>Avec des gens qui ne te connaissaient pas,</b> signer <em class="ci">15 %</em> des rendez-vous c'est le minimum viable, <em class="ci">30 %</em> c'est très bon. Si un mec se vante d'en signer 80 %, demande-lui d'où viennent ses prospects. <span class="aside">(spoiler : de ses potes et de ses anciens clients.)</span></li>
+    </ul>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t5" aria-labelledby="t5h">
+      <p class="n">Outil 5 sur 6</p>
+      <h3 id="t5h">Le calculateur de volume</h3>
+      <p class="how">Pars de ton objectif : le calculateur remonte jusqu'au nombre de nouveaux patrons à contacter chaque jour. Les relances, le contenu et les appels viennent en plus.</p>
+      <div class="tgrid">
+        <div>
+          <div class="fld"><label for="vo-goal">Ce que tu veux gagner</label><div class="inp"><input id="vo-goal" type="text" inputmode="numeric" value="5 000"><span>€/mois</span></div></div>
+          <div class="fld"><label for="vo-price">Ce que te paie un client</label><div class="inp"><input id="vo-price" type="text" inputmode="numeric" value="1 500"><span>€/mois</span></div></div>
+          <div class="q"><span class="ql">En combien de temps ?</span><div class="seg" data-q="months"><button type="button" data-v="1" aria-pressed="false">1 mois</button><button type="button" data-v="2" aria-pressed="true">2 mois</button><button type="button" data-v="3" aria-pressed="false">3 mois</button></div></div>
+          <details class="adv"><summary>Tes autres chiffres (valeurs de débutant, à ajuster)</summary><div class="inner">
+            <div class="fld"><label for="vo-close">Rendez-vous qui finissent en vente <small>(15 % au minimum)</small></label><div class="inp"><input id="vo-close" type="text" inputmode="numeric" value="15"><span>%</span></div></div>
+            <div class="fld"><label for="vo-show">Prospects qui viennent au rendez-vous</label><div class="inp"><input id="vo-show" type="text" inputmode="numeric" value="70"><span>%</span></div></div>
+            <div class="fld"><label for="vo-abr">Rendez-vous obtenus pour 100 messages envoyés <small>(4 à 7, c'est bon)</small></label><div class="inp"><input id="vo-abr" type="text" inputmode="decimal" value="4"><span>%</span></div></div>
+          </div></details>
+          <div class="live" aria-hidden="true"><b id="vo-lb"></b><span>nouveaux patrons à contacter par jour de semaine</span></div>
+        </div>
+        <div class="res" aria-live="polite">
+          <span class="k">Par jour de semaine (lundi au vendredi)</span>
+          <div class="big" id="vo-day"></div>
+          <div id="vo-funnel" style="margin-top:12px"></div>
+          <p id="vo-sent"></p>
+          <p style="font-size:15px">Les messages que t'envoies aujourd'hui rapportent 2 à 4 semaines plus tard. La plupart des gens arrêtent au bout d'une semaine, avant que ça paie.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="ch" id="c7" data-chap="Le plan des 30 jours">
+  <figure class="opener dg rv" style="--pos:50% 50%"><div class="dg-m"><div class="ph"><picture><source type="image/webp" srcset="/guide/img/v4-plan-800.webp 800w, /guide/img/v4-plan-1600.webp 1600w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/v4-plan-1600.jpg" alt="Une page de carnet avec le plan des quatre semaines écrit au feutre, la première cochée" width="1600" height="893" loading="lazy" decoding="async"></picture></div><figcaption><b>Une page, quatre lignes.</b> Commence ce soir : teste 3 métiers dans l'outil 1.</figcaption></div>
+    <div class="sk"><span class="k">Ce que tu as en main à la fin de chaque semaine</span>
+      <ol class="wk">
+        <li><span>Semaine 1</span><p>Le métier que tu vises (par exemple les électriciens), et le type de projet que tu vas leur ramener.</p></li>
+        <li><span>Semaine 2</span><p>Ta phrase d'offre, ton prix, et une démo du système montée avec Claude Code.</p></li>
+        <li><span>Semaine 3</span><p>De nouveaux patrons contactés et relancés chaque jour, notés dans un tableau.</p></li>
+        <li><span>Semaine 4</span><p>Tes premiers rendez-vous de vente.</p></li>
+      </ol>
+      <p class="sk-end"><strong>Jour 30</strong> : tout est lancé. <strong>Jour 100</strong>, en moyenne chez ceux que j'accompagne : des clients chaque semaine.</p>
+    </div></figure>
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><b class="kn">07</b><span class="kt">Le plan des 30 jours</span><i class="kl" aria-hidden="true"></i></span><h2>30 jours pour lancer la machine.</h2></div>
+    <div class="body rv"><p>Pas besoin d'attendre lundi 8h ou le 1er du mois pour commencer. <mark class="hl">Ton concurrent, lui, commence ce soir.</mark></p></div>
+  </div>
+  <div class="wide">
+    <section class="tool rv" id="t6" aria-labelledby="t6h">
+      <p class="n">Outil 6 sur 6</p>
+      <h3 id="t6h">Le plan des 30 jours</h3>
+      <p class="how">Coche au fur et à mesure. Ta progression reste enregistrée sur ce navigateur.</p>
+      <div class="planbar"><div class="meter"><i id="plan-bar"></i></div><b id="plan-pct">0 %</b><button type="button" id="plan-reset">Tout décocher</button></div>
+      <div class="plan" id="plan">
+        <div class="week"><h4>Choisis <small>Jours 1 à 7</small></h4>
+          <label><input type="checkbox" data-k="w1a"><span>Teste 3 métiers dans le scanner (outil 1). Garde celui qui sort « Fonce ».</span></label>
+          <label><input type="checkbox" data-k="w1b"><span>Écris le type de projet précis que tu vas leur ramener.</span></label>
+          <label><input type="checkbox" data-k="w1c"><span>Appelle 10 des meilleures boîtes de ce métier. Pas pour vendre : demande-leur ce qui les empêche de gagner plus.</span></label>
+        </div>
+        <div class="week"><h4>Ton offre <small>Jours 8 à 14</small></h4>
+          <label><input type="checkbox" data-k="w2a"><span>Écris ta phrase d'offre (outil 2). Zéro fois le mot « IA ».</span></label>
+          <label><input type="checkbox" data-k="w2c"><span>Calcule ton prix avec les chiffres d'un vrai prospect (outil 3).</span></label>
+          <label><input type="checkbox" data-k="w2d"><span>Monte une démo avec Claude Code (outil 4).</span></label>
+        </div>
+        <div class="week"><h4>Volume <small>Jours 15 à 21</small></h4>
+          <label><input type="checkbox" data-k="w3a"><span>Bloque 2 à 3 heures de deep work par jour : de nouveaux patrons à contacter (le nombre donné par l'outil 5), tes relances et ton contenu.</span></label>
+          <label><input type="checkbox" data-k="w3b"><span>Note tes réponses et tes rendez-vous dans un tableau, chaque jour.</span></label>
+          <label><input type="checkbox" data-k="w3c"><span>Publie une vidéo qui répond à une question que ces patrons t'ont posée pendant tes 10 appels.</span></label>
+        </div>
+        <div class="week"><h4>Appels <small>Jours 22 à 30</small></h4>
+          <label><input type="checkbox" data-k="w4a"><span>Mets les 4 questions du chapitre 06 sur ta page de prise de rendez-vous (un Calendly, par exemple).</span></label>
+          <label><input type="checkbox" data-k="w4b"><span>Avant chaque rendez-vous, envoie au prospect qui tu es, qui tu aides et un résultat client.</span></label>
+          <label><input type="checkbox" data-k="w4c"><span>Propose ton offre avec sa garantie ou son paiement au résultat. Chaque vendredi, regarde ce qui a marché et ajuste.</span></label>
+        </div>
+      </div>
+      <p class="how" style="margin-top:16px">Pour être honnête avec toi : chez les gens que j'accompagne, il faut <em class="ul">100 jours en moyenne</em> pour que tout soit en place et ramène des clients chaque semaine. Le record est à 39 jours. Ces 30 jours, c'est pour lancer, pas pour finir.</p>
+    </section>
+  </div>
+</section>
+
+<!-- FIN -->
+<section class="ch" id="fin" data-chap="Le mot de la fin" style="background:var(--deep)">
+  <div class="col">
+    <div class="ch-head rv"><span class="k"><span class="kt">Le mot de la fin</span><i class="kl" aria-hidden="true"></i></span><h2>Au travail.</h2></div>
+    <div class="body rv">
+      <p>Quand j'ai commencé, j'ai mis 2 000 € (sur les 2 500 € gagnés en stage) dans un programme qui me fournissait un assistant pour prospecter à ma place. Ça n'a rien donné : mon offre était éclatée, et aucun assistant ne pouvait rattraper ça. Derrière, ma vie a été chiante et frustrante pendant au moins deux ans et demi avant que ça paie.</p><p>Ce doc t'évite une partie de ces erreurs. Le reste, c'est <mark class="hl">contacter des prospects tous les jours et ajuster chaque semaine</mark>.</p>
+    </div>
+    <div class="itw rv">
+      <a href="https://www.youtube.com/watch?v=f5lM0ymB2SQ" target="_blank" rel="noopener"><div class="ph"><img src="/guide/img/itw-rayane-julien.jpg" alt="Interview de Rayane et Julien" width="720" height="405" loading="lazy" decoding="async"></div><b>Rayane &amp; Julien</b><span>Leur agence pour la rénovation : plus de 70 000 € de contrats signés pour l'agence en un seul mois.</span></a>
+      <a href="https://www.youtube.com/watch?v=7G31z3wOkSY" target="_blank" rel="noopener"><div class="ph"><img src="/guide/img/itw-dylan.jpg" alt="Interview de Dylan" width="720" height="405" loading="lazy" decoding="async"></div><b>Dylan</b><span>Son agence pour cliniques esthétiques : de 2 500 € à 17 000 € de contrats signés par mois pour l'agence.</span></a>
+      <a href="https://www.youtube.com/watch?v=RnQPJ1ECUB4" target="_blank" rel="noopener"><div class="ph"><img src="/guide/img/itw-arthur-matys.jpg" alt="Interview d'Arthur et Matys" width="720" height="405" loading="lazy" decoding="async"></div><b>Arthur &amp; Matys</b><span>Leur agence YouTube pour entreprises : d'environ 1 000 € à 9 800 € par mois pour l'agence, en 3 mois et demi.</span></a>
+    </div>
+    <p class="swipe">Fais glisser. Chaque carte ouvre leur interview sur YouTube.</p>
+  </div>
+  <div class="wide">
+    <div class="end">
+      <div class="blk rv" style="margin-top:0">
+        <h3>Le Scaling Lab'.</h3>
+        <p>C'est mon accompagnement individuel : six mois avec moi pour installer ce que tu viens de lire, dans le métier que tu choisis. Je prends trois à quatre personnes par mois. <span class="soft">(pas un coaching de groupe où t'attends ton tour pour poser ta question.)</span></p>
+        <p>Si t'es prêt à faire du volume pendant des semaines, postule. Si tu cherches un bouton magique, ce n'est pas pour toi.</p>
+        <div class="ctas"><a class="btn light" href="https://lescalinglab.com/?utm_source=guide-ia&amp;utm_medium=lead-magnet&amp;utm_campaign=personne-nachete-ia&amp;utm_content=cta-final#apply" target="_blank" rel="noopener" data-cta="2">Postuler au Scaling Lab' <svg class="ar" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a><a class="lnk" href="https://lescalinglab.com/?utm_source=guide-ia&amp;utm_medium=lead-magnet&amp;utm_campaign=personne-nachete-ia&amp;utm_content=cta-final-presentation#vsl" target="_blank" rel="noopener">Regarder la présentation d'abord</a></div>
+        <p class="fine">Tu tombes sur la page de candidature et tu choisis directement un créneau d'appel avec moi.</p>
+      </div>
+      <div class="ph rv"><picture><source type="image/webp" srcset="/guide/img/abde-terrasse-800.webp 800w" sizes="(max-width:900px) 100vw, 620px"><img src="/guide/img/abde-terrasse-1600.jpg" alt="Abdé Chan au travail sur une terrasse" width="1200" height="1600" loading="lazy" decoding="async"></picture></div>
+    </div>
+    <p class="ps rv"><b>P.S.</b> Envoie ce doc à la personne qui te parle d'IA depuis six mois sans avoir signé un seul client. <span class="aside">(tu sais très bien qui c'est.)</span></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wide">
+    <div class="row">
+      <span class="wm"><span class="a">scaling</span><span class="b">lab'</span></span>
+      <nav><a href="https://lescalinglab.com/?utm_source=guide-ia&amp;utm_medium=lead-magnet&amp;utm_content=footer" target="_blank" rel="noopener">lescalinglab.com</a><a href="https://www.instagram.com/its.abdechan/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@abdechan" target="_blank" rel="noopener">YouTube @abdechan</a><a href="https://www.youtube.com/@itsabdechan" target="_blank" rel="noopener">YouTube @itsabdechan</a></nav>
+    </div>
+    <ol>
+      <li>Baromètre France Num 2026, Direction générale des Entreprises, 9 655 entreprises. <a href="https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le" target="_blank" rel="noopener">francenum.gouv.fr</a></li>
+      <li>MIT NANDA, The GenAI Divide: State of AI in Business 2025 (grandes organisations : ~67 % de déploiement avec un partenaire externe, ~33 % en interne). <a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/" target="_blank" rel="noopener">Fortune</a></li>
+      <li>Oldroyd, McElheran, Elkington, « The Short Life of Online Sales Leads », Harvard Business Review, 2011. <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">hbr.org</a></li>
+    </ol>
+    <p style="margin-top:16px">© 2026 Abdé Chan · Scaling Lab'</p>
+  </div>
+</footer>
+
+<div class="pop" id="pop" role="tooltip"></div>
+
+<dialog class="lb" id="lb" aria-label="Capture en grand">
+  <button type="button" class="lb-x" id="lb-x">Fermer</button>
+  <figure id="lb-fig"><figcaption id="lb-cap"></figcaption></figure>
+  <div class="lb-nav"><button type="button" id="lb-prev" aria-label="Capture précédente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 10H5M9 5l-5 5 5 5"/></svg></button><span id="lb-n"></span><button type="button" id="lb-next" aria-label="Capture suivante"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div>
+</dialog>
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var NB=" ";
+var fmt=new Intl.NumberFormat("fr-FR",{maximumFractionDigits:0});
+function nb(n){return fmt.format(Math.round(n)).replace(/\s/g,NB)}
+function eur(n){return nb(n)+NB+"€"}
+function one(n){return (Math.round(n*10)/10).toString().replace(".",",")}
+function roundNice(n){if(n>=1000)return Math.round(n/100)*100;if(n>=200)return Math.round(n/50)*50;if(n>=50)return Math.round(n/5)*5;return Math.round(n)}
+function val(id){var s=$(id).value.replace(/\s/g,"").replace(",",".");if(s==="")return NaN;var v=parseFloat(s);return isFinite(v)?v:NaN}
+function seg(name){var b=$('.seg[data-q="'+name+'"] button[aria-pressed="true"]');return b?b.getAttribute("data-v"):null}
+$$(".seg").forEach(function(s){s.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;$$("button",s).forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});s.dispatchEvent(new Event("change",{bubbles:true}))})});
+$$(".inp input").forEach(function(i){i.addEventListener("blur",function(){var v=val("#"+i.id);if(isFinite(v)&&v>=1000)i.value=nb(v)})});
+
+/* lexique */
+var TERMS={
+ setter:["Setter IA","Un assistant IA (au téléphone ou par message) qui contacte le prospect, lui pose les questions du client et pose le rendez-vous."]
+};
+var pop=$("#pop"),popFor=null;
+function hidePop(){pop.classList.remove("show");popFor=null}
+document.addEventListener("click",function(e){
+  var t=e.target.closest(".term");
+  if(!t){if(!e.target.closest("#pop"))hidePop();return}
+  e.preventDefault();e.stopPropagation();
+  if(popFor===t){hidePop();return}
+  var d=TERMS[t.getAttribute("data-term")];if(!d)return;
+  pop.innerHTML="<b></b><span></span>";pop.firstChild.textContent=d[0];pop.lastChild.textContent=d[1];
+  pop.classList.add("show");
+  var r=t.getBoundingClientRect(),w=pop.offsetWidth,x=Math.min(Math.max(12,r.left+window.scrollX+r.width/2-w/2),document.documentElement.clientWidth-w-12);
+  pop.style.left=x+"px";pop.style.top=(r.bottom+window.scrollY+6)+"px";popFor=t;
+});
+window.addEventListener("resize",hidePop);
+
+/* navigation */
+var bar=$("#bar"),prog=$("#prog"),sheet=$("#sheet");
+function onScroll(){var h=document.documentElement.scrollHeight-window.innerHeight;prog.style.transform="scaleX("+(h>0?Math.min(1,window.scrollY/h):0)+")";bar.classList.toggle("show",window.scrollY>window.innerHeight*.8)}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+function openSheet(){sheet.classList.add("open");document.body.style.overflow="hidden";$("#sheetx").focus()}
+function closeSheet(){sheet.classList.remove("open");document.body.style.overflow=""}
+$$("[data-open-sheet]").forEach(function(b){b.addEventListener("click",openSheet)});
+$("#sheetx").addEventListener("click",closeSheet);
+sheet.addEventListener("click",function(e){if(e.target===sheet||e.target.closest("a"))closeSheet()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeSheet();hidePop()}});
+if("IntersectionObserver" in window){
+  var rvo=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");rvo.unobserve(en.target)}})},{rootMargin:"0px 0px -6% 0px"});
+  $$(".rv").forEach(function(el){rvo.observe(el)});
+  $$(".hl,.ci").forEach(function(el){if(!el.closest(".rv"))setTimeout(function(){el.classList.add("in")},500)});
+}else{$$(".rv,.hl,.ci").forEach(function(el){el.classList.add("in")})}
+
+/* copier */
+function copyText(txt,btn){
+  var done=function(){var o=btn.getAttribute("data-label")||btn.textContent;btn.setAttribute("data-label",o);btn.classList.add("done");btn.textContent="Copié";setTimeout(function(){btn.classList.remove("done");btn.textContent=o},1600)};
+  function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){}document.body.removeChild(ta)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,fallback)}else fallback();
+}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;e.preventDefault();e.stopPropagation();var src=$(b.getAttribute("data-copy"));if(src)copyText(src.textContent.trim(),b)});
+
+/* outil 1 : scanner */
+var W={1:30,2:25,3:15,4:20,5:10},WEAK={
+ 1:"Leurs clients ne leur rapportent pas assez. Monte en gamme dans le même métier (la rénovation haut de gamme plutôt que les petits travaux), ou change de métier.",
+ 2:"Même avec beaucoup de ventes, il ne leur restera rien pour te payer. Vise les boîtes haut de gamme du métier.",
+ 3:"Pas assez de boîtes pour revendre ton système plusieurs fois. Élargis la zone (toute la francophonie) ou prends un métier voisin.",
+ 4:"Chaque client va te demander du sur-mesure. Choisis un résultat que tu peux livrer pareil d'un client à l'autre.",
+ 5:"Tu ne connais pas encore ce métier. Appelle 10 boîtes pour comprendre leurs problèmes (plan des 30 jours, semaine 1) avant de vendre quoi que ce soit."};
+function nsVal(i){var b=$('.seg[data-ns="'+i+'"] button[aria-pressed="true"]');return b?+b.getAttribute("data-v"):null}
+function scan(){
+  var s=0,n=0,v={},weak=null,wv=9;
+  for(var i=1;i<=5;i++){v[i]=nsVal(i);if(v[i]!==null){n++;s+=W[i]*v[i]/2;var adj=v[i]+(i===5?.4:0)+(i===3?.2:0);if(adj<wv){wv=adj;weak=i}}}
+  var bar2=$("#ns-bar"),vd=$("#ns-v");
+  if(n<5){$("#ns-score").innerHTML="?<small>/100</small>";bar2.style.width=(n*20)+"%";bar2.style.background="var(--dim)";vd.textContent="";$("#ns-tip").textContent="Encore "+(5-n)+" question"+(5-n>1?"s":"")+".";$("#ns-lb").textContent=n+"/5";$("#ns-lv").textContent="Réponds aux 5 questions";return}
+  s=Math.round(s);var verdict,col,tip;
+  if(v[1]===0||v[2]===0){verdict="Éliminatoire.";col="var(--no)";tip="Panier ou marges trop faibles : peu importe le reste, ils ne pourront pas te payer. "+WEAK[v[1]===0?1:2]}
+  else if(s>=72){verdict="Fonce.";col="var(--ok)";tip="Prochaine étape : choisis le type de projet précis que tu vas leur ramener."+(v[5]===0?" Et appelle 10 boîtes du métier pour comprendre leurs problèmes : tu ne le connais pas encore.":"")}
+  else if(s>=45){verdict="Jouable, si tu vises un projet précis.";col="var(--warn)";tip=WEAK[weak]}
+  else{verdict="Change de niche. (sérieux)";col="var(--no)";tip=WEAK[weak]}
+  $("#ns-score").innerHTML=s+"<small>/100</small>";bar2.style.width=s+"%";bar2.style.background=col;vd.textContent=verdict;vd.style.color=col;$("#ns-tip").textContent=tip;
+  $("#ns-lb").textContent=s+"/100";$("#ns-lv").textContent=verdict;
+}
+$$("#t1 .seg").forEach(function(s){s.addEventListener("change",scan)});
+$$("#ns-ex button").forEach(function(b){b.addEventListener("click",function(){var p=b.getAttribute("data-p").split(",");for(var i=1;i<=5;i++){(function(i){$$('.seg[data-ns="'+i+'"] button').forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")===p[i-1]?"true":"false")})})(i)}$$("#ns-ex button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});scan()})});
+scan();
+
+/* outil 2 : offre */
+function pick(lvl,mkt,ads){
+  if(mkt==="b2b")return lvl<2?{n:"La prospection à froid qui livre des rendez-vous",w:"Presque aucun coût pour lancer, pas de budget pub à demander à un client qui ne te connaît pas. Et une fois que tu sais quel message marche, il suffit d'en envoyer plus.",p:lvl===0?"De petits frais d'installation, puis un prix par rendez-vous. Le paiement au résultat est obligatoire tant que t'as pas de résultats à montrer.":"Frais d'installation, puis un prix par rendez-vous. Dès 2 ou 3 clients satisfaits : des packs de rendez-vous payés d'avance.",s:"Choisis UN type de patron à contacter, récupère 500 contacts (avec un outil comme Apollo), écris 3 messages différents et envoie-les."}
+    :{n:"La prospection à froid, en packs payés d'avance",w:"T'as des résultats à montrer. Tu remplaces le commercial de ton client, qui ne contacte jamais assez de monde, par des messages envoyés automatiquement à ses prospects.",p:"Frais d'installation + packs payés d'avance (5 000 € pour 50 rendez-vous). Et 100 % payé au résultat dans les métiers où ton système a déjà marché.",s:"Raconte tes 3 meilleurs résultats clients sur une page chacun, et propose le pack d'abord à tes clients actuels."};
+  if(mkt==="ecom")return lvl===0?{n:"Commence ailleurs, reviens avec de la preuve",w:"L'e-commerce est la niche la plus bombardée d'offres, et l'emailing demande de vraies compétences. En débutant, un métier local qui vend cher, ou les boîtes qui vendent à d'autres entreprises, te feront signer plus vite.",p:"Paiement au résultat ou garantie, quel que soit le métier.",s:"Repasse le scanner (outil 1) sur un métier local qui vend cher, et refais ces 3 questions."}
+    :{n:"Le revenu caché pour une marque établie",w:"Tu fais de l'argent avec la liste de clients qu'elle a déjà : des emails automatiques, des relances, des offres aux anciens clients.",p:"De petits frais d'installation, puis un pourcentage du chiffre d'affaires en plus. Après 3-4 mois de résultats, l'année payée d'avance contre une remise.",s:"Calcule le revenu en plus que t'as généré pour ton meilleur client. C'est ta pub."};
+  if(lvl===0&&ads<2)return{n:"Le revenu caché : base de contacts + avis Google",w:"Pas de budget pub à demander à un client qui ne te connaît pas. Tu fais de l'argent avec ce qu'il a déjà : ses anciens contacts et ses clients contents.",p:"Garantie ou paiement au résultat : quasi obligatoire tant que t'as pas de résultats à montrer.",s:"Trouve 10 boîtes du métier que tu vises, installées depuis des années (donc avec des centaines d'anciens clients qui ne reviennent plus). Propose-leur de recontacter ces anciens clients pour elles."};
+  if(lvl===0)return{n:"L'infrastructure de croissance IA, en commençant par un essai payant",w:"Tu maîtrises les pubs, le plus dur du système. Le client ne te connaît pas encore : tu lui enlèves le risque.",p:"Essai payant de 21 jours, ou ton vrai prix qui s'enclenche après ses 2 premiers rendez-vous qualifiés.",s:"Monte la démo avec l'outil 4, puis propose l'essai à 10 boîtes du top de ta niche."};
+  if(lvl===1)return{n:"L'infrastructure de croissance IA",w:"Pubs, assistant IA qui rappelle chaque demande, messages avant le rendez-vous : c'est l'offre qui fait le plus grimper leur chiffre d'affaires."+(ads===0?" Fais-toi aider sur les pubs, c'est la partie la plus dure.":""),p:"Frais d'installation + un montant par mois, ou un prix par rendez-vous. Ton chiffre exact : outil 3.",s:"Écris le type de projet précis que tu ramènes, puis ta phrase d'offre juste en dessous."};
+  return{n:"Le système complet, puis les vidéos du patron en plus",w:"T'as des résultats à montrer. Tu gardes tes clients plus longtemps avec les vidéos du dirigeant, et tu montes tes prix.",p:"Packs payés d'avance, année payée d'avance contre 10 à 20 % de remise, 100 % au résultat là où ton système a déjà marché.",s:"Double ton prix sur tes 3 prochains prospects."};
+}
+function offerSel(){var r=pick(+seg("lvl"),seg("mkt"),+seg("ads"));$("#os-name").textContent=r.n;$("#os-why").textContent=r.w;$("#os-pay").textContent=r.p;$("#os-step").textContent=r.s}
+$$('#t2 .seg[data-q="lvl"],#t2 .seg[data-q="mkt"],#t2 .seg[data-q="ads"]').forEach(function(s){s.addEventListener("change",offerSel)});
+offerSel();
+var OF=[
+ ["Rénovation","entreprises de rénovation haut de gamme","recevoir 15 demandes de chantiers qualifiées par mois","passer leurs soirées à rappeler des curieux"],
+ ["Solaire","installateurs de panneaux solaires","avoir 30 visites techniques qualifiées par mois dans leur agenda","décrocher eux-mêmes le téléphone"],
+ ["Immobilier","agents immobiliers","décrocher 10 rendez-vous d'estimation avec des vendeurs par mois","faire du porte-à-porte"],
+ ["Cliniques","cliniques esthétiques","remplir 40 consultations par mois sur leurs soins les plus chers","embaucher une secrétaire de plus"],
+ ["Électriciens","électriciens établis","signer 4 projets de bornes de recharge par mois","perdre leurs journées sur des dépannages à 300 €"],
+ ["Rachat d'entreprises","cabinets qui rachètent des entreprises","obtenir 8 rendez-vous par mois avec des dirigeants prêts à vendre leur entreprise","dépenser un euro en publicité"]
+];
+var MEC={perf:"Ils ne paient qu'au résultat.",gar:"Si on n'y est pas dans les délais, je continue sans facturer mon travail jusqu'à ce qu'on y soit.",intro:"Ils commencent par un essai payant de 21 jours, puis passent au vrai prix."};
+OF.forEach(function(o){var b=document.createElement("button");b.type="button";b.textContent=o[0];b.addEventListener("click",function(){$$("#of-ex button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});$("#of-who").value=o[1];$("#of-res").value=o[2];$("#of-wo").value=o[3];offer()});$("#of-ex").appendChild(b)});
+function clean(s){return s.trim().replace(/[.\s]+$/,"")}
+function offer(){
+  var who=clean($("#of-who").value),res=clean($("#of-res").value),wo=clean($("#of-wo").value),t=seg("time"),m=seg("mec");
+  $("#of-out").textContent="J'aide "+(who?"les "+who:"[qui]")+" à "+(res||"[résultat chiffré]")+", "+t+(wo?", sans "+wo:"")+". "+MEC[m];
+  var all=[who,res,wo].join(" ");
+  var chk=[[/\d/.test(res),"Un résultat chiffré","Mets un chiffre dans le résultat : « 15 demandes », « 30 rendez-vous »."],
+    [!/\b(IA|I\.A|intelligence artificielle|automatisation|chatbot|agent|n8n|make|workflow|GPT|Claude)\b/i.test(all),"Zéro mot de geek","Retire le jargon (IA, agent, automatisation) : il n'achète pas ça."],
+    [wo.length>2,"Ce qu'il ne veut plus faire","Ajoute ce qu'il déteste faire aujourd'hui."]];
+  var ul=$("#of-checks");ul.innerHTML="";
+  chk.forEach(function(c){var li=document.createElement("li");li.className=c[0]?"ok":"ko";li.textContent=c[0]?c[1]:c[2];ul.appendChild(li)});
+}
+$$("#of-who,#of-res,#of-wo").forEach(function(el){el.addEventListener("input",offer)});
+$$('#t2 .seg[data-q="time"],#t2 .seg[data-q="mec"]').forEach(function(s){s.addEventListener("change",offer)});
+$("#of-ex button").click();
+
+/* outil 3 : prix */
+function price(){
+  var cart=val("#pr-cart"),rdv=val("#pr-rdv"),mg=val("#pr-margin")/100,sh=val("#pr-show")/100,cl=val("#pr-close")/100,roi=+seg("roi")||5,w=$("#pr-warn");
+  if(!(cart>0)||!(rdv>0)||!(mg>0)||!(sh>0)||!(cl>0)){$("#pr-ret").textContent="?";$("#pr-sub").textContent="Remplis le montant moyen d'une vente de ton client et les rendez-vous que tu lui promets par mois.";$("#pr-per").textContent="?";$("#pr-pack").textContent="?";$("#pr-pitch").textContent="";$("#pr-lb").textContent="?";w.hidden=true;return}
+  mg=Math.min(mg,1);sh=Math.min(sh,1);cl=Math.min(cl,1);
+  var held=rdv*sh,clients=held*cl,ca=clients*cart,gain=ca*mg,ret=roundNice(gain/roi),per=roundNice(gain/held/roi);
+  $("#pr-ret").innerHTML=eur(ret)+"<small>/mois</small>";
+  $("#pr-sub").innerHTML="Ton système lui rapporte environ <strong>"+eur(roundNice(gain))+"</strong> de bénéfice par mois, sans compter ce qu'il dépense en pub ("+one(clients)+" ventes en plus).";
+  $("#pr-per").textContent=eur(per);$("#pr-pack").textContent=eur(per*50);$("#pr-lb").textContent=eur(ret);
+  $("#pr-pitch").textContent="« Avec vos chiffres, chaque mois sans ce système vous coûte environ "+eur(roundNice(gain))+" de marge. Je vous demande "+eur(ret)+" par mois. Pour chaque euro que vous me donnez, vous en récupérez "+roi+". »";
+  if(ret<500){w.hidden=false;w.textContent="Moins de 500 € par mois pour toi : son panier ou ses marges sont trop faibles. Retourne au chapitre 02."}
+  else if(clients<1){w.hidden=false;w.textContent="Moins d'un client par mois pour lui : dur à prouver vite. Pose plus de rendez-vous, ou facture au rendez-vous."}
+  else w.hidden=true;
+}
+$$("#t3 input").forEach(function(el){el.addEventListener("input",price)});
+$('#t3 .seg[data-q="roi"]').addEventListener("change",price);price();
+
+/* outil 4 : prompts */
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function mk(s){return "<mark>"+esc(s)+"</mark>"}
+var PT=[["1","Le cerveau du projet"],["2","Le rappel en moins d'une minute"],["3","La prévente"],["4","Le tableau de bord du client"]];
+var box=$("#pp-list");
+PT.forEach(function(p,i){var d=document.createElement("details");d.className="prompt";d.innerHTML='<summary><span><small>Prompt '+p[0]+'</small><b>'+p[1]+'</b></span><button class="copy" type="button" data-copy="#pp-'+i+'">Copier</button></summary><pre id="pp-'+i+'"></pre>';box.appendChild(d)});
+function prompts(){
+  var n=$("#pp-niche").value.trim()||"[ton client]",r=$("#pp-res").value.trim()||"[le résultat promis]",crm=$("#pp-crm").value,ch=$("#pp-chan").value,
+      q=$("#pp-q").value.split("/").map(function(x){return x.trim()}).filter(Boolean),o=$("#pp-obj").value.split("/").map(function(x){return x.trim()}).filter(Boolean);
+  var P=[
+   "Tu vas m'aider à construire l'infrastructure de croissance d'un client : "+mk(n)+".\n\nCommence par créer un fichier CLAUDE.md à la racine du projet qui résume :\n1. Le client et son métier : "+mk(n)+".\n2. Le résultat promis : "+mk(r)+".\n3. Le parcours d'un prospect : formulaire, premier contact en moins de 60 secondes, qualification, rendez-vous dans son agenda, prévente, appel.\n4. Les outils : "+mk(crm)+" comme CRM, "+mk(ch)+" pour le premier contact.\n5. Les règles : aucune clé API en clair dans le code (fichier .env), le prospect sait qu'il échange avec un assistant IA, et rien n'est fini tant que ce n'est pas testé.\n\nAvant d'écrire la moindre ligne de code, pose-moi les questions qui te manquent.",
+   "Construis le flux de premier contact.\n\nÀ chaque nouveau prospect (formulaire Meta Lead Ads ou formulaire du site) :\n1. Enregistre-le dans "+mk(crm)+".\n2. Envoie-lui un premier message par "+mk(ch)+" en moins de 60 secondes, en précisant qu'il échange avec l'assistant IA de l'entreprise.\n3. Qualifie-le avec ces questions, une par une, en attendant chaque réponse :\n"+q.map(function(x){return "   - "+mk(x)}).join("\n")+"\n4. S'il est qualifié, propose 3 créneaux libres de l'agenda du client et réserve celui qu'il choisit.\n5. Sinon, ajoute l'étiquette « non qualifié » et préviens le client.\n6. S'il ne répond pas, relance à +2 h, +24 h et +72 h, puis arrête.\n\nÉcris des tests avec 5 faux prospects (un qualifié, un non qualifié, un qui ne répond pas, un qui pose une question hors sujet, un qui veut annuler) et montre-moi chaque conversation.",
+   "Entre la réservation et le rendez-vous, crée une séquence de prévente :\n1. Tout de suite : confirmation, avec ce qu'il va se passer pendant l'appel et ce qu'il doit préparer.\n2. La veille : un rappel avec une étude de cas d'un client satisfait.\n3. 2 h avant : un dernier rappel avec le lien ou l'adresse.\n4. Entre les deux : une réponse courte à chacune de ces objections :\n"+o.map(function(x){return "   - "+mk(x)}).join("\n")+"\n\nArrête la séquence si le prospect annule ou reprogramme, et repropose des créneaux. Mesure le taux de présence.",
+   "Crée une page de reporting que le client consulte chaque semaine sur son téléphone :\n- prospects entrés\n- délai moyen avant le premier contact\n- rendez-vous posés\n- rendez-vous honorés\n- clients signés\n- chiffre d'affaires estimé\n- où on en est par rapport à l'objectif : "+mk(r)+"\n\nElle doit se comprendre en 10 secondes. Ajoute une ligne en haut : ce qui a le mieux marché cette semaine."
+  ];
+  P.forEach(function(t,i){var pre=$("#pp-"+i);if(pre.innerHTML!==t)pre.innerHTML=t});
+}
+$$("#pp-niche,#pp-res,#pp-q,#pp-obj").forEach(function(el){el.addEventListener("input",prompts)});
+$$("#pp-crm,#pp-chan").forEach(function(el){el.addEventListener("change",prompts)});
+prompts();
+$("#pp-all").addEventListener("click",function(){var t=PT.map(function(p,i){return "PROMPT "+p[0]+" : "+p[1]+"\n\n"+$("#pp-"+i).textContent}).join("\n\n----------\n\n");copyText(t,$("#pp-all"))});
+
+/* outil 5 : volume */
+function vol(){
+  var goal=val("#vo-goal"),pr=val("#vo-price"),cl=val("#vo-close")/100,sh=val("#vo-show")/100,abr=val("#vo-abr")/100,mo=+seg("months")||2,f=$("#vo-funnel");
+  if(!(goal>0)||!(pr>0)||!(cl>0)||!(sh>0)||!(abr>0)){$("#vo-day").innerHTML="?";f.innerHTML="";$("#vo-sent").textContent="Remplis ce que tu veux gagner et ce que te paie un client.";$("#vo-lb").textContent="?";return}
+  cl=Math.min(cl,1);sh=Math.min(sh,1);abr=Math.min(abr,1);
+  var clients=Math.ceil(goal/pr),calls=Math.ceil(clients/cl),books=Math.ceil(calls/sh),msgs=Math.ceil(books/abr),perDay=Math.ceil(msgs/(22*mo));
+  $("#vo-day").innerHTML=nb(perDay)+"<small>nouveaux patrons</small>";$("#vo-lb").textContent=nb(perDay);
+  var rows=[["Patrons contactés",msgs],["Rendez-vous pris",books],["Rendez-vous qui ont lieu",calls],["Clients signés",clients]];f.innerHTML="";
+  rows.forEach(function(r){var w=Math.max(6,Math.sqrt(r[1]/msgs)*100),d=document.createElement("div");d.className="vf";d.innerHTML='<div class="b"><i style="width:'+w+'%"></i><span>'+r[0]+'</span></div><b>'+nb(r[1])+'</b>';f.appendChild(d)});
+  $("#vo-sent").innerHTML="Pour <strong>"+eur(goal)+" par mois</strong>, il te faut <strong>"+clients+" client"+(clients>1?"s":"")+"</strong>. Donc "+calls+" rendez-vous qui ont lieu, "+books+" rendez-vous pris et "+nb(msgs)+" patrons contactés en "+mo+" mois. Soit "+perDay+(perDay>1?" nouveaux":" nouveau")+" par jour, sans compter les relances. "+(perDay<=60?"Avec ton contenu et tes appels de vente, compte 2 à 3 heures de deep work par jour, minimum.":"C'est beaucoup : améliore ton taux de réponse avant de monter le volume (notes vocales, messages plus personnalisés).");
+}
+$$("#t5 input").forEach(function(el){el.addEventListener("input",vol)});
+$('#t5 .seg[data-q="months"]').addEventListener("change",vol);vol();
+
+/* outil 6 : plan */
+var KEY="scalinglab-plan-30j-v2",state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){state={}}
+var boxes=$$("#plan input[type=checkbox]");
+function planPaint(){var n=boxes.filter(function(b){return b.checked}).length,p=Math.round(n/boxes.length*100);$("#plan-bar").style.width=p+"%";$("#plan-pct").textContent=p+NB+"%"}
+boxes.forEach(function(b){b.checked=!!state[b.getAttribute("data-k")];b.addEventListener("change",function(){state[b.getAttribute("data-k")]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}planPaint()})});
+$("#plan-reset").addEventListener("click",function(){if(!window.confirm("Tout décocher ?"))return;boxes.forEach(function(b){b.checked=false});state={};try{localStorage.removeItem(KEY)}catch(e){}planPaint()});
+planPaint();
+})();
+
+(function(){
+  var lb=document.getElementById("lb");if(!lb)return;
+  var img=null,fig=document.getElementById("lb-fig"),cap=document.getElementById("lb-cap"),num=document.getElementById("lb-n"),list=[],i=0,opener=null;
+  function show(k){i=(k+list.length)%list.length;var c=list[i];if(!img){img=document.createElement("img");img.id="lb-img";fig.insertBefore(img,cap)}img.src=c.getAttribute("data-full");img.alt=c.querySelector("img").alt;
+    cap.textContent="";var b=document.createElement("b");b.textContent=c.getAttribute("data-who");cap.appendChild(b);cap.appendChild(document.createTextNode(" : "+c.getAttribute("data-cap")));
+    num.textContent=(i+1)+" / "+list.length;document.getElementById("lb-prev").hidden=document.getElementById("lb-next").hidden=list.length<2}
+  [].forEach.call(document.querySelectorAll(".st"),function(c){c.addEventListener("click",function(){
+    var g=c.getAttribute("data-g");list=[].slice.call(document.querySelectorAll('.st[data-g="'+g+'"]'));opener=c;show(list.indexOf(c));
+    if(lb.showModal)lb.showModal();else lb.setAttribute("open","");document.getElementById("lb-x").focus()})});
+  function close(){if(lb.close)lb.close();else lb.removeAttribute("open")}
+  lb.addEventListener("close",function(){if(opener)opener.focus()});
+  document.getElementById("lb-x").addEventListener("click",close);
+  document.getElementById("lb-prev").addEventListener("click",function(){show(i-1)});
+  document.getElementById("lb-next").addEventListener("click",function(){show(i+1)});
+  lb.addEventListener("click",function(e){if(e.target===lb)close()});
+  lb.addEventListener("keydown",function(e){if(e.key==="ArrowRight")show(i+1);if(e.key==="ArrowLeft")show(i-1)});
+  var x0=null;lb.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+  lb.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(i+(dx<0?1:-1));x0=null});
+})();
+
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* titres : mot par mot */
+  function split(h){var i=0;[].slice.call(h.childNodes).forEach(function(n){
+    if(n.nodeType===3){var f=document.createDocumentFragment();n.nodeValue.split(/( +)/).forEach(function(p){if(!p)return;
+      if(/^ +$/.test(p)){f.appendChild(document.createTextNode(p));return}
+      var w=document.createElement("span");w.className="w";w.style.transitionDelay=(i++*45)+"ms";w.textContent=p;f.appendChild(w)});h.replaceChild(f,n)}
+    else if(n.nodeType===1){var w=document.createElement("span");w.className="w";w.style.transitionDelay=(i++*45)+"ms";if(n.classList&&n.classList.contains("nw"))w.style.display="block";h.replaceChild(w,n);w.appendChild(n)}})}
+  if(!reduce){[].forEach.call(document.querySelectorAll(".ch-head h2,.cover h1"),split);
+    var cv=document.querySelector(".cover");if(cv)requestAnimationFrame(function(){setTimeout(function(){cv.classList.add("go")},80)});
+    [].forEach.call(document.querySelectorAll(".wall .st"),function(c,k){c.style.transitionDelay=(k*45)+"ms"})}
+  /* chiffres qui défilent */
+  function count(el){var texts=[];(function walk(n){[].forEach.call(n.childNodes,function(c){if(c.nodeType===3)texts.push(c);else walk(c)})})(el);
+    texts.forEach(function(t){var orig=t.nodeValue,re=/\d{1,3}(?:[\u00a0\u202f ]\d{3})+|\d+/g;if(!re.test(orig))return;
+      var t0=null;function step(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/1100),e=1-Math.pow(1-p,3);
+        t.nodeValue=orig.replace(re,function(m){var v=parseInt(m.replace(/\D/g,""),10);return String(Math.round(v*e)).replace(/\B(?=(\d{3})+(?!\d))/g,"\u00a0")});
+        if(p<1)requestAnimationFrame(step);else t.nodeValue=orig}requestAnimationFrame(step)})}
+  if(!reduce&&"IntersectionObserver" in window){var co=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){count(en.target);co.unobserve(en.target)}})},{threshold:.6});
+    [].forEach.call(document.querySelectorAll(".wf b,.fn b,.bars b"),function(el){co.observe(el)})}
+  /* chapitre en cours dans la barre */
+  var bc=document.getElementById("bar-chap");
+  if(bc&&"IntersectionObserver" in window){var so=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;
+      var sec=en.target,m=/^c(\d)$/.exec(sec.id),name=sec.getAttribute("data-chap");bc.textContent="";
+      if(m){var b=document.createElement("b");b.textContent="0"+m[1]+" ";bc.appendChild(b)}bc.appendChild(document.createTextNode(name));bc.classList.add("on")})},{rootMargin:"-45% 0px -50% 0px"});
+    [].forEach.call(document.querySelectorAll("section.ch[data-chap]"),function(x){so.observe(x)});
+    var top=document.getElementById("top");if(top)new IntersectionObserver(function(es){if(es[0].isIntersecting)bc.classList.remove("on")},{rootMargin:"-45% 0px -50% 0px"}).observe(top)}
+})();
+</script>
+</body>
+</html>

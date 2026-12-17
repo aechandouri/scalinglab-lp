@@ -1,143 +1,68 @@
 ---
-title: Comment garantir des résultats clients agence IA | Scaling Lab'
-description: Comment proposer une garantie résultat crédible en agence IA — structure, conditions, communication. Par Abdé Chan (Scaling Lab').
-url: https://lescalinglab.com/
-source: index.html
+title: Garantir des résultats clients en agence IA | Scaling Lab'
+description: Écrire une garantie que tu peux tenir : un seul résultat à compter, un nombre réaliste, ce que le client doit faire, et la suite si ça coince.
+url: https://lescalinglab.com/agences/comment-garantir-resultats-clients-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment garantir des résultats à ses clients en agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment garantir des résultats à tes clients en agence IA
 
-# Comment garantir des résultats à ses clients en agence IA
+Une garantie dit au patron ce que tu fais si l’objectif n’est pas atteint. Celle que je conseille : tu continues sans facturer ton travail jusqu’à ce que vous y soyez.
 
-La garantie résultat n'est pas un risque — c'est un avantage concurrentiel. Une agence qui garantit ses résultats ferme 2 à 3 fois plus que ses concurrents qui ne garantissent rien.
+Le patron est intéressé, mais il a déjà payé une agence pour rien et il hésite.
 
-×2–3
+- Tu promets « des résultats » sans dire lesquels.
+- Tu as peur de garantir, parce que tu ne sais pas encore ce que tu vas livrer.
+- Ta garantie ne dit rien de ce que le client doit faire de son côté.
+- Rien n’est écrit, et chacun se souvient d’autre chose.
 
-taux de closing avec garantie vs sans
+## Écrire une garantie que tu peux tenir
 
-30 jours
+1. ### Choisis un seul résultat à garantir
 
-délai standard pour le first win
+   Prends quelque chose que tu maîtrises et que tout le monde peut compter, comme des demandes de devis ou des rendez-vous tenus. Évite le chiffre d’affaires, qui dépend de la façon dont ton client vend. Écris aussi ce qui compte comme une demande valable, par exemple un propriétaire dans sa zone.
+2. ### Fixe un nombre réaliste
 
-100%
+   Pars de ce que le client fait aujourd’hui, de son budget et de ce que tu as déjà obtenu ailleurs. Si tu n’as encore rien livré, commence petit ou fais-toi payer au rendez-vous. Avec un nombre trop ambitieux, tu risques de travailler sans être payé pendant des mois.
+3. ### Écris ce que le client doit faire
 
-des élèves ont une garantie résultat
+   Maintenir son budget publicitaire, donner ses accès, rappeler vite les gens, honorer les rendez-vous. Dis-le calmement pendant l’appel : « Je garantis ma partie, voici la vôtre. » Si un patron refuse ces conditions, mieux vaut le savoir avant de signer.
+4. ### Promets ton travail, évite le remboursement
 
-Le problème réel
+   « Si on n’y est pas à la date prévue, je continue sans facturer mon travail jusqu’à ce qu’on y soit. » Le budget publicitaire reste à la charge du client. Un « satisfait ou remboursé » attire surtout des gens qui signent en pensant déjà à la sortie.
+5. ### Prépare le cas où ça coince
 
-Le prospect hésite. Il a peur d'investir sans certitude de retour sur investissement.
+   Regarde les chiffres chaque semaine, sans attendre la date limite. Si tu es en retard, appelle le client, montre où ça bloque et ce que tu changes. Prévenu tôt, il reste souvent. S’il découvre le problème tout seul, il ne te croira plus.
 
-- ✕
-  Tu n'as pas de garantie — et le prospect perçoit ça comme un manque de confiance dans ton produit
-- ✕
-  Tu as peur de promettre des résultats parce que tu n'as pas encore assez confiance dans ta livraison
-- ✕
-  Tu ne sais pas comment structurer une garantie qui te protège sans te ruiner
-- ✕
-  Tu penses que la garantie va te coûter de l'argent — mais sans elle, tu perds la vente
+## En vidéo
 
-La méthode
+[Comment j’ai fait baisser le coût de mes rendez-vous](https://www.youtube.com/watch?v=Hku7EG3K10k)[Comment je vends avec la psychologie](https://www.youtube.com/watch?v=xoYe4gqNIU4)
 
-## Structurer une garantie résultat sans risque
+## Questions
 
-1
+Quelle garantie proposer quand on débute ?
 
-Définir l'indicateur garanti
+Le paiement par rendez-vous est la plus simple : pas de rendez-vous, pas de facture. Sinon, garantis un nombre modeste de demandes et continue sans facturer ton travail si tu n’y es pas. N’annonce jamais un revenu au client, tu ne contrôles ni ses devis, ni ses prix.
 
-Pas « les résultats » en général — une métrique spécifique et mesurable : « 15 leads qualifiés dans les 30 premiers jours ou on travaille gratuitement jusqu'à atteindre cet objectif ».
+Une garantie peut-elle me coûter cher ?
 
-2
+Oui, si le nombre est trop haut ou si le client ne fait pas sa part. Choisis un seul résultat, écris les conditions et vérifie chaque semaine où tu en es. Limite aussi le nombre de clients sous garantie en même temps, au moins au début.
 
-Conditionner la garantie à l'exécution client
+Quand en parler pendant le rendez-vous ?
 
-La garantie n'est activable que si le client a respecté les conditions : budget Ads minimum maintenu, réponse aux leads sous 30 minutes, suivi des protocoles d'appel. Ça protège l'agence et responsabilise le client.
+Au moment du prix, après avoir compris le problème et présenté ton système. Si tu ouvres avec, le patron se demande ce que tu caches. Une phrase suffit, puis tu réponds à ses questions sur les conditions.
 
-3
+Faut-il l’écrire dans le contrat ?
 
-La garantie comme argument de closing
+Toujours : le résultat compté, la date, les obligations de chacun et la suite si l’objectif n’est pas atteint. Fais relire le contrat par un avocat avant de le réutiliser. Une garantie donnée à l’oral, chacun la raconte à sa façon (surtout le jour où ça va mal).
 
-Présenter la garantie en fin de présentation, après que le ROI a été exposé. Elle lève la dernière objection (le risque) et transforme l'hésitation en décision.
+Le Scaling Lab’ a-t-il une garantie ?
 
-4
+Oui, sur le même principe. Si tu appliques le plan et que l’objectif fixé ensemble n’est pas atteint, je continue à t’accompagner gratuitement. Les conditions sont dans le contrat, lis-les avant de signer. Ton travail et ton marché comptent aussi.
 
-Le plan de récupération si les résultats ne viennent pas
+## Le faire avec moi
 
-Un protocole de diagnostic en 48h, des ajustements identifiés, un plan d'action partagé avec le client. La garantie active montre que tu es engagé — pas que tu as échoué.
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — Comment j'ai divisé par 3 mon coût par appel : de 153€ à 49€/appel qualifié
-
-« de confiance et pour trigger différents billets psychologiques chez eux. L'exemple typique, ça va être typiquement d'avoir du contenu qui va se décliner en format long et format court. Donc YouTube pour du format long et Instagram, donc Reels, TikTok, LinkedIn, donc à travers des posts textuels ou des posts vidéos pour du format cours. Donc ça ça »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=Hku7EG3K10k)
-
-[▶ YouTube
-
-Abdé Chan — comment je vends (sans effort) avec la dark psychology.
-
-« nt l'appel. Aujourd'hui, je vais te montrer sep levier psychologique que beaucoup de ces vendeurs agressifs un peu à l'américaine utilisent. Sauf que nous, on va les utiliser avec une approche B2B beaucoup plus proprement et sans manipuler notre prospect. Mais surtout, on va faire ça sans être relou, sans supplier le client de bien vouloir travaill »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=xoYe4gqNIU4)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment générer du trafic qualifié pour une agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-generer-trafic-agence-ia/)
-[Comment gérer l'objection prix et ne plus baisser ses tarifs
-
-Lire le guide →](https://lescalinglab.com/agences/comment-gerer-objection-prix-agence-ia/)
-[Comment livrer ses clients avec une agence IA — sans te n…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-livrer-clients-agence-ia/)
-[Comment négocier et structurer ses contrats pour une agen…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-negocier-contrats-agence-ia/)
-[Comment passer de SMMA à agence IA sans perdre ses revenus
-
-Lire le guide →](https://lescalinglab.com/agences/comment-passer-smma-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quel type de garantie proposer en agence IA ?
-
-La plus efficace : garantie de résultat conditionnel. « 15 RDV en 30 jours, ou on continue gratuitement jusqu'à les obtenir. » Elle prouve ta confiance, responsabilise le client, et est activable uniquement si les conditions sont respectées.
-
-La garantie ne risque-t-elle pas de me coûter cher ?
-
-Moins de 5% des clients activent la garantie avec un système bien construit. Et quand ils l'activent, c'est une opportunité d'optimisation, pas une perte. Un client récupéré grâce à la garantie est un client qui témoigne.
-
-Comment communiquer la garantie en appel de vente ?
-
-Après la présentation de l'offre et du ROI. Jamais en ouverture. « Et pour vous retirer tout risque... » — le prospect qui hésite encore signe à ce moment-là dans 70% des cas.
-
-Faut-il mettre la garantie par écrit dans le contrat ?
-
-Oui. Les conditions de déclenchement, les métriques mesurées, le délai, et les obligations des deux parties doivent être contractualisés. Ça protège l'agence autant que le client.
-
-Comment le programme Scaling Lab' gère-t-il sa propre garantie ?
-
-La garantie résultat du Scaling Lab' est présentée sur appel après validation du profil candidat — elle n'est pas publiée publiquement. Ce modèle de garantie sélective est enseigné comme une des tactiques de closing du programme.
+[Postuler](https://lescalinglab.com/#apply)

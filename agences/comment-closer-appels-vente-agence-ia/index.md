@@ -1,149 +1,67 @@
 ---
-title: Comment closer ses appels de vente agence IA | Scaling Lab'
-description: Script et méthode pour closer 30 à 40% de ses appels de vente en agence IA — les 7 leviers psychologiques. Par Abdé Chan.
-url: https://lescalinglab.com/
-source: index.html
+title: Closer ses appels de vente en agence IA | Scaling Lab'
+description: Le déroulé d'un rendez-vous de vente pour une agence IA : les questions à poser, le moment du prix, et quoi faire avant de raccrocher.
+url: https://lescalinglab.com/agences/comment-closer-appels-vente-agence-ia/
 ---
 
-[Scaling Lab'](https://lescalinglab.com/)
-›
-[Agences IA](https://lescalinglab.com/agences/)
-›
-Comment closer en appel de vente pour une agence IA
+[Accueil](https://lescalinglab.com/) / [Articles](https://lescalinglab.com/agences/)
 
-Méthode Scaling Lab'
+# Comment closer tes appels de vente en agence IA
 
-# Comment closer en appel de vente pour une agence IA
+Closer, c’est faire signer un client à la fin d’un rendez-vous. Ça se joue surtout dans les questions que tu poses avant de parler de ton offre.
 
-La vente n'est pas un talent inné. C'est un script qu'on maîtrise. Les meilleurs closeurs d'agences IA suivent un processus reproductible, pas une improvisation.
+Tes rendez-vous finissent par « je vais y réfléchir », et tu ne sais pas à quel moment tu as perdu la personne.
 
-30–40%
+- Tu présentes ton offre avant d’avoir compris son problème.
+- Tu parles d’IA et d’outils alors qu’elle te parle de son planning.
+- Elle n’a jamais dit à voix haute ce que son problème lui coûte.
+- Tu raccroches sans date pour la suite.
 
-taux de closing garanti par la méthode
+## Le déroulé d’un rendez-vous de vente
 
-51 min
+1. ### Pose le cadre
 
-durée d'appel idéale selon Abdé Chan
+   Vérifie que le moment convient, puis annonce le programme : d’abord tes questions, ensuite la façon dont tu peux aider si ça a du sens, et vous décidez de la suite ensemble. Le patron sait où il va, et tu gardes le fil quand la discussion part ailleurs.
+2. ### Fais-le parler de sa situation
 
-7 leviers
+   Commence par « Qu’est-ce qui vous a poussé à prendre ce rendez-vous ? ». Demande depuis quand ça dure, ce qu’il a déjà essayé, combien de demandes il reçoit et combien il en perd. Note ses mots exacts, tu vas les réutiliser. À ce stade, ne propose rien.
+3. ### Chiffrez l’écart ensemble
 
-psychologiques du script de vente
+   Demande-lui où il en est et où il veut être, puis ce que ça lui coûte de ne rien changer. Laisse-le donner les chiffres et faire le calcul. Un montant qu’il a trouvé lui-même pèse plus que n’importe quelle statistique sortie de ta présentation.
+4. ### Présente seulement ce qui règle son problème
 
-Le problème réel
+   Reprends ses mots : « Vous m’avez dit que les demandes du soir restent sans réponse. Voilà ce qui se passe avec le système. » Explique-le en quelques étapes simples et demande après chacune si c’est clair. Les doutes sortent maintenant, avant le prix.
+5. ### Donne ton prix, puis tais-toi
 
-Tu as des appels. Ils se terminent par « je vais y réfléchir ». Tu ne sais pas pourquoi ils ne signent pas.
+   Annonce le montant en une phrase, avec la garantie si tu en as une, et attends sa réponse. Le silence est gênant les premières fois. Si tu le remplis, tu te mets à justifier ton prix alors que personne ne l’a contesté.
+6. ### Fixe la suite avant de raccrocher
 
-- ✕
-  Tu présentes ton offre trop tôt — avant d'avoir compris le problème réel du prospect
-- ✕
-  Tu ne quantifies pas le coût du statu quo — le prospect ne ressent pas l'urgence
-- ✕
-  Tu réponds aux objections au lieu de les prévenir dans la structure de l'appel
-- ✕
-  Tu te tais quand il faut continuer et tu continues quand il faut se taire
+   S’il dit oui, envoie le contrat et la facture pendant qu’il est encore en ligne. S’il doit en parler à quelqu’un, fixez tout de suite un deuxième appel avec cette personne. S’il dit non, demande-lui pourquoi et note sa réponse pour les prochains rendez-vous.
 
-La méthode
+## En vidéo
 
-## Le framework de closing en 5 phases
+[Comment je vends avec la psychologie](https://www.youtube.com/watch?v=xoYe4gqNIU4)[Mon script d’appel de vente, étape par étape](https://www.youtube.com/watch?v=FlDcrqK9Ylg)
 
-1
+## Questions
 
-Phase 1 : Rapport et cadrage (5 min)
+Quel taux de signature est normal ?
 
-Poser le contexte de l'appel, confirmer les attentes, créer de la sécurité psychologique. Les 5 premières minutes déterminent 80% du résultat.
+Avec des gens qui ne te connaissaient pas, 15 % des rendez-vous signés est un minimum et 30 % est très bon. Si quelqu’un t’annonce beaucoup plus, demande-lui d’où viennent ses rendez-vous (souvent de ses potes et de ses anciens clients).
 
-2
+Faut-il envoyer une proposition après l’appel ?
 
-Phase 2 : Diagnostic profond (15 min)
+Un document envoyé seul finit souvent au fond d’une boîte mail. Fais ton offre pendant l’appel, réponds aux questions en direct, puis envoie un résumé écrit avec le contrat. Si le patron veut lire à tête reposée, fixez ensemble le moment où vous en reparlez.
 
-10 à 15 questions ouvertes sur la situation actuelle, les objectifs, les obstacles, les coûts de l'inaction. Laisse le prospect verbaliser sa douleur.
+Que répondre à « je dois en parler à mon associé » ?
 
-3
+Prends-le au sérieux, c’est souvent vrai. Demande-lui ce qu’il en pense, lui, et ce que l’associé va vouloir savoir. Puis propose un appel à trois dans la semaine. La prochaine fois, demande dès la réservation qui d’autre participe à la décision.
 
-Phase 3 : Présentation axée résultat (10 min)
+Faut-il apprendre un script par cœur ?
 
-Adapte la présentation de l'offre aux points de douleur identifiés. Pas un pitch générique — une solution au problème exact qu'il vient d'expliquer.
+Apprends l’ordre des étapes et quelques questions, puis écoute ce qu’on te répond. Enregistre tes rendez-vous avec l’accord de la personne et réécoute-les. Cherche le moment où elle a décroché, et corrige ce passage avant le rendez-vous suivant.
 
-4
+## Le faire avec moi
 
-Phase 4 : Traitement des objections (5 min)
+J’ai ma propre agence IA aux États-Unis et j’aide des francophones à monter la leur, en 1-1, pendant 6 mois.
 
-Les 4 objections universelles : prix, timing, confiance, décision. Anticipe-les dans la présentation pour ne pas les affronter en fin d'appel.
-
-5
-
-Phase 5 : Closing et next step clair (5 min)
-
-Ne termine jamais un appel sans une prochaine étape définie. Contrat signé, ou date de relance fixée, ou raison claire de l'abandon.
-
-Ce qu'Abdé Chan dit sur le sujet
-
-[▶ YouTube
-
-Abdé Chan — comment je vends (sans effort) avec la dark psychology.
-
-« nt l'appel. Aujourd'hui, je vais te montrer sep levier psychologique que beaucoup de ces vendeurs agressifs un peu à l'américaine utilisent. Sauf que nous, on va les utiliser avec une approche B2B beaucoup plus proprement et sans manipuler notre prospect. Mais surtout, on va faire ça sans être relou, sans supplier le client de bien vouloir travaill »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=xoYe4gqNIU4)
-
-[▶ YouTube
-
-Abdé Chan — 51 min pour closer TOUS tes appels de vente (copie mon script)
-
-« s cette vidéo je vais te montrer comme d'habitude sans aucun bullshit sans rien retenir toutes les étapes par lesquelles je passe dans un appel de vente dans un rendez-vous que je book pour mon agence pour pouvoir closer de manière quasiment garantie donc c'est le process que j'utilise encore aujourd'hui pour mon agence avec laquelle on fait de 8 à »
-
-Voir la vidéo complète →](https://www.youtube.com/watch?v=FlDcrqK9Ylg)
-
----
-
-Niches recommandées
-
-## Continue avec ces guides
-
-[Comment construire sa crédibilité en agence IA sans expér…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-construire-credibilite-agence-ia/)
-[Comment créer du contenu B2B qui génère des inbounds pour…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-contenu-b2b-agence-ia/)
-[Comment créer une landing page qui convertit pour une age…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-landing-page-agence-ia/)
-[Comment créer une offre irrésistible pour ton agence IA
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-offre-agence-ia/)
-[Comment créer une VSL qui génère 35-50 appels/mois pour t…
-
-Lire le guide →](https://lescalinglab.com/agences/comment-creer-vsl-agence-ia/)
-
-Scaling Lab' — Coaching 1-1
-
-## Tu veux appliquer cette méthode avec Abdé Chan ?
-
-6 mois de coaching 1-1 · 2 calls/semaine · Slack 24/7 · 3 à 5 places/mois
-
-Profil validé sur call · Garantie résultat incluse
-
----
-
-## Questions fréquentes
-
-Quel est le taux de closing normal pour une agence IA ?
-
-Avec des prospects bien qualifiés et un script maîtrisé, 30 à 40% est l'objectif. Abdé garantit ce taux à ses élèves avec la méthode enseignée dans le programme.
-
-Comment gérer l'objection prix en appel de vente ?
-
-Ne jamais défendre son prix — montrer la valeur. Si le prospect dit « c'est trop cher », tu n'as pas suffisamment quantifié ce qu'il perd actuellement et ce qu'il gagne avec ton infrastructure.
-
-Faut-il envoyer une proposition après l'appel ?
-
-Non au sens classique du terme. L'offre doit être présentée et acceptée pendant l'appel. Un PDF envoyé après l'appel est généralement ignoré. Si le prospect a besoin de « réfléchir », le closing a échoué pendant l'appel.
-
-Comment dépasser l'objection 'je vais en parler à mon associé' ?
-
-L'inclure dans l'appel si possible, sinon décrocher un engagement conditionnel fort : « Si votre associé est ok, vous signez demain ? » + relance calendée. Sans engagement conditionnel, l'opportunité meurt.
-
-Peut-on closer par email ou message ?
-
-Rarement pour des tickets > 2 000 €. L'appel vidéo est le minimum pour créer la confiance nécessaire. Certains élèves closent par WhatsApp sur des petits tickets (< 1 500€) mais c'est l'exception.
+[Postuler](https://lescalinglab.com/#apply)

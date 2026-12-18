@@ -16,12 +16,7 @@ rel: choisir-son-accompagnement
 ---
 ## Les avis Trustpilot
 [La page Trustpilot du Scaling Lab'](https://fr.trustpilot.com/review/lescalinglab.com) compte 16 avis, pour une note de 4,3 sur 5. Trustpilot les classe en « avis spontanés », sans le statut « vérifié ». Voici ce qu'on y lit.
-> de 0 à 7k par mois en 4 mois- vous allez devoir travailler mais ça en vaut la peine | Avis du 25 février 2025
-> bloqué sous les 2 k de ca/mois avant de rejoindre. Aujourd'hui on fait 8 k de profit chaque mois avec un churn quasi nul. | Avis du 11 juillet 2025
-> tout ce dont j'avais besoin en tant que débutant pour faire mes premiers 10k | Avis du 26 février 2025
-> On prend de bonnes gifles mais la progression se fait vraiment rapidement | Avis du 8 août 2025
-
-!img /assets/img/message-p026.webp | 900 | 570 | L'avis d'Adam sur Trustpilot. Il partait de zéro.
+!imgs /assets/img/message-p024.webp | 739 | 432 | Max : « de 0 à 7k par mois en 4 mois, vous allez devoir travailler mais ça en vaut la peine ». Avis du 25 février 2025. || /assets/img/message-lucas.webp | 900 | 671 | Lucas : « bloqué sous les 2 k de ca/mois avant de rejoindre. Aujourd'hui on fait 8 k de profit chaque mois avec un churn quasi nul ». Avis du 11 juillet 2025. || /assets/img/message-p026.webp | 900 | 570 | Adam, parti de zéro : « tout ce dont j'avais besoin en tant que débutant pour faire mes premiers 10k ». Avis du 26 février 2025. || /assets/img/message-yacoub.webp | 900 | 795 | Yacoub : « On prend de bonnes gifles mais la progression se fait vraiment rapidement ». Avis du 8 août 2025.
 
 ## L'avis à 1 étoile
 Il date du 15 février 2025. La personne parle du « pire service d'accompagnement » qu'elle ait acheté, dit qu'une promesse de remboursement n'a pas été tenue, et que ses accès ont été coupés quand elle s'est plainte.

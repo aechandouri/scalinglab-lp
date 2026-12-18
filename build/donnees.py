@@ -127,6 +127,8 @@ MUR = [[
 ]]
 EXTRA = [('st', 'r11-08', 'Yannis', '', "Un devis signé à 6 000 € + 350 € par mois, en moins d'un mois d'accompagnement."), ('st', 'r12-01', 'Simon', '', "Parti de zéro. Son premier client à 3 000 €, après 5 semaines d'accompagnement."), ('st', 'r11-05', 'Rayan et Julien', '', "Un client existant prend une offre à 30 000 € par an : 150 demandes de chantier et le système IA qui les trie."), ('st', 'r10-07', 'Arnaud', '', "Deux clients validés le même jour, 680 € et 1 190 €, le second engagé sur 3 mois. Avant, il vendait des sites web."), ('st', 'r12-04', 'Thomas', '', "900 000 vues en 10 jours sur des vidéos pour entreprises, et son premier client signé grâce à Instagram, à 800 € par mois (il le dit dans sa note vocale).")]
 
+import json as _json, pathlib as _pl
+VM = _json.loads((_pl.Path(__file__).parent/'videos.json').read_text(encoding='utf-8'))
 def donnees_structurees(faq):
     S = 'https://lescalinglab.com/'; P = S + '#abdechan'; O = S + '#organization'
     vids = [("YzsNBmc2vDE", "La présentation du Scaling Lab'", "Abdé Chan présente son accompagnement individuel pour agences IA.", "2026-03-20", "PT13M52S"),
@@ -137,9 +139,9 @@ def donnees_structurees(faq):
      ("RnQPJ1ECUB4", "Interview d'Arthur et Matys", "Leur agence YouTube : d'environ 1 000 € à 9 800 € sur un mois, en 3 mois et demi.", "2025-05-18", "PT29M59S"),
      ("01uFZGnZreQ", "Interview d'Arnaud", "Son agence pour l'habitat, après plus de 4 ans de plafond.", "2025-11-16", "PT38M4S")]
     return {"@context": "https://schema.org", "@graph": [
-     {"@type": "WebSite", "@id": S+"#website", "url": S, "name": "Scaling Lab'", "alternateName": ["Le Scaling Lab", "Scaling Lab"], "inLanguage": "fr", "publisher": {"@id": O}},
+     {"@type": "WebSite", "@id": S+"#website", "url": S, "name": "Scaling Lab'", "alternateName": ["Le Scaling Lab", "Scaling Lab", "Scaling Labs"], "inLanguage": "fr", "publisher": {"@id": O}},
      {"@type": "Person", "@id": P, "name": "Abdé Chan", "url": S+"abde-chan", "jobTitle": "Dirigeant d'agence IA, fondateur du Scaling Lab'", "image": S+"assets/img/partage.jpg", "sameAs": ["https://www.instagram.com/its.abdechan/", "https://www.youtube.com/@abdechan", "https://www.youtube.com/@itsabdechan", "https://www.linkedin.com/in/abde-chan-3a91a4243"], "worksFor": {"@id": O}},
      {"@type": "Organization", "@id": O, "name": "Scaling Lab'", "url": S, "logo": S+"apple-touch-icon.png", "founder": {"@id": P}},
      {"@type": "Service", "@id": S+"#service", "name": "Scaling Lab', accompagnement 1-1 pour monter une agence IA", "serviceType": "Accompagnement d'entrepreneurs", "provider": {"@id": O}, "description": DESC, "audience": {"@type": "Audience", "audienceType": "Débutants, salariés, freelances et patrons de petites agences francophones"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": S+"#apply"}},
      {"@type": "FAQPage", "@id": S+"#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]},
-     {"@type": "ItemList", "name": "Vidéos du Scaling Lab'", "itemListElement": [{"@type": "ListItem", "position": i+1, "item": {"@type": "VideoObject", "name": n, "description": d, "uploadDate": u, "duration": t, "thumbnailUrl": f"https://i.ytimg.com/vi/{v}/maxresdefault.jpg", "contentUrl": f"https://www.youtube.com/watch?v={v}", "embedUrl": f"https://www.youtube.com/embed/{v}"}} for i, (v, n, d, u, t) in enumerate(vids)]}]}
+     {"@type": "ItemList", "name": "Vidéos du Scaling Lab'", "itemListElement": [{"@type": "ListItem", "position": i+1, "item": {"@type": "VideoObject", "name": n, "description": d, "uploadDate": VM.get(v, {}).get("date") or u + "T09:00:00+01:00", "duration": VM.get(v, {}).get("duree") or t, "author": {"@type": "Person", "name": "Abdé Chan", "url": S + "abde-chan"}, "thumbnailUrl": f"https://i.ytimg.com/vi/{v}/maxresdefault.jpg", "contentUrl": f"https://www.youtube.com/watch?v={v}", "embedUrl": f"https://www.youtube.com/embed/{v}"}} for i, (v, n, d, u, t) in enumerate(vids)]}]}

@@ -85,7 +85,7 @@ GR = [("Construire ton agence, dans l'ordre", ORDRE[:7]), ("Avant de te lancer",
 COURT = {'abde-chan': 'Qui est Abdé Chan', 'programme-et-prix': 'Programme et prix', 'avis': 'Les avis', 'resultats': 'Les résultats des élèves', 'choisir-son-accompagnement': 'Quel accompagnement choisir'}
 SITE = 'https://lescalinglab.com/'
 MOI = {"@type": "Person", "@id": SITE+"#abdechan", "name": "Abdé Chan", "url": SITE+"abde-chan", "jobTitle": "Dirigeant d'agence IA, fondateur du Scaling Lab'", "image": SITE+"assets/v3/yt-photo.webp", "sameAs": ["https://www.youtube.com/@abdechan", "https://www.youtube.com/@itsabdechan", "https://www.instagram.com/its.abdechan/", "https://www.linkedin.com/in/abde-chan-3a91a4243"], "worksFor": {"@id": SITE+"#organization"}}
-ORGA = {"@type": "Organization", "@id": SITE+"#organization", "name": "Scaling Lab'", "alternateName": ["Scaling Lab d'Abdé Chan", "Le Scaling Lab"], "url": SITE, "logo": SITE+"apple-touch-icon.png", "founder": {"@id": SITE+"#abdechan"}, "legalName": "AC Scaling Ltd", "sameAs": ["https://fr.trustpilot.com/review/lescalinglab.com", "https://www.instagram.com/ai.scalinglab/"]}
+ORGA = {"@type": "Organization", "@id": SITE+"#organization", "name": "Scaling Lab'", "alternateName": ["Scaling Lab d'Abdé Chan", "Le Scaling Lab", "Scaling Labs"], "url": SITE, "logo": SITE+"apple-touch-icon.png", "founder": {"@id": SITE+"#abdechan"}, "legalName": "AC Scaling Ltd", "sameAs": ["https://fr.trustpilot.com/review/lescalinglab.com", "https://www.instagram.com/ai.scalinglab/"]}
 for u, d in C.items():
     off = d['type'] == 'officielle'
     h, som, faq, vids = D.rendre(d['corps'], PLUS)
@@ -100,7 +100,7 @@ for u, d in C.items():
 <aside class="cote"><nav class="som" aria-label="Sur cette page"><h2>Sur cette page</h2><ul>{sommaire}</ul></nav><div class="carte bloc"><h2>Le faire avec moi</h2><p>6 mois en individuel pour monter ou faire grandir ton agence IA.</p><a class="btn" href="/#apply">Postuler</a><a class="lien" href="/programme-et-prix">Programme et prix</a></div></aside></div>'''
     url = SITE + u
     ch = ariane(('Accueil', '/'), *([] if off else [('Guides', '/agences/')]), (d['h1'], '/'+u))
-    dates = {"datePublished": d['publie'], "dateModified": d['maj'], "inLanguage": "fr"}
+    dates = {"datePublished": d['publie'] + "T09:00:00+01:00", "dateModified": d['maj'] + "T09:00:00+01:00", "inLanguage": "fr"}
     if u == 'abde-chan': g = [{"@type": "ProfilePage", "@id": url, "url": url, "name": d['h1'], "mainEntity": MOI, **dates}, ORGA]
     elif u == 'programme-et-prix': g = [{"@type": "WebPage", "@id": url, "url": url, "name": d['h1'], "mainEntity": {"@id": SITE+"#programme"}, **dates}, {"@type": "Service", "@id": SITE+"#programme", "name": "Accompagnement individuel du Scaling Lab'", "serviceType": "Accompagnement individuel à la création et au développement d'une agence IA", "description": d['desc'], "provider": ORGA, "areaServed": "Pays francophones", "offers": {"@type": "Offer", "url": url, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 4000, "maxPrice": 7000, "priceCurrency": "EUR"}}}, MOI]
     elif off: g = [{"@type": "WebPage", "@id": url, "url": url, "name": d['h1'], "about": {"@id": SITE+"#organization"}, "author": {"@id": SITE+"#abdechan"}, **dates}, ORGA, MOI]
@@ -108,7 +108,7 @@ for u, d in C.items():
     VM = json.loads((B/'videos.json').read_text(encoding='utf-8'))
     for vi, vt in dict.fromkeys(vids):
         m = VM.get(vi)
-        if m: g.append({"@type": "VideoObject", "name": m['titre'], "description": vt, "thumbnailUrl": SITE+f"assets/v3/video-{vi}.webp", "uploadDate": m['date'], "duration": m['duree'], "embedUrl": f"https://www.youtube.com/embed/{vi}", "contentUrl": f"https://www.youtube.com/watch?v={vi}", "author": {"@id": SITE+"#abdechan"}})
+        if m: g.append({"@type": "VideoObject", "name": m['titre'], "description": vt, "thumbnailUrl": SITE+f"assets/v3/video-{vi}.webp", "uploadDate": m['date'], "duration": m['duree'], "embedUrl": f"https://www.youtube.com/embed/{vi}", "contentUrl": f"https://www.youtube.com/watch?v={vi}", "author": {"@type": "Person", "@id": SITE+"#abdechan", "name": "Abdé Chan", "url": SITE+"abde-chan"}})
     if faq: g.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
     page(u, d['titre'], d['desc'], corps, {"@context": "https://schema.org", "@graph": [ch] + g}, cls='art off' if off else 'art')
 DOS = [u for u in ORDRE if u in C]; assert len(DOS) == len(ORDRE) or '--brouillon' in sys.argv, set(ORDRE) - set(C)

@@ -58,7 +58,7 @@ Arnaud avait une agence depuis 7 ans : sites, maintenance, réseaux sociaux, r
 
 Il s’est concentré sur l’habitat, avec un seul système en quatre étapes. Son agence est passée à environ 7 300€ par mois, puis a dépassé les 10 000. Il dit lui-même avoir perdu 4 ou 5 mois à se laisser déborder par ses anciens clients.
 
-[**Arnaud : 7 350€ par mois après 5 ans bloqué en SMMA**38 min · l’interview entière](https://www.youtube.com/watch?v=01uFZGnZreQ)
+[**Arnaud : de 3 000 à 7 300€ par mois après plus de 4 ans bloqué en SMMA**38 min · l’interview entière](https://www.youtube.com/watch?v=01uFZGnZreQ)
 
 ## Comment passer de SMMA à agence IA ?
 

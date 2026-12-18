@@ -23,23 +23,13 @@ Publié le 17 décembre 2026
 
 [La page Trustpilot du Scaling Lab’](https://fr.trustpilot.com/review/lescalinglab.com) compte 16 avis, pour une note de 4,3 sur 5. Trustpilot les classe en « avis spontanés », sans le statut « vérifié ». Voici ce qu’on y lit.
 
-> « de 0 à 7k par mois en 4 mois- vous allez devoir travailler mais ça en vaut la peine »
->
-> Avis du 25 février 2025
+Max : « de 0 à 7k par mois en 4 mois, vous allez devoir travailler mais ça en vaut la peine ». Avis du 25 février 2025.
 
-> « bloqué sous les 2 k de ca/mois avant de rejoindre. Aujourd’hui on fait 8 k de profit chaque mois avec un churn quasi nul. »
->
-> Avis du 11 juillet 2025
+Lucas : « bloqué sous les 2 k de ca/mois avant de rejoindre. Aujourd’hui on fait 8 k de profit chaque mois avec un churn quasi nul ». Avis du 11 juillet 2025.
 
-> « tout ce dont j’avais besoin en tant que débutant pour faire mes premiers 10k »
->
-> Avis du 26 février 2025
+Adam, parti de zéro : « tout ce dont j’avais besoin en tant que débutant pour faire mes premiers 10k ». Avis du 26 février 2025.
 
-> « On prend de bonnes gifles mais la progression se fait vraiment rapidement »
->
-> Avis du 8 août 2025
-
-L’avis d’Adam sur Trustpilot. Il partait de zéro.
+Yacoub : « On prend de bonnes gifles mais la progression se fait vraiment rapidement ». Avis du 8 août 2025.
 
 ## L’avis à 1 étoile
 

@@ -39,6 +39,10 @@ Pour te faire une idée : un client qui te paie 1 500€ par mois et qui reste
 | Mes scripts | LinkedIn, email, téléphone, appel de vente, réponses aux objections |
 | GoHighLevel | Le logiciel où tu gères tes clients et les leurs, inclus, avec des comptes illimités |
 
+Ton Slack privé : tu m’envoies l’enregistrement de ton rendez-vous, je te dis où tu perds le prospect. Exemple d’échange.
+
+Une partie des documents que tu reçois : le script d’appel, l’enquête de besoins, la méthode publicité.
+
 ## Ce qui reste à ta charge
 
 - **Le travail.** 2 à 3 heures de deep work par jour, du lundi au samedi. C’est toi qui envoies les messages et qui tiens les rendez-vous.

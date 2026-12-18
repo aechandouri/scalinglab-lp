@@ -214,9 +214,29 @@ Sortait de son stage étudiant
 
 **Simon.** Le point d’avancement envoyé à son premier client à 3 000€, qui veut continuer avec lui.
 
-- **Max**De 0 à 7 000€ par mois en 4 mois
-- **Adam**Ses premiers 10 000€ en partant débutant
-- **Kaim**Aucun business avant, 63 appels récupérés en 2 jours pour un garage
+### Max
+
+De 0 à **7 000€ par mois** en 4 mois
+
+Trustpilot · mars 2025
+
+**Max.** De 0 à 7 000 € par mois en 4 mois, dans son avis Trustpilot. « Vous allez devoir travailler. »
+
+### Adam
+
+Ses **premiers 10 000€** en partant débutant
+
+Trustpilot · mars 2025
+
+**Adam.** Ses premiers 10 000 € en partant débutant, dans son avis Trustpilot.
+
+### Kaim
+
+Aucun business avant, **63 appels récupérés en 2 jours** pour un garage
+
+Slack · octobre 2025
+
+**Kaim.** Aucun business avant. L’IA vocale qu’il a installée dans un garage a récupéré 63 appels manqués en 2 jours.
 
 [Je pars de zéro, je postule](#apply)
 

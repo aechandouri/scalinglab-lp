@@ -25,7 +25,9 @@ DEBUTANTS = [
  ("Yannis", "eleve-yannis", "N'avait jamais vendu de services à des entreprises", [("1er mois", "Un devis signé à <b>6 000€ + 350€ par mois</b>"), ("2 mois et demi", "<b>17 540€ signés</b>, dont 9 000€ déjà encaissés")], "message-p001", 900, 347, "Un devis signé à 6 000€ + les mensualités, pendant son premier mois d'accompagnement."),
  ("Simon", "eleve-simon", "Sortait de son stage étudiant", [("5 semaines", "Son premier client, à <b>3 000€</b>"), ("Ensuite", "Un nouveau client signé à <b>1 400€</b>")], "message-p052", 900, 479, "Le point d'avancement envoyé à son premier client à 3 000€, qui veut continuer avec lui."),
 ]
-AUSSI = [("Max", "De 0 à 7 000€ par mois en 4 mois"), ("Adam", "Ses premiers 10 000€ en partant débutant"), ("Kaim", "Aucun business avant, 63 appels récupérés en 2 jours pour un garage")]
+AUSSI = [("Max", "De 0 à <b>7 000€ par mois</b> en 4 mois", "message-p024", 739, 432, "Trustpilot · mars 2025", "#fff", "De 0 à 7 000 € par mois en 4 mois, dans son avis Trustpilot. « Vous allez devoir travailler. »"),
+ ("Adam", "Ses <b>premiers 10 000€</b> en partant débutant", "message-p026", 900, 570, "Trustpilot · mars 2025", "#fff", "Ses premiers 10 000 € en partant débutant, dans son avis Trustpilot."),
+ ("Kaim", "Aucun business avant, <b>63 appels récupérés en 2 jours</b> pour un garage", "message-kaim", 858, 516, "Slack · octobre 2025", "#191B1F", "Aucun business avant. L'IA vocale qu'il a installée dans un garage a récupéré 63 appels manqués en 2 jours.")]
 INTEG = ["Il repère <b>le problème qui coûte le plus cher</b> au patron.", "Il calcule <b>combien ça lui coûte de rien faire</b> (le coût d'opportunité).", "Il montre <b>combien ça va lui rapporter</b> pour chaque euro payé (le ROI).", "Il installe <b>le système IA qui règle le problème</b>."]
 CHAINES = [
  ("Ma chaîne principale", "abdechan", "173 vidéos gratuites", "yt-photo", "cAXwZpL90YI", "video-boomers", "21:24", "Comment je vends de simples infrastructures IA à des boomers", "Un peu moins de 10 000$ générés en 4 jours. Je te montre les systèmes que j'ai vendus, et comment je m'y suis pris."),

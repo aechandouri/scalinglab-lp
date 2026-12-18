@@ -6,7 +6,7 @@ h1: Trouver tes premiers clients avec ton agence IA
 court: Trouver ses premiers clients
 resume: L'offre sans risque, le premier message, combien en envoyer, et quoi faire quand personne ne répond.
 chapo: Pas de client parce que pas de résultats, pas de résultats parce que pas de client. Voilà comment je suis sorti de cette boucle, et les chiffres à viser.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Propose à quelques patrons un système payé au résultat, en échange d'un témoignage vidéo et d'une recommandation.
 bref: Contacte 20 à 50 nouveaux patrons par jour, et relance chacun au moins 3 fois.
@@ -44,7 +44,7 @@ Sur LinkedIn et par email pour les dirigeants et les cabinets, au téléphone po
 Prends-en un, tiens-le deux mois, puis ajoute le deuxième. Les plateformes de freelances te mettent en concurrence sur le prix, je les laisserais de côté. Le bouche-à-oreille est le meilleur des bonus, et le pire des plans.
 
 ## Ton profil avant ton message
-Sur les réseaux, 80% du résultat vient de ce que la personne voit quand elle clique sur ton nom. J'ai prospecté pendant des mois avec un profil rempli de phrases de motivation. Si j'avais reçu mon propre message, je n'aurais pas répondu.
+Sur les réseaux, je dirais que 80% du résultat vient de ce que la personne voit quand elle clique sur ton nom. J'ai prospecté pendant des mois avec un profil rempli de phrases de motivation. Si j'avais reçu mon propre message, je n'aurais pas répondu.
 Le minimum : une photo où on voit ton visage, une ligne qui dit quel métier tu aides et à obtenir quoi, et deux ou trois vidéos utiles pour ce métier. Pas besoin d'audience. Arthur et Matys ont eu 12 rendez-vous en moins de 72 heures avec une vidéo de 8 minutes.
 
 ## Quoi écrire dans le premier message ?
@@ -66,7 +66,7 @@ Entre 20 et 50 nouveaux, du lundi au vendredi, pendant au moins deux mois.
 | Signés | [15% des rendez-vous](/agences/appel-de-vente-agence-ia/) au minimum |
 | Délai entre le premier message et le rendez-vous | Environ 3 semaines |
 Ces repères viennent de mes propres campagnes et de celles des agences que j'accompagne. Les tiens seront plus bas le premier mois.
-Entre 65 et 70% des réponses positives arrivent au troisième ou quatrième message. Donc quelqu'un qui envoie un seul message par personne jette les deux tiers de son travail. Attends deux jours entre chaque relance, ajoute quelque chose d'utile à chaque fois, et arrête quand on te dit non.
+Dans mes campagnes, entre 65 et 70% des réponses positives arrivent au troisième ou quatrième message. Donc quelqu'un qui envoie un seul message par personne jette les deux tiers de son travail. Attends deux jours entre chaque relance, ajoute quelque chose d'utile à chaque fois, et arrête quand on te dit non.
 
 ## Que faire quand personne ne répond ?
 # Moins de 100 messages envoyés | Tu ne sais encore rien. Continue.

@@ -10,9 +10,11 @@ url: https://lescalinglab.com/resultats
 
 D’où ils partaient, ce qui bloquait, ce qu’ils ont changé et ce qu’ils ont raté. Avec les interviews en entier.
 
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), mise à jour le 18 décembre 2026
+
 ## Rayan et Julien
 
-Agence pour entreprises de rénovation · interview de 34:33
+Agence pour entreprises de rénovation · interview de 34:33, publiée le 15 octobre 2026
 
 Qui
 :   Deux associés, une agence de pub éparpillée entre un restaurant, un escape game et un magasin.
@@ -43,7 +45,7 @@ Après
 
 ## Louis
 
-Centres d’épilation · interview de 52:23
+Centres d’épilation · interview de 52:23, publiée le 2 mars 2025
 
 Qui
 :   Étudiant, il gérait des pubs pour d’autres.
@@ -58,14 +60,14 @@ Le déclic
 :   Le centre paie 3 090€ d’installation, puis achète ses rendez-vous d’avance, autour de 50€ l’unité. Les fabricants et les distributeurs de machines lui envoient des clients.
 
 Après
-:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois.
+:   Avec un associé, il installe des systèmes d’acquisition chez des centres d’épilation. Plus de 58 000€ générés en deux mois. L’interview ne dit pas si c’est signé ou encaissé.
 
 > « Maintenant, les gens arrivent dans nos calls en disant (…) : il faut vraiment bosser avec ces mecs-là, ils sont trop forts. »
 > À 31:19 dans l’interview
 
 ## Dylan
 
-Cliniques esthétiques · interview de 25:02
+Cliniques esthétiques · interview de 25:02, publiée le 31 août 2025
 
 Qui
 :   Son agence IA tournait, sans décoller.
@@ -87,7 +89,7 @@ Après
 
 ## Abdou
 
-Experts-comptables, au Canada · interview de 20:50
+Experts-comptables, au Canada · interview de 20:50, publiée le 23 janvier 2025
 
 Qui
 :   24 ans, ancien informaticien. Son agence vend à des experts-comptables, au Canada.
@@ -109,7 +111,7 @@ Après
 
 ## Arthur et Matys
 
-YouTube pour entreprises et infopreneurs · interview de 29:59
+YouTube pour entreprises et infopreneurs · interview de 29:59, publiée le 18 mai 2025
 
 Qui
 :   Deux associés qui ramènent des clients à des coachs et des formateurs avec YouTube.
@@ -134,7 +136,7 @@ Après
 
 ## Arnaud
 
-Habitat, après 4-5 ans bloqué · interview de 38:04
+Habitat, après 4-5 ans bloqué · interview de 38:04, publiée le 16 novembre 2025
 
 Qui
 :   Une agence de réseaux sociaux, jusqu’à 20 clients à petit prix.

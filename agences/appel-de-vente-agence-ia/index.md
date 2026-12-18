@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/appel-de-vente-agence-ia/
 
 La plupart des appels se perdent avant de commencer. Voilà ce que je fais avant, pendant et après, avec les phrases.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 

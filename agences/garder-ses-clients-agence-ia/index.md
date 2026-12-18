@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/garder-ses-clients-agence-ia/
 
 J’ai perdu un client qui gagnait 7 fois ce qu’il me payait. Depuis, je ne gère plus mes clients de la même façon.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 

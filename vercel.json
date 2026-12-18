@@ -13,6 +13,101 @@
       "permanent": true
     },
     {
+      "source": "/abde-chan/",
+      "destination": "/abde-chan",
+      "permanent": true
+    },
+    {
+      "source": "/avis/",
+      "destination": "/avis",
+      "permanent": true
+    },
+    {
+      "source": "/programme-et-prix/",
+      "destination": "/programme-et-prix",
+      "permanent": true
+    },
+    {
+      "source": "/choisir-son-accompagnement/",
+      "destination": "/choisir-son-accompagnement",
+      "permanent": true
+    },
+    {
+      "source": "/resultats/",
+      "destination": "/resultats",
+      "permanent": true
+    },
+    {
+      "source": "/confidentialite/",
+      "destination": "/confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/agences",
+      "destination": "/agences/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/comment-choisir-niche-agence-ia",
+      "destination": "/agences/comment-choisir-niche-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/vendre-ia-artisans",
+      "destination": "/agences/vendre-ia-artisans/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/offre-et-prix-agence-ia",
+      "destination": "/agences/offre-et-prix-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/premiers-clients-agence-ia",
+      "destination": "/agences/premiers-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/appel-de-vente-agence-ia",
+      "destination": "/agences/appel-de-vente-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/garder-ses-clients-agence-ia",
+      "destination": "/agences/garder-ses-clients-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/passer-de-10k-a-30k-agence-ia",
+      "destination": "/agences/passer-de-10k-a-30k-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/combien-gagne-une-agence-ia",
+      "destination": "/agences/combien-gagne-une-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/smma-ou-agence-ia",
+      "destination": "/agences/smma-ou-agence-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/agence-ia-saturee-ou-arnaque",
+      "destination": "/agences/agence-ia-saturee-ou-arnaque/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/integrateur-ia",
+      "destination": "/agences/integrateur-ia/",
+      "permanent": true
+    },
+    {
+      "source": "/agences/gagner-de-l-argent-avec-claude",
+      "destination": "/agences/gagner-de-l-argent-avec-claude/",
+      "permanent": true
+    },
+    {
       "source": "/agences/comment-automatiser-prospection-agence-ia{/}?",
       "destination": "/agences/premiers-clients-agence-ia/",
       "permanent": true

@@ -84,7 +84,7 @@ Le [Scaling Lab’](https://lescalinglab.com/programme-et-prix), c’est ça, en
 
 ### Abdé Chan a-t-il un Skool ?
 
-Il y en a eu deux : une communauté gratuite, fermée aujourd’hui, et une payante avec des ressources enregistrées. Aucune des deux ne fait partie de l’accompagnement. Le Scaling Lab’ d’aujourd’hui, c’est uniquement de l’individuel, en visio et sur un Slack privé.
+Il y en a eu deux : une communauté gratuite et une payante avec des ressources enregistrées. Les deux sont fermées et supprimées depuis décembre 2026, et aucune ne faisait partie de l’accompagnement. Le Scaling Lab’ d’aujourd’hui, c’est uniquement de l’individuel, en visio et sur un Slack privé.
 
 ### Le Scaling Lab’ est-il lié à scalinglab.ai ou the-scalinglab.com ?
 

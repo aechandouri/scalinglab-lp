@@ -6,7 +6,7 @@ h1: Réussir ses appels de vente avec une agence IA
 court: Réussir ses appels de vente
 resume: Ce que j'envoie avant, les questions dans l'ordre, le moment du prix et la réponse à « trop cher ».
 chapo: La plupart des appels se perdent avant de commencer. Voilà ce que je fais avant, pendant et après, avec les phrases.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Avec des gens qui ne te connaissaient pas, signer 15% des rendez-vous est un minimum correct. 30%, c'est très bon.
 bref: Filtre avec quatre questions dans le formulaire, puis envoie une vidéo et un résultat client avant l'appel.

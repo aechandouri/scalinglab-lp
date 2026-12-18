@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/offre-et-prix-agence-ia/
 
 Ton prix se calcule avec les chiffres du client. Voilà le calcul, les façons de te faire payer quand tu n’as aucun résultat à montrer, et de vrais prix signés.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 

@@ -6,7 +6,7 @@ url: https://lescalinglab.com/
 
 Accompagnement 1-1 · 6 mois · 4 places par mois
 
-# Lance et scale ton agence IAavec un mec qui a la sienneà 300k€/an et +80% de marges
+# Lance et scale ton agence IA avec un mec qui a la sienne à 300k€/an et +80% de marges
 
 Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
 

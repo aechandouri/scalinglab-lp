@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/premiers-clients-agence-ia/
 
 Pas de client parce que pas de résultats, pas de résultats parce que pas de client. Voilà comment je suis sorti de cette boucle, et les chiffres à viser.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 
@@ -61,7 +61,7 @@ Prends-en un, tiens-le deux mois, puis ajoute le deuxième. Les plateformes de f
 
 ## Ton profil avant ton message
 
-Sur les réseaux, 80% du résultat vient de ce que la personne voit quand elle clique sur ton nom. J’ai prospecté pendant des mois avec un profil rempli de phrases de motivation. Si j’avais reçu mon propre message, je n’aurais pas répondu.
+Sur les réseaux, je dirais que 80% du résultat vient de ce que la personne voit quand elle clique sur ton nom. J’ai prospecté pendant des mois avec un profil rempli de phrases de motivation. Si j’avais reçu mon propre message, je n’aurais pas répondu.
 
 Le minimum : une photo où on voit ton visage, une ligne qui dit quel métier tu aides et à obtenir quoi, et deux ou trois vidéos utiles pour ce métier. Pas besoin d’audience. Arthur et Matys ont eu 12 rendez-vous en moins de 72 heures avec une vidéo de 8 minutes.
 
@@ -93,7 +93,7 @@ Entre 20 et 50 nouveaux, du lundi au vendredi, pendant au moins deux mois.
 
 Ces repères viennent de mes propres campagnes et de celles des agences que j’accompagne. Les tiens seront plus bas le premier mois.
 
-Entre 65 et 70% des réponses positives arrivent au troisième ou quatrième message. Donc quelqu’un qui envoie un seul message par personne jette les deux tiers de son travail. Attends deux jours entre chaque relance, ajoute quelque chose d’utile à chaque fois, et arrête quand on te dit non.
+Dans mes campagnes, entre 65 et 70% des réponses positives arrivent au troisième ou quatrième message. Donc quelqu’un qui envoie un seul message par personne jette les deux tiers de son travail. Attends deux jours entre chaque relance, ajoute quelque chose d’utile à chaque fois, et arrête quand on te dit non.
 
 ## Que faire quand personne ne répond ?
 

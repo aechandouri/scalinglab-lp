@@ -25,7 +25,7 @@ Publié le 17 décembre 2026
 
 Voilà ce qui ne se vend pas, ou une fois et jamais deux :
 
-- **Le chatbot posé sur un site.** Il marche pour 5% des entreprises à peu près. Les autres manquent de visiteurs, donc ton robot parle tout seul.
+- **Le chatbot posé sur un site.** D’après ce que je vois, il marche pour 5% des entreprises à peu près. Les autres manquent de visiteurs, donc ton robot parle tout seul.
 - **Le site « fait en 5 minutes avec l’IA et vendu 10 000 $ ».** Ça se voit à des kilomètres qu’il a été fait en 5 minutes.
 - **« J’intègre l’IA dans votre entreprise ».** Le patron n’a aucune idée de ce qu’il achète, donc il n’achète pas.
 

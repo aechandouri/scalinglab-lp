@@ -6,7 +6,7 @@ h1: Combien facturer avec ton agence IA
 court: Offre et prix
 resume: Le calcul du prix, les trois façons de te faire payer, et de vrais montants signés.
 chapo: Ton prix se calcule avec les chiffres du client. Voilà le calcul, les façons de te faire payer quand tu n'as aucun résultat à montrer, et de vrais prix signés.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Calcule ce que ton système rapporte au client, puis divise par 5 ou 10 : tu as ton prix.
 bref: Sans résultats à montrer, fais-toi payer au rendez-vous, garantis le résultat, ou vends un essai de 15 à 45 jours.

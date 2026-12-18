@@ -6,7 +6,7 @@ h1: Agence IA : saturé, arnaque ou vraie opportunité
 court: Saturé ou arnaque
 resume: Ce qui est vrai, ce qui est faux, et les raisons pour lesquelles la plupart des gens échouent.
 chapo: Je vends un accompagnement, donc j'ai intérêt à te dire que tout va bien. Je vais essayer de te donner les raisons de ne pas y aller aussi.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Vendre « de l'IA » est saturé. Vendre des demandes de devis à des couvreurs, beaucoup moins.
 bref: Le modèle n'est pas une arnaque. Ce qu'on raconte dessus l'est souvent : 10 000€ en un mois, sans prospecter, avec trois clics.

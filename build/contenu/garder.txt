@@ -6,7 +6,7 @@ h1: Livrer et garder ses clients en agence IA
 court: Garder ses clients
 resume: Les premières 48 heures, le premier résultat rapide, les points réguliers et les signaux de départ.
 chapo: J'ai perdu un client qui gagnait 7 fois ce qu'il me payait. Depuis, je ne gère plus mes clients de la même façon.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Un client reste pour deux raisons, à peu près à égalité : ses résultats, et la façon dont tu lui parles.
 bref: Montre-lui quelque chose qui marche dans les 48 heures, même petit, en attendant le gros système.

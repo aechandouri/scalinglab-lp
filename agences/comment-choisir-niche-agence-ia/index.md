@@ -118,6 +118,8 @@ Une niche sans aucun concurrent m’inquiète davantage. En général, quelqu’
 
    Si le même problème revient dans plusieurs appels, tu tiens [ton offre](https://lescalinglab.com/agences/offre-et-prix-agence-ia/). Sinon, passe au métier suivant.
 
+[**Quelle niche choisir pour ton agence IA : la méthode en une journée**35 min · la méthode complète, étape par étape](https://www.youtube.com/watch?v=B-PGtY8l-v4)
+
 ## L’erreur qui m’a coûté, à la louche, plus de 100 000 $
 
 Au début, je vendais à trois métiers à la fois : agents immobiliers, rénovation et marques de cosmétiques. Avec trois offres différentes, livrées de cinq façons. Trois fois trois fois cinq : 45 versions de mon propre travail dans la tête.

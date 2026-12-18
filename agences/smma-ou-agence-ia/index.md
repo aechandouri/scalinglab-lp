@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/smma-ou-agence-ia/
 
 J’ai commencé avec des sites, du SEO et des pubs, comme tout le monde. Voilà ce qui a changé quand je suis passé à l’IA, et ce qui n’a pas changé du tout.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 

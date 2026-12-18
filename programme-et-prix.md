@@ -85,11 +85,11 @@ Je prends quatre personnes par mois au maximum : c’est moi qui fais tous les 
 
 ### Combien de temps avant de signer un premier client ?
 
-Yannis a signé pendant son premier mois, Simon au bout de 5 semaines. Moi, j’avais mis 5 à 6 mois, tout seul. En moyenne il faut 100 jours pour que tout soit en place. Personne ne peut te garantir une date.
+Yannis a signé pendant son premier mois, Simon au bout de 5 semaines. Moi, j’avais mis 5 à 6 mois, tout seul. Chez ceux que j’accompagne, il faut en moyenne 100 jours pour que tout soit en place. Personne ne peut te garantir une date.
 
 ### J’ai vu d’autres prix ailleurs, c’est lesquels les bons ?
 
-Ceux de cette page. Les prix au mois (52€, 79 $ ou 110 $) concernent une communauté Skool avec des ressources enregistrées, qui ne fait pas partie de l’accompagnement. Les estimations « entre 1 500 et 3 000€ » viennent d’un site tiers, ce ne sont pas mes prix.
+Ceux de cette page. Les prix au mois (52€, 79 $ ou 110 $) concernent une ancienne communauté Skool avec des ressources enregistrées, supprimée en décembre 2026, qui ne faisait pas partie de l’accompagnement. Les estimations « entre 1 500 et 3 000€ » viennent d’un site tiers, ce ne sont pas mes prix.
 
 ### Pourquoi c’est aussi cher ?
 

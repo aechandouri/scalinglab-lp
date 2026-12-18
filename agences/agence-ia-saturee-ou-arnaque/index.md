@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/
 
 Je vends un accompagnement, donc j’ai intérêt à te dire que tout va bien. Je vais essayer de te donner les raisons de ne pas y aller aussi.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan)
+Publié le 17 décembre 2026
 
 ## En bref
 

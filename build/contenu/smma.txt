@@ -6,7 +6,7 @@ h1: SMMA ou agence IA, que choisir en 2027
 court: SMMA ou agence IA
 resume: Ce qui change pour toi et pour le client, et comment passer de l'un à l'autre sans repartir de zéro.
 chapo: J'ai commencé avec des sites, du SEO et des pubs, comme tout le monde. Voilà ce qui a changé quand je suis passé à l'IA, et ce qui n'a pas changé du tout.
-publie: 2026-04-10
+publie: 2026-12-17
 maj: 2026-12-17
 bref: Si tu pars de zéro, commence directement en agence IA : tu vends un rendez-vous ou une heure gagnée, et c'est plus facile à faire payer qu'une campagne de pub.
 bref: Si tu as déjà une agence de pub ou de réseaux sociaux, garde tes clients et ajoute ce qui se passe après la pub.

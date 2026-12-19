@@ -48,6 +48,11 @@
       "permanent": true
     },
     {
+      "source": "/csl-scalinglab-organique{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/agences/comment-choisir-niche-agence-ia",
       "destination": "/agences/comment-choisir-niche-agence-ia/",
       "permanent": true

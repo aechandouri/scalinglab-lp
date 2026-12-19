@@ -17,7 +17,7 @@ Résultats
 FAQ
 Postuler au Scaling Lab’
 Accompagnement 1-1 · 6 mois · 4 places par mois
-Lance et scale ton agence IA avec un mec qui a la sienne à 300k€/an et +80% de marges
+Lance et scale ton agence IA avec un mec qui a la sienne à +300k$/an et 86% de marge
 Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient cher pour ça. Et je te montre comment faire, en 1-1.
 Postuler au Scaling Lab’
 Regarder la présentation
@@ -458,6 +458,7 @@ Claude Code, une IA, écrit le code à partir de ce que tu lui décris en franç
 C’est quoi exactement une agence IA ?
 Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous.
 Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins.
+Créer une agence IA, étape par étape.
 Pourquoi un patron me paierait, moi, qui débute ?
 Parce qu’au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n’es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie.
 Une fois que t’as des résultats, tu passes aux frais d’installation plus un montant par mois. C’est ce qu’a fait Yannis : 2 000€ d’installation, puis 150€ par rendez-vous.
@@ -481,6 +482,9 @@ C’est quoi la différence avec une formation ?
 Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence ensemble : on choisit, on écrit, on envoie, on réécoute, on corrige.
 J’ai déjà une agence. Qu’est-ce que ça change ?
 On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
+Si tu vends encore des pubs ou des réseaux sociaux,
+voilà ce qui change en passant à l’IA. Si tu tournes déjà autour de 10 000€ par mois,
+les trois paliers jusqu’à 30 000.
 Je peux le faire depuis quel pays ?
 N’importe quel pays francophone. Tout se passe en visio et sur Slack. Tes clients peuvent être en France, en Belgique, en Suisse, au Canada, au Maroc, ou aux États-Unis si tu parles anglais.
 Appel de 30 minutes
@@ -507,9 +511,12 @@ Qui est Abdé Chan
 Postuler
 Gratuit
 Le guide IA
-Monter ton agence IA, 12 guides
+Créer une agence IA, les guides
 Combien gagne une agence IA
 Choisir sa niche
+Devenir intégrateur IA
+SMMA ou agence IA
+Garder ses clients
 Me suivre
 Instagram @its.abdechan
 YouTube @abdechan

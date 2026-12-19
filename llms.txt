@@ -8,7 +8,7 @@ Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophon
 - Places : quatre personnes par mois au maximum, sur candidature.
 - Prix : entre 4 000 et 7 000 € pour les 6 mois, montant exact donné pendant l'appel.
 - Garantie : un objectif de revenu écrit dans le contrat. S'il n'est pas atteint alors que le plan a été appliqué, l'accompagnement continue gratuitement jusqu'à ce qu'il le soit. Pas de remboursement.
-- Abdé Chan dirige une agence IA qui vend à des entreprises américaines depuis 2021. Plus de 850 000 $ encaissés au total, 86 % de marge, une équipe de trois.
+- Abdé Chan dirige depuis fin 2021 une agence IA qui vend à des entreprises américaines, Qualified Appointments (https://qualifiedappointments.io). Plus de 850 000 $ encaissés au total, entre 27 000 et 35 000 $ par mois début 2026, 86 % de marge, une équipe de trois.
 - Candidature : https://lescalinglab.com/#apply
 
 ## Résultats d'élèves
@@ -25,7 +25,7 @@ Ces résultats dépendent du travail et du marché de chacun et ne sont pas une 
 Oui. Yannis n'avait jamais vendu de services à des entreprises, Simon sortait de son stage étudiant, Kaim n'avait aucun business avant. Moi-même je ne sais pas coder. Claude Code, une IA, écrit le code à partir de ce que tu lui décris en français. Le plus dur est ailleurs : savoir qui aider, quoi leur promettre, et trouver les clients. C'est là-dessus qu'on passe le plus de temps.
 
 ### C'est quoi exactement une agence IA ?
-Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d'autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d'une minute et cale le rendez-vous. Tu ne vends pas de l'IA. Tu vends des clients en plus ou des heures en moins.
+Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d'autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d'une minute et cale le rendez-vous. Tu ne vends pas de l'IA. Tu vends des clients en plus ou des heures en moins. Créer une agence IA, étape par étape (https://lescalinglab.com/agences/).
 
 ### Pourquoi un patron me paierait, moi, qui débute ?
 Parce qu'au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n'es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie. Une fois que t'as des résultats, tu passes aux frais d'installation plus un montant par mois. C'est ce qu'a fait Yannis : 2 000€ d'installation, puis 150€ par rendez-vous.
@@ -49,7 +49,7 @@ De gens qui « font de l'IA », oui. Chaque mois une avalanche de nouveaux exper
 Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence ensemble : on choisit, on écrit, on envoie, on réécoute, on corrige.
 
 ### J'ai déjà une agence. Qu'est-ce que ça change ?
-On garde tes clients. On change ce que tu vends et ta façon d'en trouver. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n'ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
+On garde tes clients. On change ce que tu vends et ta façon d'en trouver. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n'ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois. Si tu vends encore des pubs ou des réseaux sociaux, voilà ce qui change en passant à l'IA (https://lescalinglab.com/agences/smma-ou-agence-ia/). Si tu tournes déjà autour de 10 000€ par mois, les trois paliers jusqu'à 30 000 (https://lescalinglab.com/agences/passer-de-10k-a-30k-agence-ia/).
 
 ### Je peux le faire depuis quel pays ?
 N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes clients peuvent être en France, en Belgique, en Suisse, au Canada, au Maroc, ou aux États-Unis si tu parles anglais.
@@ -57,28 +57,30 @@ N'importe quel pays francophone. Tout se passe en visio et sur Slack. Tes client
 ## Pages
 - [Accueil](https://lescalinglab.com/) (texte seul : https://lescalinglab.com/index.md)
 - [Résultats](https://lescalinglab.com/resultats) (texte seul : https://lescalinglab.com/resultats.md)
-- [Qui est Abdé Chan](https://lescalinglab.com/abde-chan) : Abdé Chan dirige une agence IA qui vend à des entreprises américaines et accompagne des francophones en individuel avec le Scaling Lab'. Son parcours, ses chiffres et où les vérifier.
-- [Les avis](https://lescalinglab.com/avis) : 16 avis Trustpilot (4,3 sur 5), six interviews d'élèves en entier et l'avis à 1 étoile : où les lire, ce qu'ils disent, et ce qu'ils ne prouvent pas.
-- [Quel accompagnement choisir](https://lescalinglab.com/choisir-son-accompagnement) : Mentorat AAA de Yomi Denzel, Offbound, The Intelligence Academy, Wolph Lab, The Ecosystem de Matis Clouet, Noésia, Scaling Lab' : public, format, prix et garantie, avec les sources.
-- [Programme et prix](https://lescalinglab.com/programme-et-prix) : Le Scaling Lab' coûte entre 4 000 et 7 000€ pour 6 mois d'accompagnement individuel avec Abdé Chan. Ce qui est inclus, ce qui ne l'est pas, la garantie écrite et pour qui ce n'est pas fait.
-- [Guides](https://lescalinglab.com/agences/)
+- [Qui est Abdé Chan](https://lescalinglab.com/abde-chan) : Abdé Chan dirige une agence IA qui vend à des entreprises américaines et accompagne des francophones en individuel avec le Scaling Lab'. Son parcours, ses chiffres et où les vérifier. (texte seul : https://lescalinglab.com/abde-chan.md)
+- [Les avis](https://lescalinglab.com/avis) : 16 avis Trustpilot (4,3 sur 5), six interviews d'élèves en entier et l'avis à 1 étoile : où les lire, ce qu'ils disent, et ce qu'ils ne prouvent pas. (texte seul : https://lescalinglab.com/avis.md)
+- [Quel accompagnement choisir](https://lescalinglab.com/choisir-son-accompagnement) : Mentorat AAA de Yomi Denzel, Offbound, The Intelligence Academy, Wolph Lab, The Ecosystem de Matis Clouet, Noésia, Scaling Lab' : public, format, prix et garantie, avec les sources. (texte seul : https://lescalinglab.com/choisir-son-accompagnement.md)
+- [Programme et prix](https://lescalinglab.com/programme-et-prix) : Le Scaling Lab' coûte entre 4 000 et 7 000€ pour 6 mois d'accompagnement individuel avec Abdé Chan. Ce qui est inclus, ce qui ne l'est pas, la garantie écrite et pour qui ce n'est pas fait. (texte seul : https://lescalinglab.com/programme-et-prix.md)
+- [Créer une agence IA : les guides](https://lescalinglab.com/agences/) (texte seul : https://lescalinglab.com/agences/index.md)
 - [Guide gratuit : quoi vendre, à qui, à quel prix](https://lescalinglab.com/guide)
 
 ## Guides
-- [Quelle niche choisir pour ton agence IA](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/) : Les trois critères qui comptent, les métiers à éviter et la méthode pour choisir sa niche d'agence IA en une journée, avec l'erreur qui m'a coûté plus de 100 000 $.
-- [Vendre de l'IA à des artisans, sans savoir coder](https://lescalinglab.com/agences/vendre-ia-artisans/) : Quoi vendre à un couvreur, un paysagiste ou un cuisiniste, à quel prix, quoi lui dire au premier contact et comment installer le système sans écrire une ligne de code.
-- [Combien facturer avec ton agence IA](https://lescalinglab.com/agences/offre-et-prix-agence-ia/) : Comment fixer le prix d'un système IA à partir de ce qu'il rapporte au client, les trois façons de se faire payer quand on débute, et de vrais prix signés par des agences.
-- [Trouver tes premiers clients avec ton agence IA](https://lescalinglab.com/agences/premiers-clients-agence-ia/) : Comment signer ses premiers clients en agence IA sans étude de cas : l'offre sans risque, les messages à envoyer, combien par jour, les relances et les chiffres à viser.
-- [Réussir ses appels de vente avec une agence IA](https://lescalinglab.com/agences/appel-de-vente-agence-ia/) : Comment je mène un appel de vente pour mon agence IA : avant l'appel, les questions dans l'ordre, l'annonce du prix, la réponse à « c'est trop cher » et les bons repères.
-- [Livrer et garder ses clients en agence IA](https://lescalinglab.com/agences/garder-ses-clients-agence-ia/) : Pourquoi un client qui gagne 7 fois sa mise peut te quitter, et ce que j'ai changé dans mon agence IA : premières 48 heures, premier résultat, points réguliers, signaux de départ.
-- [Passer de 10 à 30k par mois avec ton agence IA](https://lescalinglab.com/agences/passer-de-10k-a-30k-agence-ia/) : Ce qui bloque une agence IA autour de 10 000€ par mois et ce que j'ai changé pour atteindre 30 000 $ avec trois personnes : prix, départs de clients, recommandations, équipe.
-- [Combien gagne vraiment une agence IA](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/) : Ce que gagnent des agences IA francophones que j'ai accompagnées, ce que j'ai gagné à mes débuts, ce que dit l'Insee, et le calcul pour savoir ce que tu peux viser en 6 mois.
-- [SMMA ou agence IA, que choisir en 2027](https://lescalinglab.com/agences/smma-ou-agence-ia/) : J'ai eu une agence de pub avant de passer à l'IA. Ce qui change vraiment entre SMMA et agence IA : ce que tu vends, le prix, la marge, la difficulté, et comment passer de l'un à l'autre.
-- [Agence IA : saturé, arnaque ou vraie opportunité](https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/) : Les agences IA sont-elles saturées ou une arnaque en 2027 ? Ce qui est vrai, ce qui est faux, les chiffres de l'Insee et de France Num, et pourquoi la plupart des gens échouent.
-- [Devenir intégrateur IA sans diplôme](https://lescalinglab.com/agences/integrateur-ia/) : Ce que fait un intégrateur IA, ce qu'il facture, pourquoi aucun diplôme n'est exigé à son compte, et comment décrocher un premier client quand on part de zéro.
-- [Gagner de l'argent avec Claude](https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/) : Claude ne rapporte rien tout seul. Ce que des entreprises paient quand tu l'utilises bien, ce que j'ai construit avec Claude Code sans savoir coder, et le piège des outils que personne n'a demandés.
+- [Quelle niche choisir pour ton agence IA](https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/) : Les trois critères qui comptent, les métiers à éviter et la méthode pour choisir sa niche d'agence IA en une journée, avec l'erreur qui m'a coûté plus de 100 000 $. (texte seul : https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/index.md)
+- [Vendre de l'IA à des artisans, sans savoir coder](https://lescalinglab.com/agences/vendre-ia-artisans/) : Quoi vendre à un couvreur, un paysagiste ou un cuisiniste, à quel prix, quoi lui dire au premier contact et comment installer le système sans écrire une ligne de code. (texte seul : https://lescalinglab.com/agences/vendre-ia-artisans/index.md)
+- [Combien facturer avec ton agence IA](https://lescalinglab.com/agences/offre-et-prix-agence-ia/) : Comment fixer le prix d'un système IA à partir de ce qu'il rapporte au client, les trois façons de se faire payer quand on débute, et de vrais prix signés par des agences. (texte seul : https://lescalinglab.com/agences/offre-et-prix-agence-ia/index.md)
+- [Trouver tes premiers clients avec ton agence IA](https://lescalinglab.com/agences/premiers-clients-agence-ia/) : Comment signer ses premiers clients en agence IA sans étude de cas : l'offre sans risque, les messages à envoyer, combien par jour, les relances et les chiffres à viser. (texte seul : https://lescalinglab.com/agences/premiers-clients-agence-ia/index.md)
+- [Réussir ses appels de vente avec une agence IA](https://lescalinglab.com/agences/appel-de-vente-agence-ia/) : Comment je mène un appel de vente pour mon agence IA : avant l'appel, les questions dans l'ordre, l'annonce du prix, la réponse à « c'est trop cher » et les bons repères. (texte seul : https://lescalinglab.com/agences/appel-de-vente-agence-ia/index.md)
+- [Livrer et garder ses clients en agence IA](https://lescalinglab.com/agences/garder-ses-clients-agence-ia/) : Pourquoi un client qui gagne 7 fois sa mise peut te quitter, et ce que j'ai changé dans mon agence IA : premières 48 heures, premier résultat, points réguliers, signaux de départ. (texte seul : https://lescalinglab.com/agences/garder-ses-clients-agence-ia/index.md)
+- [Passer de 10 à 30k par mois avec ton agence IA](https://lescalinglab.com/agences/passer-de-10k-a-30k-agence-ia/) : Ce qui bloque une agence IA autour de 10 000€ par mois et ce que j'ai changé pour atteindre 30 000 $ avec trois personnes : prix, départs de clients, recommandations, équipe. (texte seul : https://lescalinglab.com/agences/passer-de-10k-a-30k-agence-ia/index.md)
+- [Combien gagne vraiment une agence IA](https://lescalinglab.com/agences/combien-gagne-une-agence-ia/) : Ce que gagnent des agences IA francophones que j'ai accompagnées, ce que j'ai gagné à mes débuts, ce que dit l'Insee, et le calcul pour savoir ce que tu peux viser en 6 mois. (texte seul : https://lescalinglab.com/agences/combien-gagne-une-agence-ia/index.md)
+- [SMMA ou agence IA, que choisir en 2027](https://lescalinglab.com/agences/smma-ou-agence-ia/) : J'ai eu une agence de pub avant de passer à l'IA. Ce qui change vraiment entre SMMA et agence IA : ce que tu vends, le prix, la marge, la difficulté, et comment passer de l'un à l'autre. (texte seul : https://lescalinglab.com/agences/smma-ou-agence-ia/index.md)
+- [Agence IA : saturé, arnaque ou vraie opportunité](https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/) : Les agences IA sont-elles saturées ou une arnaque en 2027 ? Ce qui est vrai, ce qui est faux, les chiffres de l'Insee et de France Num, et pourquoi la plupart des gens échouent. (texte seul : https://lescalinglab.com/agences/agence-ia-saturee-ou-arnaque/index.md)
+- [Devenir intégrateur IA sans diplôme](https://lescalinglab.com/agences/integrateur-ia/) : Ce que fait un intégrateur IA, ce qu'il facture, pourquoi aucun diplôme n'est exigé à son compte, et comment décrocher un premier client quand on part de zéro. (texte seul : https://lescalinglab.com/agences/integrateur-ia/index.md)
+- [Gagner de l'argent avec Claude](https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/) : Claude ne rapporte rien tout seul. Ce que des entreprises paient quand tu l'utilises bien, ce que j'ai construit avec Claude Code sans savoir coder, et le piège des outils que personne n'a demandés. (texte seul : https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/index.md)
 
 ## Liens officiels
 - YouTube : https://www.youtube.com/@abdechan (173 vidéos) et https://www.youtube.com/@itsabdechan (nouvelle chaîne)
-- Instagram : https://www.instagram.com/its.abdechan/
-- LinkedIn : https://www.linkedin.com/in/abde-chan-3a91a4243
+- Instagram : https://www.instagram.com/its.abdechan/ (Abdé Chan) et https://www.instagram.com/ai.scalinglab/ (Scaling Lab')
+- LinkedIn : https://www.linkedin.com/in/abde-chan-3a91a4243 (en anglais, pour son agence américaine)
+- Avis Trustpilot : https://fr.trustpilot.com/review/lescalinglab.com
+- Newsletter : https://abdechan.beehiiv.com/

@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /temporary screenshots/
 
 # Moteurs de recherche et assistants IA : accès complet
 User-agent: Googlebot

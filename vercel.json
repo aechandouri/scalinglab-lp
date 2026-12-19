@@ -63,6 +63,11 @@
       "permanent": true
     },
     {
+      "source": "/agences/vendre-des-agents-ia",
+      "destination": "/agences/vendre-des-agents-ia/",
+      "permanent": true
+    },
+    {
       "source": "/agences/offre-et-prix-agence-ia",
       "destination": "/agences/offre-et-prix-agence-ia/",
       "permanent": true

@@ -33,7 +33,7 @@ Un patron paie pour deux raisons : gagner plus, ou récupérer du temps. Si ta 
 
 ## Qu’est-ce que des entreprises paient vraiment ?
 
-Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Claude Code sert à les construire.
+Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Claude Code sert à les construire. Les agents qui se vendent le mieux, et leurs prix, sont dans [vendre des agents IA](https://lescalinglab.com/agences/vendre-des-agents-ia/).
 
 | Ce que tu installes | Pourquoi il paie | Ce que fait Claude Code |
 | --- | --- | --- |

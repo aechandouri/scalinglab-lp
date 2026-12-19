@@ -21,7 +21,7 @@ Publié le 17 décembre 2026
 
 ## Quels prix une agence IA arrive vraiment à signer ?
 
-De 1 500 à 30 000€. Ce sont des contrats que j’ai signés, ou que mes élèves m’ont montrés.
+De 1 500 à 30 000€. Ce sont des contrats que j’ai signés, ou que mes élèves m’ont montrés. Pour le prix de chaque agent pris à part, regarde [vendre des agents IA](https://lescalinglab.com/agences/vendre-des-agents-ia/).
 
 | Qui | Ce qui a été vendu | Le prix |
 | --- | --- | --- |

@@ -24,7 +24,7 @@ Voilà ce qui ne se vend pas, ou une fois et jamais deux :
 Un patron paie pour deux raisons : gagner plus, ou récupérer du temps. Si ta phrase ne dit ni l'un ni l'autre, garde-la.
 
 ## Qu'est-ce que des entreprises paient vraiment ?
-Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Claude Code sert à les construire.
+Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Claude Code sert à les construire. Les agents qui se vendent le mieux, et leurs prix, sont dans [vendre des agents IA](/agences/vendre-des-agents-ia/).
 | Ce que tu installes | Pourquoi il paie | Ce que fait Claude Code |
 | Une réponse à chaque demande en moins d'une minute | Il perd des clients à force de rappeler le lendemain | Relie le formulaire, le fichier clients et l'assistant |
 | La reprise des appels manqués | Chaque appel raté est un chantier pour le concurrent | Monte l'accueil vocal et le résumé envoyé au patron |

@@ -48,9 +48,10 @@ def rendre(c, PLUS):
         elif l.startswith('> '):
             for x in bloc('> '):
                 p = x.split(' | '); src = ligne(p[1]) if len(p) > 1 else ''; out.append(f'<blockquote class="cit"><p>« {ligne(p[0])} »</p>' + (f'<cite>{src}</cite>' if src else '') + '</blockquote>')
-        elif l.startswith('!video '): p = l[7:].split(' | '); vids.append((p[0], nu(p[1]))); out.append(video(p[0], ligne(p[1]), p[2], ligne(p[3]) if len(p) > 3 else '')); i += 1
+        elif l.startswith('!video '): p = l[7:].split(' | '); vids.append((p[0], nu(p[1]) + (f'. Dans la vidéo : {nu(p[3])}.' if len(p) > 3 and p[3].strip() else ''))); out.append(video(p[0], ligne(p[1]), p[2], ligne(p[3]) if len(p) > 3 else '')); i += 1
         elif l.startswith('!img '): p = l[5:].split(' | '); out.append(f'<figure class="img-d {p[4] if len(p) > 4 else ""}"><img src="{p[0]}" width="{p[1]}" height="{p[2]}" loading="lazy" decoding="async" alt="{html.escape(nu(p[3]))}"><figcaption>{ligne(p[3])}</figcaption></figure>'); i += 1
         elif l.startswith('!imgs '): out.append('<div class="imgs-d">' + ''.join(f'<figure><a href="{p[0]}" target="_blank" rel="noopener" aria-label="Ouvrir l’image en grand"><img src="{p[0]}" width="{p[1]}" height="{p[2]}" loading="lazy" decoding="async" alt="{html.escape(nu(p[3]))}"></a><figcaption>{ligne(p[3])}</figcaption></figure>' for p in (x.split(' | ') for x in l[6:].split(' || '))) + '</div>'); i += 1
+        elif l.strip() == '!guides': out.append('<!--GUIDES-->'); i += 1
         elif l.startswith('!note '): out.append(f'<p class="note">{ligne(l[6:])}</p>'); i += 1
         elif l.startswith('!cta '): p = l[5:].split(' | '); out.append(f'<div class="appel"><p>{ligne(p[0])}</p><a class="btn" href="{p[2]}">{p[1]}</a></div>'); i += 1
         elif l.startswith('!calc '): out.append(CALC[l[6:].strip()]); i += 1

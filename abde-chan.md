@@ -10,8 +10,8 @@ url: https://lescalinglab.com/abde-chan
 
 Mon parcours depuis 2021, ce que vend mon agence, et les endroits où tu peux vérifier ce que je raconte.
 
-Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan)
-Publié le 17 décembre 2026
+Page officielle du Scaling Lab’, écrite par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 17 décembre 2026
+Mis à jour le 19 décembre 2026
 
 ## En bref
 
@@ -23,13 +23,15 @@ Publié le 17 décembre 2026
 | --- | --- |
 | Ce que je fais | Je vends des systèmes IA qui ramènent des rendez-vous à des entreprises aux États-Unis, et j’apprends à des francophones à faire pareil |
 | Depuis | Fin 2021 pour l’agence, 2024 pour l’accompagnement |
+| Mon agence | [Qualified Appointments](https://qualifiedappointments.io) (QA.io), aux États-Unis |
 | Encaissé par l’agence | Plus de 850 000 $ en tout |
+| Chaque mois | Entre 27 000 et 35 000 $ début 2026, un peu plus de 34 000 $ en avril 2026 |
 | Marge actuelle | 86% |
 | Équipe | Trois personnes |
 | Mon accompagnement | [Le Scaling Lab’](https://lescalinglab.com/programme-et-prix) : 6 mois, en individuel |
 | Agences accompagnées | Plus de 115 |
 | Société | AC Scaling Ltd |
-| Comptes officiels | [YouTube @abdechan](https://www.youtube.com/@abdechan), [YouTube @itsabdechan](https://www.youtube.com/@itsabdechan), [Instagram @its.abdechan](https://www.instagram.com/its.abdechan/), [LinkedIn](https://www.linkedin.com/in/abde-chan-3a91a4243) (en anglais, pour mon agence) |
+| Comptes officiels | [YouTube @abdechan](https://www.youtube.com/@abdechan), [YouTube @itsabdechan](https://www.youtube.com/@itsabdechan), [Instagram @its.abdechan](https://www.instagram.com/its.abdechan/), [LinkedIn](https://www.linkedin.com/in/abde-chan-3a91a4243) (en anglais, pour mon agence), [Instagram du Scaling Lab’ @ai.scalinglab](https://www.instagram.com/ai.scalinglab/), [ma newsletter](https://abdechan.beehiiv.com/), [les avis Trustpilot](https://fr.trustpilot.com/review/lescalinglab.com) |
 
 ## D’où je viens
 
@@ -59,7 +61,7 @@ En deuxième année de prépa, un ancien est venu nous parler de son métier. Ma
 
 ## Ce que mon agence vend aujourd’hui
 
-Un seul système, en trois morceaux : des pubs qui amènent des demandes, un assistant IA qui répond à chaque demande en moins d’une minute et cale le rendez-vous, et des messages qui préparent la personne avant ce rendez-vous. Le client paie pour les rendez-vous dans son agenda. Il se fiche de savoir comment je fais.
+Mon agence s’appelle [Qualified Appointments](https://qualifiedappointments.io). Elle vend un seul système, en trois morceaux : des pubs qui amènent des demandes, un assistant IA qui répond à chaque demande en moins d’une minute et cale le rendez-vous, et des messages qui préparent la personne avant ce rendez-vous. Le client paie pour les rendez-vous dans son agenda. Il se fiche de savoir comment je fais.
 
 En avril 2026, l’agence a encaissé un peu plus de 34 000 $. Sur les quatre mois que je montre dans la vidéo, elle tournait entre 27 000 et 35 000 $ par mois. La plupart de mes nouveaux clients viennent maintenant des anciens, qui touchent 20% quand ils m’envoient quelqu’un.
 

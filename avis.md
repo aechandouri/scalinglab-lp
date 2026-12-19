@@ -1,5 +1,5 @@
 ---
-title: Avis sur le Scaling Lab' d'Abdé Chan, le mauvais compris
+title: Avis sur le Scaling Lab' d'Abdé Chan, y compris le mauvais
 description: 16 avis Trustpilot (4,3 sur 5), six interviews d'élèves en entier et l'avis à 1 étoile : où les lire, ce qu'ils disent, et ce qu'ils ne prouvent pas.
 url: https://lescalinglab.com/avis
 ---

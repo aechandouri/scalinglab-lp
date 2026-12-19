@@ -6,7 +6,7 @@ url: https://lescalinglab.com/
 
 Accompagnement 1-1 · 6 mois · 4 places par mois
 
-# Lance et scale ton agence IA avec un mec qui a la sienne à 300k€/an et +80% de marges
+# Lance et scale ton agence IA avec un mec qui a la sienne à +300k$/an et 86% de marge
 
 Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
 
@@ -697,7 +697,7 @@ C’est quoi exactement une agence IA ?
 
 Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous.
 
-Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins.
+Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins. [Créer une agence IA, étape par étape](/agences/).
 
 Pourquoi un patron me paierait, moi, qui débute ?
 
@@ -736,6 +736,8 @@ Mes formations, elles sont gratuites sur YouTube. Ici on construit ton agence en
 J’ai déjà une agence. Qu’est-ce que ça change ?
 
 On garde tes clients. On change ce que tu vends et ta façon d’en trouver. Rayan et Julien vendaient à un restaurant, un escape game et un magasin. Ils n’ont gardé que la rénovation, et ont signé plus de 70 000€ de contrats en un mois.
+
+Si tu vends encore des pubs ou des réseaux sociaux, [voilà ce qui change en passant à l’IA](/agences/smma-ou-agence-ia/). Si tu tournes déjà autour de 10 000€ par mois, [les trois paliers jusqu’à 30 000](/agences/passer-de-10k-a-30k-agence-ia/).
 
 Je peux le faire depuis quel pays ?
 

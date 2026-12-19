@@ -95,7 +95,7 @@ corps = re.sub(r'>[^<]*1-1[^<]*<', lambda m: m[0].replace('1-1', '<span class="n
 css = re.sub(r'/\*.*?\*/', '', (B/'style.css').read_text(encoding='utf-8'), flags=re.S); css = re.sub(r'\n+', '', css)
 js = (B/'app.js').read_text(encoding='utf-8')
 js = re.sub(r'(?m)^/\*.*?\*/\n', '', js)
-plat = lambda r: html.unescape(re.sub(r'<[^>]+>', '', ' '.join(r)))
+plat = lambda r: html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', lambda m: m.group(2) + ' (' + ('https://lescalinglab.com' + m.group(1) if m.group(1).startswith('/') else m.group(1)) + ')', ' '.join(r))))
 ld = json.dumps(donnees_structurees([(q, plat(r)) for q, r in FAQ]), ensure_ascii=False, separators=(',', ':'))
 TITRE, DESC = typo(TITRE), typo(DESC)
 page = f'''<!doctype html>

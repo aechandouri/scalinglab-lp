@@ -117,7 +117,7 @@ C’est ce que tu factures. Enlève tes outils, tes cotisations et tes impôts. 
 
 En 2024, un micro-entrepreneur gagnait en moyenne 680€ par mois en France. Parmi ceux qui avaient un revenu, un sur deux était sous 330€, et un sur dix au-dessus de 1 790€. Les indépendants qui ont une entreprise classique étaient à 4 150€ en moyenne ([Insee Première n° 2114, juin 2026](https://www.insee.fr/fr/statistiques/9013403)).
 
-Beaucoup de micro-entrepreneurs ont un salaire à côté, donc ces chiffres ne disent pas que se lancer ne sert à rien. Ils disent que la majorité des gens qui démarrent n’en vivent pas. Une agence IA n’échappe pas à ça par magie.
+Beaucoup de micro-entrepreneurs ont un salaire à côté, donc ces chiffres ne disent pas que se lancer ne sert à rien. Ils disent que la majorité des gens qui démarrent n’en vivent pas. Une agence IA n’échappe pas à ça par magie, et [un intégrateur IA à son compte](https://lescalinglab.com/agences/integrateur-ia/) non plus.
 
 ## Ce qui fait la différence entre 0 et 10 000€
 

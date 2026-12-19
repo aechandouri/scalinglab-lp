@@ -80,10 +80,10 @@ En France, parmi les micro-entrepreneurs qui ont un revenu, un sur deux gagne mo
 
 ## Les bonnes raisons d’y aller
 
-- Les outils ont rendu la technique accessible. Ce qui demandait une équipe se fait en quelques jours, sans savoir coder.
+- Les outils ont rendu la technique accessible. Ce qui demandait une équipe se fait en quelques jours, sans savoir coder ([avec Claude, par exemple](https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/)).
 - Les patrons ont compris que l’IA pouvait leur servir, et ils ne savent pas par où commencer.
 - Ça coûte peu à lancer : un abonnement, un logiciel, beaucoup d’heures.
-- Ce que tu apprends (trouver un client, écrire une offre, tenir un rendez-vous) te servira même si tu fais autre chose ensuite.
+- Ce que tu apprends (trouver un client, écrire une offre, tenir un rendez-vous) te servira même si tu fais autre chose ensuite. C’est d’ailleurs [un métier qui se recrute](https://lescalinglab.com/agences/integrateur-ia/).
 
 ## Questions
 

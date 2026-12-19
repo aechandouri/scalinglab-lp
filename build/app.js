@@ -3,7 +3,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const doux=!matchMedia('(prefers-reduced-motion:reduce)').matches,petit=()=>innerWidth<=860;
 /* UTM */
 const CLES=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],q=new URLSearchParams(location.search);let utm={};
-try{utm=JSON.parse(sessionStorage.getItem('utm')||'{}');let n=0;CLES.forEach(k=>{if(q.get(k)){utm[k]=q.get(k).slice(0,120);n=1}});if(n)sessionStorage.setItem('utm',JSON.stringify(utm))}catch(e){}
+try{utm=JSON.parse(sessionStorage.getItem('utm')||'{}');let n=0;CLES.forEach(k=>{if(q.get(k)){utm[k]=q.get(k).slice(0,120);n=1}});if(!n&&!utm.utm_source&&document.referrer){const h=new URL(document.referrer).hostname.replace(/^www\./,'');if(!/(^|\.)lescalinglab\.com$/.test(h)){utm.utm_source=h.slice(0,60);utm.utm_medium=/chatgpt|openai|perplexity|gemini|copilot|claude\.ai|grok|mistral|deepseek|meta\.ai/.test(h)?'ia':'site';n=1}}if(n)sessionStorage.setItem('utm',JSON.stringify(utm))}catch(e){}
 /* grille */
 const fond=$('#fond');if(doux){const c=Math.floor(innerWidth/40),l=Math.floor(innerHeight/40),n=petit()?9:24;for(let i=0;i<n;i++){const e=document.createElement('i');e.style.cssText='left:'+(Math.floor(Math.random()*c)*40+1)+'px;top:'+(Math.floor(Math.random()*l)*40+1)+'px;animation-delay:'+(-Math.random()*6.5).toFixed(2)+'s;animation-duration:'+(5+Math.random()*4).toFixed(2)+'s';fond.append(e)}}
 /* barre de progression */

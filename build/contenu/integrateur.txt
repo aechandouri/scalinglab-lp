@@ -7,7 +7,7 @@ court: Devenir intégrateur IA
 resume: Le métier, les tarifs, ce qu'il faut savoir faire, et le chemin quand on part de zéro.
 chapo: C'est le métier que je fais et que j'apprends à d'autres. Ce qu'on te demande vraiment, ce que ça paie, et par où commencer.
 publie: 2026-12-17
-maj: 2026-12-17
+maj: 2026-12-19
 bref: Un intégrateur IA installe dans une entreprise des systèmes qui répondent, relancent, prennent des rendez-vous ou traitent la paperasse.
 bref: À ton compte, aucun diplôme n'est exigé : la profession n'est pas réglementée. Pour un poste salarié, les écoles parlent plutôt d'un bac +5.
 bref: Ce qui te fait payer, c'est de comprendre où l'entreprise perd de l'argent. La partie technique s'apprend en quelques semaines.
@@ -33,7 +33,7 @@ Cette page parle de la deuxième colonne. Je ne connais pas la première.
 
 ## Que faut-il savoir faire ?
 Quatre choses, et trois d'entre elles n'ont rien de technique.
-# Repérer le problème qui coûte le plus cher | Appels manqués, devis envoyés en retard, anciens clients jamais relancés. Tu poses des questions, tu écoutes, tu notes des chiffres.
+# Repérer le problème qui coûte le plus cher | Appels manqués, devis envoyés en retard, anciens clients jamais relancés, heures perdues à ressaisir les mêmes infos dans trois logiciels. Tu poses des questions, tu écoutes, tu notes des chiffres.
 # Calculer ce que ça coûte de ne rien faire | Quatre appels manqués par jour, un sur dix qui aurait signé, 300€ de panier. Tu fais le calcul devant lui, avec ses chiffres.
 # Montrer ce qu'il récupère | Pour chaque euro qu'il te donne, combien il en revoit. Vise 3 au minimum, 5 ou 10 c'est beaucoup plus facile à vendre.
 # Installer le système | Claude Code écrit le code, un logiciel comme GoHighLevel relie le tout. Je ne sais pas coder, et je livre.

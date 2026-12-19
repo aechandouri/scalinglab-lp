@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/offre-et-prix-agence-ia/
 
 Ton prix se calcule avec les chiffres du client. Voilà le calcul, les façons de te faire payer quand tu n’as aucun résultat à montrer, et de vrais prix signés.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan)
-Publié le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 17 décembre 2026
+Mis à jour le 19 décembre 2026
 
 ## En bref
 
@@ -50,6 +50,8 @@ Prends ce que ton système rapporte au client chaque mois, et divise par 5 ou 10
 3. ### Ce que tu lui dis
 
    « D’après vos chiffres, vous laissez partir 8 000€ par mois. Je vous en prends 1 500 pour que ça s’arrête. »
+
+Si ton système fait gagner du temps au lieu de ramener des clients, le calcul est le même avec des heures. Disons que l’équipe perd 30 heures par semaine, toutes personnes confondues, en ressaisie et en relances, à 35€ de l’heure : environ 4 500€ par mois. Même règle : un prix qui lui laisse au moins 5 fois sa mise, ici autour de 900€ par mois.
 
 Deux choses comptent là-dedans. Les chiffres viennent de lui, donc il ne peut pas les contester. Et tu prends l’estimation basse : si tu annonces que 10% des appels manqués auraient signé, il sait que tu racontes n’importe quoi.
 

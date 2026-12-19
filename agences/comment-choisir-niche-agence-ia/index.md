@@ -11,7 +11,7 @@ url: https://lescalinglab.com/agences/comment-choisir-niche-agence-ia/
 La niche, c’est le métier précis à qui tu vends. Bien choisie, elle te fait gagner des mois. Mal choisie, tu livres bien et personne ne peut te payer.
 
 Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 10 avril 2026
-Mis à jour le 17 décembre 2026
+Mis à jour le 19 décembre 2026
 
 ## En bref
 
@@ -28,7 +28,7 @@ Elle coche trois cases : un client y rapporte au moins 3 000€, ce que tu ram
    Vise un métier où une vente vaut entre 3 000 et 15 000€ au minimum. Avec un seul client de plus, ton travail est déjà remboursé.
 2. ### Le gain se mesure
 
-   Tu dois pouvoir dire « je t’ai ramené ça ». Un chantier de toiture signé, ça se compte. Une table de restaurant, beaucoup moins.
+   Tu dois pouvoir dire « je t’ai ramené ça », ou « je t’ai rendu 10 heures par semaine ». Un chantier de toiture signé, ça se compte. Une table de restaurant, beaucoup moins.
 3. ### Il y a assez d’entreprises
 
    Plusieurs dizaines de milliers, c’est confortable. En dessous de 15 000, ça devient serré. Une niche de 500 boîtes, tu en as fait le tour en une semaine.

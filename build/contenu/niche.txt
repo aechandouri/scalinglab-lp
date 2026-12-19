@@ -7,7 +7,7 @@ court: Choisir sa niche
 resume: Les trois critères, les métiers à éviter, et comment trancher en une journée.
 chapo: La niche, c'est le métier précis à qui tu vends. Bien choisie, elle te fait gagner des mois. Mal choisie, tu livres bien et personne ne peut te payer.
 publie: 2026-04-10
-maj: 2026-12-17
+maj: 2026-12-19
 bref: Prends un métier où un client rapporte au moins 3 000€ à l'entreprise, avec de bonnes marges et au moins 15 000 entreprises à contacter.
 bref: Évite les restaurants, les boutiques en ligne, les avocats et les cabinets dentaires si tu débutes.
 bref: Choisir prend une journée. Le vrai travail commence après : reste au moins 6 mois sur le même métier.
@@ -19,7 +19,7 @@ ancien: comment-choisir-niche-agence-ia
 ## Comment reconnaître une bonne niche pour une agence IA ?
 Elle coche trois cases : un client y rapporte au moins 3 000€, ce que tu ramènes se compte, et il y a au moins 15 000 entreprises à contacter.
 # Un client leur rapporte beaucoup | Vise un métier où une vente vaut entre 3 000 et 15 000€ au minimum. Avec un seul client de plus, ton travail est déjà remboursé.
-# Le gain se mesure | Tu dois pouvoir dire « je t'ai ramené ça ». Un chantier de toiture signé, ça se compte. Une table de restaurant, beaucoup moins.
+# Le gain se mesure | Tu dois pouvoir dire « je t'ai ramené ça », ou « je t'ai rendu 10 heures par semaine ». Un chantier de toiture signé, ça se compte. Une table de restaurant, beaucoup moins.
 # Il y a assez d'entreprises | Plusieurs dizaines de milliers, c'est confortable. En dessous de 15 000, ça devient serré. Une niche de 500 boîtes, tu en as fait le tour en une semaine.
 Il y a un quatrième point que les débutants découvrent trop tard : **le même système doit servir à tous tes clients.** Si chaque contrat te demande de repartir de zéro, tu t'achètes un boulot à plein temps, sans les congés.
 

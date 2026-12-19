@@ -161,7 +161,7 @@ offi = '\n'.join(f"- [{COURT[u]}]({SITE}{u}) : {d['desc']} (texte seul : {SITE}{
 
 > {DESC}
 
-Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous.
+Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous, ou qui centralisent les opérations et font gagner des heures d'administratif aux entreprises plus avancées.
 
 - Format : 6 mois, en individuel, jusqu'à 9 appels visio par mois avec Abdé Chan, Slack privé, plan de 120 jours découpé en petites tâches, infrastructures IA à adapter, scripts de prospection et de vente, GoHighLevel inclus.
 - Places : quatre personnes par mois au maximum, sur candidature.

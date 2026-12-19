@@ -2,7 +2,7 @@
 
 > L'accompagnement 1-1 d'Abdé Chan pour monter ton agence IA en 6 mois, même en partant de zéro : niche, offre, système, clients, vente.
 
-Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous.
+Le Scaling Lab' est l'accompagnement individuel d'Abdé Chan pour les francophones qui veulent monter une agence IA : une entreprise, même d'une seule personne, payée pour installer chez d'autres entreprises des systèmes IA qui répondent aux demandes, trient et posent des rendez-vous, ou qui centralisent les opérations et font gagner des heures d'administratif aux entreprises plus avancées.
 
 - Format : 6 mois, en individuel, jusqu'à 9 appels visio par mois avec Abdé Chan, Slack privé, plan de 120 jours découpé en petites tâches, infrastructures IA à adapter, scripts de prospection et de vente, GoHighLevel inclus.
 - Places : quatre personnes par mois au maximum, sur candidature.
@@ -25,7 +25,7 @@ Ces résultats dépendent du travail et du marché de chacun et ne sont pas une 
 Oui. Yannis n'avait jamais vendu de services à des entreprises, Simon sortait de son stage étudiant, Kaim n'avait aucun business avant. Moi-même je ne sais pas coder. Claude Code, une IA, écrit le code à partir de ce que tu lui décris en français. Le plus dur est ailleurs : savoir qui aider, quoi leur promettre, et trouver les clients. C'est là-dessus qu'on passe le plus de temps.
 
 ### C'est quoi exactement une agence IA ?
-Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d'autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d'une minute et cale le rendez-vous. Tu ne vends pas de l'IA. Tu vends des clients en plus ou des heures en moins. Créer une agence IA, étape par étape (https://lescalinglab.com/agences/).
+Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d'autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d'une minute et cale le rendez-vous. Ou, dans une boîte plus grosse, un seul outil où arrivent les devis, les factures et les messages de l'équipe. Tu ne vends pas de l'IA. Tu vends des clients en plus ou des heures en moins. Créer une agence IA, étape par étape (https://lescalinglab.com/agences/).
 
 ### Pourquoi un patron me paierait, moi, qui débute ?
 Parce qu'au début il paie au résultat : un prix par rendez-vous, ou une garantie. Tu n'es personne (rien de personnel) : sans résultats à montrer, personne ne te paiera cher sans garantie. Une fois que t'as des résultats, tu passes aux frais d'installation plus un montant par mois. C'est ce qu'a fait Yannis : 2 000€ d'installation, puis 150€ par rendez-vous.

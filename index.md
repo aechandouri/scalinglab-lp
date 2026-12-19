@@ -8,7 +8,7 @@ Accompagnement 1-1 · 6 mois · 4 places par mois
 
 # Lance et scale ton agence IA avec un mec qui a la sienne à +300k$/an et 86% de marge
 
-Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
+Tu installes chez des entreprises traditionnelles (cuisinistes, paysagistes, comptables) des systèmes IA qui leur ramènent des clients ou leur font gagner des heures. Elles te paient *cher* pour ça. Et je te montre comment faire, en 1-1.
 
 [Postuler au Scaling Lab’](#apply)[Regarder la présentation](#vsl)
 
@@ -127,6 +127,8 @@ Jour J
 Le patron se retrouve face à quelqu’un de déjà convaincu. Il signe comme il sait le faire, et toi t’as fait 80% du boulot.
 
 Exemple fictif.
+
+Et quand la boîte est déjà plus grosse et que tout part dans tous les sens, tu vends des heures en moins. Les devis, les factures, les relances, les plannings et les messages de l’équipe arrivent au même endroit, au lieu de cinq logiciels et d’un groupe WhatsApp. L’administratif se fait presque tout seul, et l’équipe arrête de courir après l’info. Le principe ne change pas : tu chiffres ce que ce désordre leur coûte, et tu vends les heures que tu leur rends.
 
 ### Et ça se facture combien ?
 
@@ -695,7 +697,7 @@ Claude Code, une IA, écrit le code à partir de ce que tu lui décris en franç
 
 C’est quoi exactement une agence IA ?
 
-Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous.
+Une petite entreprise, même à une seule personne, payée pour installer des systèmes IA chez d’autres entreprises. Par exemple un assistant qui rappelle chaque demande de devis en moins d’une minute et cale le rendez-vous. Ou, dans une boîte plus grosse, un seul outil où arrivent les devis, les factures et les messages de l’équipe.
 
 Tu ne vends pas de l’IA. Tu vends des clients en plus ou des heures en moins. [Créer une agence IA, étape par étape](/agences/).
 

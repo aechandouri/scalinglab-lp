@@ -12,9 +12,11 @@ bref: Pour la lancer, compte un peu plus de 100€ par mois d'outils. Le vrai co
 bref: L'ordre qui marche : un métier qui a de l'argent, une offre chiffrée, une démo, des messages tous les jours, puis livrer et garder tes clients.
 ---
 ## Qu'est-ce qu'une agence IA ?
-Une agence IA vend à des entreprises un résultat qu'elle obtient avec l'IA : des rendez-vous en plus, des appels manqués rattrapés, d'anciens clients qui reviennent.
+Une agence IA vend à des entreprises un résultat qu'elle obtient avec l'IA : des rendez-vous en plus, des appels manqués rattrapés, d'anciens clients qui reviennent, ou des heures d'administratif en moins.
 On dit aussi agence d'automatisation IA, ou agence d'infrastructures IA. C'est le même métier. Le nom compte peu, parce que ton client achète du temps ou de l'argent.
 Un exemple. Un installateur de panneaux solaires reçoit des demandes par sa pub. Un assistant IA rappelle chaque personne en moins d'une minute, lui demande si elle est propriétaire et combien elle paie d'électricité, puis cale le rendez-vous. L'installateur voit des rendez-vous dans son agenda. Il ne sait pas comment ça marche, et il s'en fiche.
+Deuxième famille, pour les entreprises déjà plus grosses où tout part dans tous les sens : tu centralises leurs opérations. Les devis, les factures, les relances de paiement, les plannings et les messages de l'équipe arrivent dans un seul outil, au lieu de cinq logiciels qui ne se parlent pas et d'un groupe WhatsApp. Le patron gagne des heures sur l'administratif, l'équipe se parle plus facilement et perd moins de temps à chercher l'info.
+Les deux familles se vendent de la même façon : tu chiffres ce que le problème coûte à l'entreprise, et tu vends ce que tu lui rends.
 Ce qui ne rapporte rien à une entreprise ne se vend pas cher : des images faites avec Midjourney, des blagues avec ChatGPT, un petit workflow à 300€ qui trie les emails.
 
 ## Comment créer une agence IA ? Les étapes dans l'ordre

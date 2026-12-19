@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/integrateur-ia/
 
 C’est le métier que je fais et que j’apprends à d’autres. Ce qu’on te demande vraiment, ce que ça paie, et par où commencer.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan)
-Publié le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 17 décembre 2026
+Mis à jour le 19 décembre 2026
 
 ## En bref
 
@@ -49,7 +49,7 @@ Quatre choses, et trois d’entre elles n’ont rien de technique.
 
 1. ### Repérer le problème qui coûte le plus cher
 
-   Appels manqués, devis envoyés en retard, anciens clients jamais relancés. Tu poses des questions, tu écoutes, tu notes des chiffres.
+   Appels manqués, devis envoyés en retard, anciens clients jamais relancés, heures perdues à ressaisir les mêmes infos dans trois logiciels. Tu poses des questions, tu écoutes, tu notes des chiffres.
 2. ### Calculer ce que ça coûte de ne rien faire
 
    Quatre appels manqués par jour, un sur dix qui aurait signé, 300€ de panier. Tu fais le calcul devant lui, avec ses chiffres.

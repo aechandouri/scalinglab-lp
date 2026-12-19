@@ -10,8 +10,8 @@ url: https://lescalinglab.com/agences/gagner-de-l-argent-avec-claude/
 
 Je ne sais pas coder, et Claude Code construit une bonne partie de ce que je vends. Voilà ce qui rapporte, et ce qui te fait perdre ton année.
 
-Par [Abdé Chan](https://lescalinglab.com/abde-chan)
-Publié le 17 décembre 2026
+Par [Abdé Chan](https://lescalinglab.com/abde-chan), publié le 17 décembre 2026
+Mis à jour le 19 décembre 2026
 
 ## En bref
 
@@ -41,6 +41,7 @@ Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Cla
 | La reprise des appels manqués | Chaque appel raté est un chantier pour le concurrent | Monte l’accueil vocal et le résumé envoyé au patron |
 | La relance des anciens clients | Il a des centaines de numéros qui dorment dans un tableur | Trie la liste, écrit les messages, suit les réponses |
 | Un outil sur mesure pour ses devis ou ses chantiers | La paperasse lui bouffe ses soirées | Construit l’application et les écrans |
+| Un seul endroit pour les opérations d’une équipe | L’info est éparpillée entre cinq logiciels et un groupe WhatsApp | Construit l’outil et y branche les logiciels qu’ils ont déjà |
 
 Le premier est celui que je vends. Le système complet m’a rapporté 20 794 $ en 4 jours (la capture Stripe est dans la vidéo), et je l’ai vendu 15 000 $ à un seul client. Tout est détaillé dans [quoi vendre à des artisans](https://lescalinglab.com/agences/vendre-ia-artisans/).
 

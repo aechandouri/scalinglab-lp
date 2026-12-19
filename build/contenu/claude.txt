@@ -7,7 +7,7 @@ court: Gagner de l'argent avec Claude
 resume: Ce qui se vend, ce qui ne se vend pas, et ce que j'ai construit avec sans savoir coder.
 chapo: Je ne sais pas coder, et Claude Code construit une bonne partie de ce que je vends. Voilà ce qui rapporte, et ce qui te fait perdre ton année.
 publie: 2026-12-17
-maj: 2026-12-17
+maj: 2026-12-19
 bref: Claude ne te rapporte rien tout seul. Ce qui se vend, c'est un système installé chez une entreprise, qui lui ramène des clients ou lui rend des heures.
 bref: Claude Code écrit le code à ta place. Choisir le métier, trouver le patron et le convaincre, ça reste ton job.
 bref: La plupart des gens font l'inverse : ils construisent pendant un an, et ils ne vendent rien.
@@ -30,6 +30,7 @@ Des systèmes qui leur ramènent des clients ou qui leur rendent des heures. Cla
 | La reprise des appels manqués | Chaque appel raté est un chantier pour le concurrent | Monte l'accueil vocal et le résumé envoyé au patron |
 | La relance des anciens clients | Il a des centaines de numéros qui dorment dans un tableur | Trie la liste, écrit les messages, suit les réponses |
 | Un outil sur mesure pour ses devis ou ses chantiers | La paperasse lui bouffe ses soirées | Construit l'application et les écrans |
+| Un seul endroit pour les opérations d'une équipe | L'info est éparpillée entre cinq logiciels et un groupe WhatsApp | Construit l'outil et y branche les logiciels qu'ils ont déjà |
 Le premier est celui que je vends. Le système complet m'a rapporté 20 794 $ en 4 jours (la capture Stripe est dans la vidéo), et je l'ai vendu 15 000 $ à un seul client. Tout est détaillé dans [quoi vendre à des artisans](/agences/vendre-ia-artisans/).
 !video MR7IUNi2iaU | 20 794 $ en 4 jours avec ce système IA | 21 min | le système morceau par morceau
 

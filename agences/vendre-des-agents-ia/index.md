@@ -16,7 +16,7 @@ Publié le 19 décembre 2026
 ## En bref
 
 - Un agent IA fait une tâche précise à la place d’un humain : rappeler une demande, relancer un ancien client, préparer des contenus.
-- Ce que tu factures, c’est ce qu’il rapporte : des rendez-vous, des clients qui reviennent, des heures en moins.
+- Ce que tu factures, c’est ce qu’il rapporte : des rendez-vous et des clients qui reviennent, ou, dans une entreprise plus avancée, des heures d’administratif en moins et une équipe qui se parle mieux.
 - Celui qui a le plus rapporté à mon agence, c’est le setter IA. Il se vend entre 3 000 et 8 000€, soit trois ou quatre mois d’un assistant humain.
 
 ## Les trois agents qui se vendent le mieux
@@ -48,6 +48,23 @@ Mon agence vend un seul système, en trois morceaux : la pub qui amène des dem
 Pourquoi des rendez-vous ? Un contact seul ne vaut rien pour un patron. Le rendez-vous, c’est l’étape juste avant la vente : il sait ce qu’il vaut.
 
 Dans un même métier, le système se recopie d’un client à l’autre, à 5 ou 10% près. C’est ce qui permet de garder une petite équipe et de grosses marges. Je te montre un cas complet dans [vendre de l’IA aux artisans](https://lescalinglab.com/agences/vendre-ia-artisans/).
+
+## L’autre famille : faire gagner du temps aux entreprises plus avancées
+
+L’acquisition n’est pas la seule chose qui se vend. Une entreprise qui a déjà une équipe, plusieurs logiciels et du volume perd souvent un temps fou en interne, et elle paie pour le récupérer.
+
+| Ce que tu installes | Ce qui se passe avant | Ce que l’entreprise y gagne |
+| --- | --- | --- |
+| Un seul endroit pour les opérations | Les devis sont dans un logiciel, les factures dans un autre, les plannings dans un tableur et les échanges dans un groupe WhatsApp | Tout le monde trouve l’info au même endroit, sans demander à trois collègues |
+| L’administratif qui se fait seul | Quelqu’un ressaisit les mêmes informations, relance les factures impayées et prépare les comptes rendus à la main | Des heures rendues chaque semaine, et moins d’oublis |
+| Une équipe qui se parle mieux | Les tâches se perdent entre deux messages, personne ne sait qui fait quoi | Chaque tâche arrive à la bonne personne, avec ce qu’il faut pour la faire |
+
+Les principes sont les mêmes que pour l’acquisition :
+
+- **Tu chiffres ce que le désordre coûte.** Les heures perdues chaque semaine, multipliées par ce que coûte une heure de la personne qui les perd. Disons 30 heures par semaine pour toute l’équipe, à 35€ de l’heure : environ 4 500€ par mois. Ton prix doit lui laisser au moins 5 fois sa mise ([le calcul](https://lescalinglab.com/agences/offre-et-prix-agence-ia/)).
+- **Tu fais tourner le système chez un premier client**, et tu mesures les heures gagnées avant de le proposer ailleurs.
+- **Tu montres une démo** de l’outil avec ses propres données, au lieu d’expliquer comment il marche.
+- **Tu restes dans un métier**, pour installer presque le même système d’un client à l’autre.
 
 [**Comment les agents IA vont te rendre riche**12 min · les types d’agents, ce qu’ils remplacent, et comment les vendre par la démo](https://www.youtube.com/watch?v=aJJyPQXG-iM)
 
@@ -112,6 +129,10 @@ Oui. GoHighLevel et Claude Code font la partie technique. Ce qui fait vendre, c�
 ### Combien facturer un agent IA ?
 
 Au début, de petits frais d’installation puis un prix par résultat. Avec des preuves, de 2 000 à 8 000€ selon l’agent, ou 500 à 1 000€ par mois s’il s’ajoute à un système complet.
+
+### Peut-on vendre autre chose que des rendez-vous ?
+
+Oui. Aux entreprises plus avancées, tu peux vendre du temps : un seul outil pour leurs opérations, l’administratif qui se fait seul, une équipe qui se parle mieux. Tu le vends de la même façon, en chiffrant les heures que tu leur rends.
 
 ### Les agents IA vont-ils remplacer les employés ?
 

@@ -29,7 +29,7 @@ L’intégrateur IA voit ça, calcule ce que ça coûte au plombier, et installe
 
 Le marché est là : 40% des TPE et PME françaises utilisent déjà l’IA, et seulement 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises). La plupart ont un abonnement à ChatGPT et personne pour leur dire quoi en faire.
 
-[**Intégrateur IA : le système qui m’a rapporté 20 794 $ en 4 jours**21 min · le système que je vends, morceau par morceau](https://www.youtube.com/watch?v=MR7IUNi2iaU)
+[**20'794$ en 4 jours en vendant cette IA (copie-moi)**21 min · le système que je vends, morceau par morceau](https://www.youtube.com/watch?v=MR7IUNi2iaU)
 
 ## Salarié ou à ton compte : deux métiers différents
 

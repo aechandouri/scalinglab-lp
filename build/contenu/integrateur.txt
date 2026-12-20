@@ -21,7 +21,7 @@ Un plombier est sous un évier. Son téléphone sonne dans la camionnette, il ne
 L'intégrateur IA voit ça, calcule ce que ça coûte au plombier, et installe un système qui répond à sa place : il prend le message, pose deux questions, cale le rendez-vous. Le plombier ne sait pas comment ça marche. Il voit des rendez-vous dans son agenda.
 Le marché est là : 40% des TPE et PME françaises utilisent déjà l'IA, et seulement 3% ont payé un développement spécifique ([Baromètre France Num 2026](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2026-le), 9 655 entreprises). La plupart ont un abonnement à ChatGPT et personne pour leur dire quoi en faire.
 
-!video MR7IUNi2iaU | Intégrateur IA : le système qui m'a rapporté 20 794 $ en 4 jours | 21 min | le système que je vends, morceau par morceau
+!video MR7IUNi2iaU | 20'794$ en 4 jours en vendant cette IA (copie-moi) | 21 min | le système que je vends, morceau par morceau
 ## Salarié ou à ton compte : deux métiers différents
 |  | Salarié | À ton compte |
 | Qui te paie | Un éditeur, une société de conseil, une grande entreprise | Des PME, des artisans, des cabinets |

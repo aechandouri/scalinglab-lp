@@ -61,7 +61,7 @@ J’ai accompagné plus de 115 agences, et toutes n’en sont pas là. Les inte
 
 Deux ans et demi avant que ça paie vraiment. J’ai fait presque toutes les erreurs possibles. Les encaissements d’avril 2026 sont filmés à l’écran dans [cette vidéo](https://www.youtube.com/watch?v=zFNb7SLYqc4).
 
-[**Combien gagne une agence IA : de 0 à 27 000€ par mois, mon histoire avec les chiffres**15 min · mes débuts, mes erreurs et mes encaissements, dans l’ordre](https://www.youtube.com/watch?v=Fn9FivNMmzQ)
+[**Abdé Chan : 0 à 27'000€ /mois avec l’IA (mon histoire)**15 min · mes débuts, mes erreurs et mes encaissements, dans l’ordre](https://www.youtube.com/watch?v=Fn9FivNMmzQ)
 
 ## Signé, encaissé, gagné : trois chiffres différents
 
